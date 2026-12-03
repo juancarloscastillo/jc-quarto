@@ -36,7 +36,7 @@ Aquí se juega el éxito del proyecto
 ## Marco y definición
 
 - **Revisión de literatura**: buena base (Chan et al.; Schiefer y van der Noll); sumar Radar, Scanlon-Monash, RISC, Ecosocial, COES.
-- **Cuasi-concepto**: pertinente; agregar que es controversial y suele usarse de manera auxiliar.
+- **Cuasi-concepto**: pertinente; agregar que es controversial y suele usarse de manera auxiliar. Concepto bisagra público/académico.
 - **Definición**: "calidad de la convivencia" → ampliar a la calidad y también a la **cantidad** de vínculos.
 - **Perspectivas alternativas**: situar la propuesta frente a enfoques macro-normativos y mixtos.
 - **¿Por qué una nueva?**: justificar frente a CEPAL, Ecosocial y COES, a partir de sus limitaciones.
@@ -69,19 +69,19 @@ Cuadro 1, Documento I
 
 ## Índice con Latinobarómetro
 
-- **Componentes objetivos**: todo es autorreporte; los factores cubren solo los cuadrantes subjetivos.
+- **Componentes objetivos**: todo es autorreporte; los factores cubrirían solo los cuadrantes subjetivos.
 - **Satisfacción con la democracia**: entra al índice pese a excluirse; además, satisfacción ≠ apoyo.
 - **Instituciones de orden**: solo FF.AA. y policía; precisar qué es "orden social" y por qué es coercitivo.
 - **Desbalance**: tres dimensiones verticales y una horizontal de un ítem (cargas 0,23–0,25).
-- **Índice único**: ambicioso y prescindible; impide analizar la relación entre cohesión vertical y horizontal.
+- **Índice único**: ambicioso, e impide analizar la relación entre cohesión vertical y horizontal.
 
 # Documento III. Estimaciones de pseudopanel {background-color="#2c3e50"}
 
 ## Pseudopanel y ICOH3
 
-- **Tres índices**: no se explica por qué difieren en ítems ni cuál es la medida de referencia.
+- **Tres índices**: aclarar  difierencias en ítems.
 - **Imputación**: dimensiones faltantes estimadas por regresión; compromete la comparabilidad temporal.
-- **Asignación a cuadrantes**: los Documentos II y III ubican las mismas dimensiones en cuadrantes opuestos.
+- **Asignación a cuadrantes**: los Documentos II y III ubican las mismas dimensiones en cuadrantes distintos.
 - **Dimensiones mixtas**: mezcla eje horizontal y vertical, e incluye apoyo a la democracia antes excluido.
 - **Mecanismos teóricos**: los años impresionables explican *cuándo*, no *por qué* afecta la cohesión.
 
