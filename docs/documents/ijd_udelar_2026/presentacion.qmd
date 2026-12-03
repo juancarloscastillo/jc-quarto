@@ -1,0 +1,102 @@
+---
+title: "Comentario a los documentos sobre cohesión social"
+subtitle: "Instituto de Justicia Social y Desigualdad · Montevideo, 2026"
+author:
+  - name: "Juan Carlos Castillo"
+    affiliations:
+      - name: "Departamento de Sociología, Universidad de Chile"
+
+    email: "juancastillov@uchile.cl"
+    url: "https://jc-castillo.com"
+date: today
+date-format: long
+lang: es
+title-slide-attributes:
+  data-background-color: "#1f2d3d"
+format:
+  revealjs:
+    theme: [simple, estilo.scss]
+    slide-number: true
+    incremental: true
+    smaller: true
+---
+
+## Punto de partida
+
+- **Reconocimiento**: gran esfuerzo en armonización de datos y en una definición operacional de cohesión social.
+- **Experiencia previa**: 12 años en COES conceptualizando y midiendo cohesión social con encuestas.
+- **Observatorio de Cohesión Social**: resultados en [ocs-coes.netlify.app](https://ocs-coes.netlify.app/).
+- **Estructura**: comentario por documento (conceptualización, microdatos, pseudopanel) y general.
+- **Foco**: aspectos críticos dentro de cada documento y, sobre todo, entre documentos.
+
+# Documento I. Conceptualización {background-color="#2c3e50"}
+
+Aquí se juega el éxito del proyecto
+
+## Marco y definición
+
+- **Revisión de literatura**: buena base (Chan et al.; Schiefer y van der Noll); sumar Radar, Scanlon-Monash, RISC, Ecosocial, COES.
+- **Cuasi-concepto**: pertinente; agregar que es controversial y suele usarse de manera auxiliar.
+- **Definición**: "calidad de la convivencia" → ampliar a la calidad y también a la **cantidad** de vínculos.
+- **Perspectivas alternativas**: situar la propuesta frente a enfoques macro-normativos y mixtos.
+- **¿Por qué una nueva?**: justificar frente a CEPAL, Ecosocial y COES, a partir de sus limitaciones.
+
+## Cohesión y justicia
+
+- **Tres articulaciones**: constitutiva, antecedente o componente; el documento no adopta una postura clara.
+- **Salida posible**: anclar la justicia en la orientación al bien común ya presente en la definición.
+- **Documento aparte**: el vínculo merece desarrollo propio (horizontal/vertical, merecimiento, soledad).
+- **Justicia distributiva**: falta en el cuadrante vertical-subjetivo; el Radar sí la incluye.
+- **Justicia en el trato**: podría ubicarse en el eje horizontal, como trato justo entre personas.
+
+## Esquema propuesto: ejes y dimensiones
+
+![](imagenes/cuadro1-esquema.png){fig-align="center" height="520"}
+
+::: {.fuente}
+Cuadro 1, Documento I
+:::
+
+## Dimensiones y operacionalización
+
+- **Subjetivo vs. objetivo**: las prácticas también son autorreportadas; basta hablar de creencias, percepciones y prácticas.
+- **Componentes objetivos**: algunos no son autorreporte (marco legal, ollas populares); distinto nivel de análisis.
+- **Apoyo a la democracia**: "apoyo al régimen" podría incluir dictaduras; incluir apoyo a la democracia.
+- **Régimen ≠ apoyo**: la democracia como determinante no impide el apoyo como componente.
+- **¿Latinobarómetro de fondo?**: aclarar si conceptualiza con los datos en mente o tras el *velo de la ignorancia*.
+
+# Documento II. Estimaciones con microdatos {background-color="#2c3e50"}
+
+## Índice con Latinobarómetro
+
+- **Componentes objetivos**: todo es autorreporte; los factores cubren solo los cuadrantes subjetivos.
+- **Satisfacción con la democracia**: entra al índice pese a excluirse; además, satisfacción ≠ apoyo.
+- **Instituciones de orden**: solo FF.AA. y policía; precisar qué es "orden social" y por qué es coercitivo.
+- **Desbalance**: tres dimensiones verticales y una horizontal de un ítem (cargas 0,23–0,25).
+- **Índice único**: ambicioso y prescindible; impide analizar la relación entre cohesión vertical y horizontal.
+
+# Documento III. Estimaciones de pseudopanel {background-color="#2c3e50"}
+
+## Pseudopanel y ICOH3
+
+- **Tres índices**: no se explica por qué difieren en ítems ni cuál es la medida de referencia.
+- **Imputación**: dimensiones faltantes estimadas por regresión; compromete la comparabilidad temporal.
+- **Asignación a cuadrantes**: los Documentos II y III ubican las mismas dimensiones en cuadrantes opuestos.
+- **Dimensiones mixtas**: mezcla eje horizontal y vertical, e incluye apoyo a la democracia antes excluido.
+- **Mecanismos teóricos**: los años impresionables explican *cuándo*, no *por qué* afecta la cohesión.
+
+# Comentarios generales {background-color="#2c3e50"}
+
+## Recomendaciones
+
+- **Conceptualización y validación**: revisar el concepto y validar en un documento aparte; definirse por un índice.
+- **Fuente de datos**: dudas sobre la calidad e inestabilidad de ítems en Latinobarómetro; LAPOP como alternativa.
+- **Encuesta propia**: medir con un instrumento diseñado para ello, como el Scanlon-Monash (transversal o panel).
+- **Alcance analítico**: datos útiles para lo descriptivo; arriesgado modelar cohesión frente a PIB o desigualdad.
+- **Secuencia**: primero concepto y medición; con un índice sólido, recién incorporar variables contextuales.
+
+## {.center}
+
+::: {.r-fit-text}
+¡Muchas gracias!
+:::
