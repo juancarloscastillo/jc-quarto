@@ -1,0 +1,21 @@
+---
+title : "Internal and external attributions of poverty and wealth."
+date : "2007-01-01"
+author : "Castillo, Juan-Carlos & Schneider, Simone"
+categories : ["Report"]
+publication : " International Social Justice Project - Working Paper (131). Berlin Humboldt University"
+publication_short : " International Social Justice Project - Working Paper (131). Berlin Humboldt University"
+abstract : "(Abstract not available)"
+abstract_short : ""
+about:
+  template: marquee
+---
+---
+
+
+::: {.callout-note title="How to cite this work"}
+
+Castillo, Juan-Carlos & Schneider, Simone (2007). *Internal and external attributions of poverty and wealth.*.  International Social Justice Project - Working Paper (131). Berlin Humboldt University
+
+:::
+

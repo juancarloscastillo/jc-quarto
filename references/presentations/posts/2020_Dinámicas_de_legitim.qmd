@@ -1,0 +1,23 @@
+---
+title : "Dinámicas de legitimación: Percepción de desigualdad actual y justificación de desigualdad futura"
+date : "2020-06-01"
+author : "Iturra, Julio & Castillo, Juan-Carlos"
+categories : ["Presentation"]
+publication : " Seminario ELSOC Cambio Social en Chile . Santiago ( Online"
+publication_short : " Seminario ELSOC Cambio Social en Chile . Santiago ( Online"
+abstract : "(Abstract not available)"
+abstract_short : ""
+about:
+  template: marquee
+---
+---
+[
+Github Repo](https://github.com/jciturras/dinamic-legit)
+
+
+::: {.callout-note title="How to cite this work"}
+
+Iturra, Julio & Castillo, Juan-Carlos (2020). *Dinámicas de legitimación: Percepción de desigualdad actual y justificación de desigualdad futura*.  Seminario ELSOC Cambio Social en Chile . Santiago ( Online
+
+:::
+

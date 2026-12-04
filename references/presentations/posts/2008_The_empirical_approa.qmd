@@ -1,0 +1,21 @@
+---
+title : "The empirical approach to the study of social justice: A research agenda for Latin America"
+date : "2008-02-01"
+author : "Castillo, J.; Muhleck, K. & Wegener, B."
+categories : ["Presentation"]
+publication : " Seminar of the Regional Bureau for Latin America and the Caribbean of United Nations Development Program (RBLAC-UNDP) . Mexico"
+publication_short : " Seminar of the Regional Bureau for Latin America and the Caribbean of United Nations Development Program (RBLAC-UNDP) . Mexico"
+abstract : "(Abstract not available)"
+abstract_short : ""
+about:
+  template: marquee
+---
+---
+
+
+::: {.callout-note title="How to cite this work"}
+
+Castillo, J.; Muhleck, K. & Wegener, B. (2008). *The empirical approach to the study of social justice: A research agenda for Latin America*.  Seminar of the Regional Bureau for Latin America and the Caribbean of United Nations Development Program (RBLAC-UNDP) . Mexico
+
+:::
+

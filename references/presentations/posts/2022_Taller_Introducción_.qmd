@@ -1,5 +1,5 @@
 ---
-title : "Taller Introducción a La Ciencia Abierta: Pre-Registros y Pre-Prints"
+title : "Taller Introducción a la Ciencia Abierta: Pre-registros y Pre-prints"
 date : "2022-01-01"
 author : "Castillo, Juan-Carlos & Iturra, Julio"
 categories : ["Presentation"]
@@ -20,7 +20,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Castillo, Juan-Carlos & Iturra, Julio (2022). *Taller Introducción a La Ciencia Abierta: Pre-Registros y Pre-Prints*.  Laboratorio de Investigación Social Abierta (LISA) - COES . Santiago, Facultad de Economía, Universidad de Chile.
+Castillo, Juan-Carlos & Iturra, Julio (2022). *Taller Introducción a la Ciencia Abierta: Pre-registros y Pre-prints*.  Laboratorio de Investigación Social Abierta (LISA) - COES . Santiago, Facultad de Economía, Universidad de Chile.
 
 :::
 

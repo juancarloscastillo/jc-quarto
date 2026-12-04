@@ -1,0 +1,21 @@
+---
+title : "The legitimacy of the distributive system: a comparison of Germany and Chile"
+date : "2008-07-01"
+author : "Castillo, J. & Schneider, S."
+categories : ["Conference paper"]
+publication : " . Paris"
+publication_short : " . Paris"
+abstract : "(Abstract not available)"
+abstract_short : ""
+about:
+  template: marquee
+---
+---
+
+
+::: {.callout-note title="How to cite this work"}
+
+Castillo, J. & Schneider, S. (2008). *The legitimacy of the distributive system: a comparison of Germany and Chile*.  . Paris
+
+:::
+

@@ -1,0 +1,20 @@
+---
+title : "Prevención en salud mental en la Atención Primaria de Salud"
+date : "2015-01-01"
+author : "Ajraz, Nassim & Sanchez, Natalia"
+categories : ["Manuscript"]
+publication : " Taller titulación - pregrado sociología - Pontificia Universidad Católica de Chile. Santiago de Chile"
+publication_short : " Taller titulación - pregrado sociología - Pontificia Universidad Católica de Chile. Santiago de Chile"
+abstract : "(Abstract not available)"
+abstract_short : ""
+about:
+  template: marquee
+---
+
+
+::: {.callout-note title="How to cite this work"}
+
+Ajraz, Nassim & Sanchez, Natalia (2015). *Prevención en salud mental en la Atención Primaria de Salud*.  Taller titulación - pregrado sociología - Pontificia Universidad Católica de Chile. Santiago de Chile
+
+:::
+

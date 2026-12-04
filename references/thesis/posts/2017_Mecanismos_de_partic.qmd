@@ -1,0 +1,20 @@
+---
+title : "Mecanismos de participación ciudadana"
+date : "2017-01-01"
+author : "Moller, Alonso & Zuniga, Gabriela"
+categories : ["Manuscript"]
+publication : " Taller titulación - pregrado sociología - Pontificia Universidad Católica de Chile. Santiago de Chile"
+publication_short : " Taller titulación - pregrado sociología - Pontificia Universidad Católica de Chile. Santiago de Chile"
+abstract : "(Abstract not available)"
+abstract_short : ""
+about:
+  template: marquee
+---
+
+
+::: {.callout-note title="How to cite this work"}
+
+Moller, Alonso & Zuniga, Gabriela (2017). *Mecanismos de participación ciudadana*.  Taller titulación - pregrado sociología - Pontificia Universidad Católica de Chile. Santiago de Chile
+
+:::
+

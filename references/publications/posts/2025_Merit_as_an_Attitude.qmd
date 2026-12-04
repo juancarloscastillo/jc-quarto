@@ -1,5 +1,5 @@
 ---
-title : "Merit as an Attitude: Chilean School Communities’ Repertoires and the Perception of the “Good Student” in a Post-Pandemic Scenario"
+title : "Merit as an Attitude: Chilean School Communities’ Repertoires and the Perception of the “Good Student” in a Post-pandemic Scenario"
 date : "2025-09-01"
 author : "Davila, Camila Moyano; Alarcon-Arcos, Samanta; Angelcos, Nicolas; Castillo, J-C & Salgado, Mauricio"
 categories : ["Journal Article"]
@@ -17,7 +17,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Davila, Camila Moyano; Alarcon-Arcos, Samanta; Angelcos, Nicolas; Castillo, J-C & Salgado, Mauricio (2025). *Merit as an Attitude: Chilean School Communities’ Repertoires and the Perception of the “Good Student” in a Post-Pandemic Scenario*. Social Justice Research, 38(3) 264--289  [https://doi.org/10.1007/s11211-025-00456-2](https://doi.org/10.1007/s11211-025-00456-2)
+Davila, Camila Moyano; Alarcon-Arcos, Samanta; Angelcos, Nicolas; Castillo, J-C & Salgado, Mauricio (2025). *Merit as an Attitude: Chilean School Communities’ Repertoires and the Perception of the “Good Student” in a Post-pandemic Scenario*. Social Justice Research, 38(3) 264--289  [https://doi.org/10.1007/s11211-025-00456-2](https://doi.org/10.1007/s11211-025-00456-2)
 
 :::
 

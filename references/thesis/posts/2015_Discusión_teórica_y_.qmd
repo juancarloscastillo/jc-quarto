@@ -1,0 +1,20 @@
+---
+title : "Discusión teórica y empírica sobre la élite económica chilena"
+date : "2015-01-01"
+author : "Amenabar, Josefina & Sanchez, Javiera"
+categories : ["Manuscript"]
+publication : " Taller titulación - pregrado sociología - Pontificia Universidad Católica de Chile. Santiago de Chile"
+publication_short : " Taller titulación - pregrado sociología - Pontificia Universidad Católica de Chile. Santiago de Chile"
+abstract : "(Abstract not available)"
+abstract_short : ""
+about:
+  template: marquee
+---
+
+
+::: {.callout-note title="How to cite this work"}
+
+Amenabar, Josefina & Sanchez, Javiera (2015). *Discusión teórica y empírica sobre la élite económica chilena*.  Taller titulación - pregrado sociología - Pontificia Universidad Católica de Chile. Santiago de Chile
+
+:::
+

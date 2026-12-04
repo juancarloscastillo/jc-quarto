@@ -3,8 +3,8 @@ title : "Justice Ideologies and Attributions of Poverty in Comparative Perspecti
 date : "2007-07-01"
 author : "Castillo, Juan-Carlos"
 categories : ["Conference paper"]
-publication : " Law and Society in the 21st Century. Berlin, Humboldt University"
-publication_short : " Law and Society in the 21st Century. Berlin, Humboldt University"
+publication : " . Berlin, Humboldt University"
+publication_short : " . Berlin, Humboldt University"
 abstract : "(Abstract not available)"
 abstract_short : ""
 about:
@@ -15,7 +15,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Castillo, Juan-Carlos (2007). *Justice Ideologies and Attributions of Poverty in Comparative Perspective*.  Law and Society in the 21st Century. Berlin, Humboldt University
+Castillo, Juan-Carlos (2007). *Justice Ideologies and Attributions of Poverty in Comparative Perspective*.  . Berlin, Humboldt University
 
 :::
 

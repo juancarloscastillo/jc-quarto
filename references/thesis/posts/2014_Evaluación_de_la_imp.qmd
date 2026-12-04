@@ -1,0 +1,20 @@
+---
+title : "Evaluación de la implementación, gestión y utilización de la Ley 20.500"
+date : "2014-01-01"
+author : "Acevedo, Veronica & Arellano, Candela"
+categories : ["Manuscript"]
+publication : " Taller titulación - pregrado sociología - Pontificia Universidad Católica de Chile. Santiago de Chile"
+publication_short : " Taller titulación - pregrado sociología - Pontificia Universidad Católica de Chile. Santiago de Chile"
+abstract : "(Abstract not available)"
+abstract_short : ""
+about:
+  template: marquee
+---
+
+
+::: {.callout-note title="How to cite this work"}
+
+Acevedo, Veronica & Arellano, Candela (2014). *Evaluación de la implementación, gestión y utilización de la Ley 20.500*.  Taller titulación - pregrado sociología - Pontificia Universidad Católica de Chile. Santiago de Chile
+
+:::
+

@@ -1,0 +1,21 @@
+---
+title : "¿Consenso o conflicto acerca de la distribución? La legitimación de la desigualdad económica en Chile en perspectiva comparada"
+date : "2009-04-01"
+author : "Castillo, Juan-Carlos"
+categories : ["Presentation"]
+publication : " . Lima, Universidad Católica"
+publication_short : " . Lima, Universidad Católica"
+abstract : "(Abstract not available)"
+abstract_short : ""
+about:
+  template: marquee
+---
+---
+
+
+::: {.callout-note title="How to cite this work"}
+
+Castillo, Juan-Carlos (2009). *¿Consenso o conflicto acerca de la distribución? La legitimación de la desigualdad económica en Chile en perspectiva comparada*.  . Lima, Universidad Católica
+
+:::
+

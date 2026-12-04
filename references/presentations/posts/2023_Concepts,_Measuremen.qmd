@@ -17,7 +17,7 @@ about:
 ---
 # ---
 
-![](https://ocscoes.github.io/presentaciones/images/ISA.png)textbackslashtextbackslash 
+![](https://ocscoes.github.io/presentaciones/images/ISA.png)
 
 ## Documento de presentación
 

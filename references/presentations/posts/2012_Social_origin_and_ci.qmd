@@ -1,0 +1,21 @@
+---
+title : "Social origin and citizenship participation in Latin American schools"
+date : "2012-04-01"
+author : "Castillo, J.; Cox, C.; Bascope, M.; Miranda, D. & Escobar, J."
+categories : ["Conference paper"]
+publication : " . Vancouver"
+publication_short : " . Vancouver"
+abstract : "(Abstract not available)"
+abstract_short : ""
+about:
+  template: marquee
+---
+---
+
+
+::: {.callout-note title="How to cite this work"}
+
+Castillo, J.; Cox, C.; Bascope, M.; Miranda, D. & Escobar, J. (2012). *Social origin and citizenship participation in Latin American schools*.  . Vancouver
+
+:::
+

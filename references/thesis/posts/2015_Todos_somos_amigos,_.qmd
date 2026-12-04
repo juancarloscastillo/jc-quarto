@@ -1,0 +1,20 @@
+---
+title : "Todos somos amigos, pero unos más que otros   Estudio  exploratorio  sobre  segregación  en  la   sala  de  clases"
+date : "2015-01-01"
+author : "Barros, Maria Jose & Torres, Pablo"
+categories : ["Manuscript"]
+publication : " Taller titulación - pregrado sociología - Pontificia Universidad Católica de Chile. Santiago de Chile"
+publication_short : " Taller titulación - pregrado sociología - Pontificia Universidad Católica de Chile. Santiago de Chile"
+abstract : "(Abstract not available)"
+abstract_short : ""
+about:
+  template: marquee
+---
+
+
+::: {.callout-note title="How to cite this work"}
+
+Barros, Maria Jose & Torres, Pablo (2015). *Todos somos amigos, pero unos más que otros   Estudio  exploratorio  sobre  segregación  en  la   sala  de  clases*.  Taller titulación - pregrado sociología - Pontificia Universidad Católica de Chile. Santiago de Chile
+
+:::
+

@@ -1,0 +1,22 @@
+---
+title : "Herramientas para la apertura del flujo de investigación científica"
+date : "2022-06-01"
+author : "Castillo, Juan-Carlos"
+categories : ["Presentation"]
+publication : " Presentación en el seminario: Ciencia abierta, ¿es ciencia accesible? . Universidad Iberoamericana de México  (Online)"
+publication_short : " Presentación en el seminario: Ciencia abierta, ¿es ciencia accesible? . Universidad Iberoamericana de México  (Online)"
+abstract : "(Abstract not available)"
+abstract_short : ""
+about:
+  template: marquee
+---
+---
+[Github Repo](https://github.com/lisa-coes/presentaciones)
+
+
+::: {.callout-note title="How to cite this work"}
+
+Castillo, Juan-Carlos (2022). *Herramientas para la apertura del flujo de investigación científica*.  Presentación en el seminario: Ciencia abierta, ¿es ciencia accesible? . Universidad Iberoamericana de México  (Online)
+
+:::
+
