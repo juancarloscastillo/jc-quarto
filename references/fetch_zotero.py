@@ -18,6 +18,7 @@ import json
 import os
 import re
 import sys
+import urllib.error
 import urllib.request
 
 GROUP_ID = 5921611
@@ -82,8 +83,18 @@ def fetch(collection_key):
         url = (API.format(g=GROUP_ID, c=collection_key)
                + f"?format=json&include=bibtex,data&sort=date&direction=desc"
                f"&limit={PAGE}&start={start}")
-        with urllib.request.urlopen(urllib.request.Request(url, headers=headers)) as r:
-            page = json.load(r)
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=headers)) as r:
+                page = json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code != 403 or "Zotero-API-Key" not in headers:
+                raise
+            # La key no tiene acceso al grupo: como el grupo es público, se
+            # reintenta sin key.
+            print("AVISO: ZOTERO_API_KEY sin acceso al grupo (403); "
+                  "se continúa sin key.", file=sys.stderr)
+            del headers["Zotero-API-Key"]
+            continue
         items += page
         if len(page) < PAGE:
             return items
