@@ -1,0 +1,96 @@
+# Sincroniza las referencias desde Zotero (grupo jc-academic) una vez al día.
+# Regenera los posts con bibtex2quarto.R; si alguno cambió, renderiza las páginas
+# de referencias y la portada, hace commit en main y GitHub Pages publica /docs.
+# Los .bib son temporales (no se versionan). Ver references/README.md.
+name: Sincronizar referencias desde Zotero
+
+on:
+  schedule:
+    - cron: "0 10 * * *"   # todos los días, 07:00 hora de Chile (UTC-3)
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Regenerar aunque los .bib no hayan cambiado"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: zotero-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Descargar colecciones desde Zotero
+        env:
+          ZOTERO_API_KEY: ${{ secrets.ZOTERO_API_KEY }}
+        run: python3 references/fetch_zotero.py
+
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          use-public-rspm: true
+
+      - name: Cache de paquetes R
+        uses: actions/cache@v4
+        with:
+          path: ${{ env.R_LIBS_USER }}
+          key: r-pkgs-${{ runner.os }}-v1
+
+      - name: Instalar paquetes R
+        run: |
+          Rscript -e 'pkgs <- c("pacman","RefManageR","dplyr","stringr","anytime","tidyr","stringi");
+                      miss <- setdiff(pkgs, rownames(installed.packages()));
+                      if (length(miss)) install.packages(miss)'
+
+      - name: Generar posts (bibtex2quarto.R)
+        run: |
+          # Se regeneran todos: así también desaparecen las referencias borradas en Zotero
+          rm -f references/*/posts/*.qmd
+          Rscript -e 'source("references/bibtex2quarto.R")'
+
+      - name: ¿Cambió algo?
+        id: check
+        run: |
+          if [ -z "$(git status --porcelain -- references)" ] && [ "${{ inputs.force }}" != "true" ]; then
+            echo "Sin cambios en Zotero."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git status --short -- references
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: quarto-dev/quarto-actions/setup@v2
+        if: steps.check.outputs.changed == 'true'
+        with:
+          version: 1.7.33
+
+      - name: Renderizar referencias y portada
+        if: steps.check.outputs.changed == 'true'
+        run: |
+          rm -rf docs/references/*/posts
+          quarto render references
+          quarto render index.qmd
+
+      - name: Commit y push
+        if: steps.check.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A references docs
+          if git diff --cached --quiet; then
+            echo "Nada que commitear."
+            exit 0
+          fi
+          git commit -m "Actualiza referencias desde Zotero"
+          git push
+          # Pedir a Pages que publique /docs (por si el push del bot no lo dispara)
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
+        env:
+          GH_TOKEN: ${{ github.token }}

@@ -145,6 +145,19 @@ bibtex_2academic <- function(bibfile,
       x = mypubs$title
     )
 
+    # Remove BibTeX case-protection braces (e.g. "{Ley}", "{Qué}") from display fields
+    for (col in c("title", "abstract", "mainref", "booktitle", "publisher",
+                  "institution", "school", "editor", "type", "address")) {
+      mypubs[[col]] <- gsub("[{}]", "", mypubs[[col]])
+    }
+    # Some DOIs are stored in Zotero as full URLs ("https://doi.org/10...")
+    mypubs$doi <- sub("^https?://(dx\\.)?doi\\.org/", "", mypubs$doi)
+
+    # Collapse line breaks/tabs in single-line fields (Zotero API keeps them)
+    for (col in c("title", "abstract")) {
+      mypubs[[col]] <- trimws(gsub("\\s+", " ", mypubs[[col]]))
+    }
+
     # Escape internal double-quotes so YAML double-quoted strings stay valid
     mypubs$abstract <- gsub('"', '\\"', mypubs$abstract, fixed = TRUE)
     mypubs$title    <- gsub('"', '\\"', mypubs$title,    fixed = TRUE)
@@ -547,5 +560,6 @@ bibtex_2academic(bibfile  = my_bibfile,
 
 # Run this in R (within your website project folder): 
 
+# python3 references/fetch_zotero.py   # primero: descarga los .bib desde Zotero
 # source("references/bibtex2quarto.R")
 

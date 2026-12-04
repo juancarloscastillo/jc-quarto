@@ -2,3 +2,6 @@
 .Rproj.user
 
 /.luarc.json
+
+# .bib generados por references/fetch_zotero.py (ver references/README.md)
+references/*/*.bib
