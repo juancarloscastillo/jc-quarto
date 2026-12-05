@@ -15,7 +15,7 @@ about:
     - icon: file-slides-fill
       href: https://justicia-distributiva.github.io/factorial-impuestos/presentations/ESRA-milan-2023/presentation-esra-2023.html#1
 ---
-# ---
+---
 
 ![](https://justicia-distributiva.github.io/brechas-genero/presentations/ESRA2023/images/ESRA.png)
 

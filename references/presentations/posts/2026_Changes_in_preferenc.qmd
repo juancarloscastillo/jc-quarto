@@ -1,0 +1,32 @@
+---
+title : "Changes in preferences for market justice and conditional solidarity for public goods: The role of perceptions of meritocracy and privilege"
+date : "2026-07-01"
+author : "Castillo, Juan-Carlos"
+categories : ["Presentation"]
+publication : " Presentation at Interdisciplinary International Dialogue Meeting on Representations of Economic Inequality and Their Consequences . Grenoble"
+publication_short : " Presentation at Interdisciplinary International Dialogue Meeting on Representations of Economic Inequality and Their Consequences . Grenoble"
+abstract : "(Abstract not available)"
+abstract_short : ""
+about:
+  template: marquee
+  links:
+    - icon: github
+      href: https://github.com/jus-mer/project-presentations
+    - icon: file-slides-fill
+      href: https://jus-mer.github.io/project-presentations/grenoble2026/grenoble2026.html
+---
+---
+
+## Documento de presentación
+
+(F para pantalla completa)
+
+<iframe width="700"  height="450" src="https://jus-mer.github.io/project-presentations/grenoble2026/grenoble2026.html" title="Presentation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+
+::: {.callout-note title="How to cite this work"}
+
+Castillo, Juan-Carlos (2026). *Changes in preferences for market justice and conditional solidarity for public goods: The role of perceptions of meritocracy and privilege*.  Presentation at Interdisciplinary International Dialogue Meeting on Representations of Economic Inequality and Their Consequences . Grenoble
+
+:::
+

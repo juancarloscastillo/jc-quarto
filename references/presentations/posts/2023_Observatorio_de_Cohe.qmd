@@ -1,0 +1,32 @@
+---
+title : "Observatorio de Cohesión Social"
+date : "2023-11-01"
+author : "Castillo, Juan-Carlos & Carrasco, Kevin"
+categories : ["Presentation"]
+publication : " Presentación en X Conferencia Internacional COES 2023 . Santiago"
+publication_short : " Presentación en X Conferencia Internacional COES 2023 . Santiago"
+abstract : "(Abstract not available)"
+abstract_short : ""
+about:
+  template: marquee
+  links:
+    - icon: github
+      href: https://github.com/ocscoes/presentaciones
+    - icon: file-slides-fill
+      href: https://ocscoes.github.io/presentaciones/observatorio-cohesion-coes2023.html
+---
+---
+
+## Documento de presentación
+
+(F para pantalla completa)
+
+<iframe width="700"  height="450" src="https://ocscoes.github.io/presentaciones/observatorio-cohesion-coes2023.html" title="Presentation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+
+::: {.callout-note title="How to cite this work"}
+
+Castillo, Juan-Carlos & Carrasco, Kevin (2023). *Observatorio de Cohesión Social*.  Presentación en X Conferencia Internacional COES 2023 . Santiago
+
+:::
+

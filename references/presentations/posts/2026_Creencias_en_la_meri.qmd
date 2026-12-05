@@ -1,0 +1,32 @@
+---
+title : "Creencias en la meritocracia en la etapa escolar: Conceptos, medición e invarianza"
+date : "2026-01-01"
+author : "Laffert, Andreas; Castillo, Juan-Carlos; Canales, Rene; Urzua, Tomas & Carrasco, Kevin"
+categories : ["Presentation"]
+publication : " Ponencia en Segundo Congreso Internacional de la Asociación Chilena de Metodología, Medición y Evaluación (ACMME) . La Serena"
+publication_short : " Ponencia en Segundo Congreso Internacional de la Asociación Chilena de Metodología, Medición y Evaluación (ACMME) . La Serena"
+abstract : "(Abstract not available)"
+abstract_short : ""
+about:
+  template: marquee
+  links:
+    - icon: github
+      href: https://github.com/educacion-meritocracia/merit-factorial
+    - icon: file-slides-fill
+      href: https://educacion-meritocracia.github.io/merit-factorial/presentations/ACMME_2026/acmme_2026.html
+---
+---
+
+## Documento de presentación
+
+(F para pantalla completa)
+
+<iframe width="700"  height="450" src="https://educacion-meritocracia.github.io/merit-factorial/presentations/ACMME_2026/acmme_2026.html" title="Presentation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+
+::: {.callout-note title="How to cite this work"}
+
+Laffert, Andreas; Castillo, Juan-Carlos; Canales, Rene; Urzua, Tomas & Carrasco, Kevin (2026). *Creencias en la meritocracia en la etapa escolar: Conceptos, medición e invarianza*.  Ponencia en Segundo Congreso Internacional de la Asociación Chilena de Metodología, Medición y Evaluación (ACMME) . La Serena
+
+:::
+

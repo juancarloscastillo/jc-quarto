@@ -15,7 +15,7 @@ about:
     - icon: file-slides-fill
       href: https://ocscoes.github.io/presentaciones/FGZ-Bremen-2024.html
 ---
-# ---
+---
 
 - [FGZ News report](https://fgz-risc-data.de/en/news/message/internationalisierung-erfolgreicher-workshop-des-fdz-fgz)
 

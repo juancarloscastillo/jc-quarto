@@ -1,0 +1,32 @@
+---
+title : "Meritocracia, preferencias redistributivas y socialización política escolar"
+date : "2022-11-01"
+author : "Castillo, Juan-Carlos; Salgado, Mauricio & Carrasco, Kevin"
+categories : ["Presentation"]
+publication : " Ponencia en Conferencia Internacional COES 2022 . Santiago"
+publication_short : " Ponencia en Conferencia Internacional COES 2022 . Santiago"
+abstract : "(Abstract not available)"
+abstract_short : ""
+about:
+  template: marquee
+  links:
+    - icon: github
+      href: https://github.com/educacion-meritocracia/meritocracia-escuela-agencia
+    - icon: file-slides-fill
+      href: https://educacion-meritocracia.github.io/meritocracia-escuela-agencia/presentations/presentacion-coes-conf-2022/presentacion-edumer.html
+---
+---
+
+## Documento de presentación
+
+(F para pantalla completa)
+
+<iframe width="700"  height="450" src="https://educacion-meritocracia.github.io/meritocracia-escuela-agencia/presentations/presentacion-coes-conf-2022/presentacion-edumer.html" title="Presentation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+
+::: {.callout-note title="How to cite this work"}
+
+Castillo, Juan-Carlos; Salgado, Mauricio & Carrasco, Kevin (2022). *Meritocracia, preferencias redistributivas y socialización política escolar*.  Ponencia en Conferencia Internacional COES 2022 . Santiago
+
+:::
+

@@ -1,0 +1,32 @@
+---
+title : "Conceptualizing and measuring meritocracy: Background, developments and extensions"
+date : "2026-09-01"
+author : "Castillo, Juan-Carlos & Urzua, Tomas"
+categories : ["Presentation"]
+publication : " Online presentation for the EDUMERIT ERC Project, Tallinn University . Online"
+publication_short : " Online presentation for the EDUMERIT ERC Project, Tallinn University . Online"
+abstract : "(Abstract not available)"
+abstract_short : ""
+about:
+  template: marquee
+  links:
+    - icon: github
+      href: https://github.com/jus-mer/project-presentations
+    - icon: file-slides-fill
+      href: https://jus-mer.github.io/project-presentations/irc-presentation/irc-presentation.html
+---
+---
+
+## Documento de presentación
+
+(F para pantalla completa)
+
+<iframe width="700"  height="450" src="https://jus-mer.github.io/project-presentations/irc-presentation/irc-presentation.html" title="Presentation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+
+::: {.callout-note title="How to cite this work"}
+
+Castillo, Juan-Carlos & Urzua, Tomas (2026). *Conceptualizing and measuring meritocracy: Background, developments and extensions*.  Online presentation for the EDUMERIT ERC Project, Tallinn University . Online
+
+:::
+

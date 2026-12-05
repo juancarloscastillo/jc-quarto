@@ -15,7 +15,7 @@ about:
     - icon: file-slides-fill
       href: https://educacion-meritocracia.github.io/meritocracia-escuela-agencia/presentations//demosal2023/demosal2023.html
 ---
-# ---
+---
 ## Documento de presentación
 
 (F para pantalla completa)

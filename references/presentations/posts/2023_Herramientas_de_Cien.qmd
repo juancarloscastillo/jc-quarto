@@ -1,0 +1,32 @@
+---
+title : "Herramientas de Ciencia Abierta"
+date : "2023-11-01"
+author : "Castillo, Juan-Carlos"
+categories : ["Presentation"]
+publication : " Taller Herramientas de Ciencia Abierta - Núcleo Milenio NUDOS . Santiago"
+publication_short : " Taller Herramientas de Ciencia Abierta - Núcleo Milenio NUDOS . Santiago"
+abstract : "(Abstract not available)"
+abstract_short : ""
+about:
+  template: marquee
+  links:
+    - icon: github
+      href: https://github.com/lisa-coes/presentaciones
+    - icon: file-slides-fill
+      href: https://lisa-coes.github.io/presentaciones/Nudos-herramientas-Nov2023/Nudos-herramientas-Nov2023.html
+---
+---
+
+## Documento de presentación
+
+(F para pantalla completa)
+
+<iframe width="700"  height="450" src="https://lisa-coes.github.io/presentaciones/Nudos-herramientas-Nov2023/Nudos-herramientas-Nov2023.html" title="Presentation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+
+::: {.callout-note title="How to cite this work"}
+
+Castillo, Juan-Carlos (2023). *Herramientas de Ciencia Abierta*.  Taller Herramientas de Ciencia Abierta - Núcleo Milenio NUDOS . Santiago
+
+:::
+

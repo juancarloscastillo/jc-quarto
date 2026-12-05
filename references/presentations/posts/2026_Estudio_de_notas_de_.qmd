@@ -1,0 +1,32 @@
+---
+title : "Estudio de notas de la Facultad de Ciencias Sociales: Presentación de resultados"
+date : "2026-06-01"
+author : "Urzua, Tomas"
+categories : ["Presentation"]
+publication : " Presentación final DataSOC, Facultad de Ciencias Sociales, Universidad de Chile . Santiago"
+publication_short : " Presentación final DataSOC, Facultad de Ciencias Sociales, Universidad de Chile . Santiago"
+abstract : "(Abstract not available)"
+abstract_short : ""
+about:
+  template: marquee
+  links:
+    - icon: github
+      href: https://github.com/data-soc/estudio-notas
+    - icon: file-slides-fill
+      href: https://data-soc.github.io/estudio-notas/output/presentations/pres-final/pres-final.html
+---
+---
+
+## Documento de presentación
+
+(F para pantalla completa)
+
+<iframe width="700"  height="450" src="https://data-soc.github.io/estudio-notas/output/presentations/pres-final/pres-final.html" title="Presentation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+
+::: {.callout-note title="How to cite this work"}
+
+Urzua, Tomas (2026). *Estudio de notas de la Facultad de Ciencias Sociales: Presentación de resultados*.  Presentación final DataSOC, Facultad de Ciencias Sociales, Universidad de Chile . Santiago
+
+:::
+

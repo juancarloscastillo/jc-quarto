@@ -1,0 +1,32 @@
+---
+title : "Preferences for market-based welfare: Disentangling the role of merit and privilege beliefs in Chile"
+date : "2026-06-01"
+author : "Laffert, Andreas; Castillo, Juan-Carlos; Canales, Rene & Urzua, Tomas"
+categories : ["Presentation"]
+publication : " Presentation at WARN Online Workshop: Methods in Welfare Attitudes Research . Online"
+publication_short : " Presentation at WARN Online Workshop: Methods in Welfare Attitudes Research . Online"
+abstract : "Background and relevance. The commodification of social welfare has reshaped not only how services are delivered but also the moral frameworks through which citizens evaluate who deserves what and why. Comparative welfare state research has increasingly documented that marketization generates policy feedback effects on public attitudes, strengthening support for market-based allocation of core services such as health, education, and pensions; a phenomenon captured by the concept of market justice preferences. Within this moral economy framework, criteria of deservingness play a central role in mediating the ways in which structural conditions shape welfare attitudes. Drawing on the NICER framework, this paper focuses on the effort dimension of deservingness, operationalized through meritocratic beliefs, as a key normative driver of preferences for market justice. Chile offers a paradigmatic case: decades of deep welfare commodification have institutionalized individual responsibility as the dominant principle in pensions, education, and health, making it an especially fertile context for examining how meritocracy legitimizes market-based access to welfare. Research question and objective. This study examines how multidimensional meritocratic beliefs, encompassing both meritocratic and non-meritocratic (privilege-based) perceptions and preferences, shape support for market-based welfare across three domains: health, education, and pensions. A key contribution is the explicit inclusion of non-meritocratic beliefs (i.e., perceptions and endorsements of privilege as a mechanism of social advancement), which the existing literature has largely sidelined. Data and methods. We analyze cross-sectional data from a survey of urban Chilean adults (N = 2,557). Market justice preferences are measured using items that assess the perceived fairness of income-based access to health, education, and pensions. Meritocratic beliefs are operationalized following a multidimensional approach, distinguishing between meritocratic (effort and talent are rewarded) and non-meritocratic (privilege and connections drive success) perceptions and preferences. Structural equation modeling (SEM) is used to estimate the associations between these four belief dimensions and market justice preferences. Findings and implications. Results show that meritocratic perceptions are positively associated with market justice preferences, replicating prior findings. Non-meritocratic perceptions (perceiving privilege) are negatively associated, suggesting that awareness of unearned advantage undermines support for market allocation. Meritocratic preferences show no significant effect, possibly due to limited variance. Notably, the strongest effect is observed for non-meritocratic preferences: individuals who endorse privilege as a legitimate basis for social reward show significantly higher market-justice preferences, the largest effect in the model. These findings extend our understanding of how deservingness beliefs operate across welfare domains, and highlight that embracing non-meritocratic principles does not necessarily imply opposition to market-based welfare. Methodologically, the study advances the importance of disaggregating meritocratic beliefs into normative and descriptive dimensions in the study of welfare attitudes."
+abstract_short : ""
+about:
+  template: marquee
+  links:
+    - icon: github
+      href: https://github.com/jus-mer/multidimensional-meritocracy-mjp
+    - icon: file-slides-fill
+      href: https://jus-mer.github.io/multidimensional-meritocracy-mjp/presentations/WARN/warn-workshop.html
+---
+---
+
+## Documento de presentación
+
+(F para pantalla completa)
+
+<iframe width="700"  height="450" src="https://jus-mer.github.io/multidimensional-meritocracy-mjp/presentations/WARN/warn-workshop.html" title="Presentation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+
+::: {.callout-note title="How to cite this work"}
+
+Laffert, Andreas; Castillo, Juan-Carlos; Canales, Rene & Urzua, Tomas (2026). *Preferences for market-based welfare: Disentangling the role of merit and privilege beliefs in Chile*.  Presentation at WARN Online Workshop: Methods in Welfare Attitudes Research . Online
+
+:::
+

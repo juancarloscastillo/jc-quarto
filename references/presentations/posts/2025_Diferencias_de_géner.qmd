@@ -1,0 +1,32 @@
+---
+title : "Diferencias de género en la autoeficacia digital en la escuela en 52 países"
+date : "2025-03-01"
+author : "Miranda, Daniel; Tobar, Nicolas; Urzua, Tomas; Aguayo, Ismael & Castillo, Juan-Carlos"
+categories : ["Presentation"]
+publication : " Ponencia en VIII Seminario Internacional DEMOSAL . Río de Janeiro"
+publication_short : " Ponencia en VIII Seminario Internacional DEMOSAL . Río de Janeiro"
+abstract : "(Abstract not available)"
+abstract_short : ""
+about:
+  template: marquee
+  links:
+    - icon: github
+      href: https://github.com/milenio-nudos/pisa_study_cl
+    - icon: file-slides-fill
+      href: https://milenio-nudos.github.io/pisa_study_cl/output/presentations/demosal_2025/docs.html
+---
+---
+
+## Documento de presentación
+
+(F para pantalla completa)
+
+<iframe width="700"  height="450" src="https://milenio-nudos.github.io/pisa_study_cl/output/presentations/demosal_2025/docs.html" title="Presentation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+
+::: {.callout-note title="How to cite this work"}
+
+Miranda, Daniel; Tobar, Nicolas; Urzua, Tomas; Aguayo, Ismael & Castillo, Juan-Carlos (2025). *Diferencias de género en la autoeficacia digital en la escuela en 52 países*.  Ponencia en VIII Seminario Internacional DEMOSAL . Río de Janeiro
+
+:::
+

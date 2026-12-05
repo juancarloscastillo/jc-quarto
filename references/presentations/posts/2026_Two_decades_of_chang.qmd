@@ -1,0 +1,32 @@
+---
+title : "Two decades of changes in social cohesion in Latin America (2004-2023)"
+date : "2026-04-01"
+author : "Castillo, Juan-Carlos; Iturra, Julio; Cortes, Gabriel & Urzua, Tomas"
+categories : ["Presentation"]
+publication : " Presentation at Universität Bremen . Bremen"
+publication_short : " Presentation at Universität Bremen . Bremen"
+abstract : "(Abstract not available)"
+abstract_short : ""
+about:
+  template: marquee
+  links:
+    - icon: github
+      href: https://github.com/ocscoes/paper-proyecto-cierre
+    - icon: file-slides-fill
+      href: https://ocscoes.github.io/paper-proyecto-cierre/presentations/bremen-meeting/bremen-meeting.html
+---
+---
+
+## Documento de presentación
+
+(F para pantalla completa)
+
+<iframe width="700"  height="450" src="https://ocscoes.github.io/paper-proyecto-cierre/presentations/bremen-meeting/bremen-meeting.html" title="Presentation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+
+::: {.callout-note title="How to cite this work"}
+
+Castillo, Juan-Carlos; Iturra, Julio; Cortes, Gabriel & Urzua, Tomas (2026). *Two decades of changes in social cohesion in Latin America (2004-2023)*.  Presentation at Universität Bremen . Bremen
+
+:::
+

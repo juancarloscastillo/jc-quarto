@@ -1,0 +1,32 @@
+---
+title : "Justicia en la evaluación escolar: Un experimento de encuesta"
+date : "2024-11-01"
+author : "Castillo, Juan-Carlos; Nunez, Maria Fernanda; Carrasco, Kevin; Diaz, Jesus; Gonzalez, Javiera & Laffert, Andreas"
+categories : ["Presentation"]
+publication : " Ponencia en XI Conferencia Internacional COES . Santiago"
+publication_short : " Ponencia en XI Conferencia Internacional COES . Santiago"
+abstract : "Este estudio investiga la percepción de justicia en las notas escolares desde la perspectiva de los estudiantes, un ámbito poco explorado en el contexto educativo chileno. La investigación se enmarca en la creciente preocupación por cómo se perciben las desigualdades en el sistema educativo, donde la justicia distributiva ha sido tradicionalmente analizada en el contexto de la población adulta y la distribución de salarios. Sin embargo, hasta ahora existe escasa evidencia sobre cómo los estudiantes perciben la equidad en la asignación de calificaciones. En la escuela, los estudios sobre justicia han enfocado mayormente en el profesorado, considerando su preparación pedagógica y las tensiones dentro del sistema educativo chileno. Asimismo, se ha explorado la relación entre justicia y movilidad social, destacando la influencia del principio meritocrático en la percepción de desigualdades. Evidencia internacional sugiere que las percepciones de justicia en las calificaciones están estratificadas socioeconómicamente y varían según el género, con las estudiantes mujeres tendiendo a percibir sus notas como más justas en comparación con sus compañeros varones. En Chile, estudios recientes muestran que las percepciones de desigualdad salarial entre estudiantes también median la relación entre su estatus social y las evaluaciones de justicia. Este estudio se propone explorar las sensaciones de (in)justicia de los estudiantes chilenos en sus notas, en un contexto educativo caracterizado por alta segregación y desigualdad. Para ello introduce un análisis de justicia en las notas escolares basado en el índice de evaluación de justicia, que mide la justicia (J) como el logaritmo del ratio entre la calificación obtenida por el estudiante y la que este considera justa. Este enfoque permite identificar tres posibles sensaciones: injusticia por sub-recompensa (J < 0), justicia perfecta (J = 0) e injusticia por sobre-recompensa (J > 0). Utilizando datos de la encuesta \"Educación y Meritocracia - EDUMER\" (N=902), se realizarán análisis descriptivos y bivariados para observar cómo las percepciones de justicia varían según género, curso, capital cultural, composición socioeconómica del hogar y creencias en la meritocracia. Finalmente, se presentarán modelos multivariados que exploren los efectos de estas variables en las evaluaciones de justicia escolar."
+abstract_short : ""
+about:
+  template: marquee
+  links:
+    - icon: github
+      href: https://github.com/educacion-meritocracia/just-school
+    - icon: file-slides-fill
+      href: https://educacion-meritocracia.github.io/just-school/conferencias/coes/presentacion_justicia_notas.html
+---
+---
+
+## Documento de presentación
+
+(F para pantalla completa)
+
+<iframe width="700"  height="450" src="https://educacion-meritocracia.github.io/just-school/conferencias/coes/presentacion_justicia_notas.html" title="Presentation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+
+::: {.callout-note title="How to cite this work"}
+
+Castillo, Juan-Carlos; Nunez, Maria Fernanda; Carrasco, Kevin; Diaz, Jesus; Gonzalez, Javiera & Laffert, Andreas (2024). *Justicia en la evaluación escolar: Un experimento de encuesta*.  Ponencia en XI Conferencia Internacional COES . Santiago
+
+:::
+

@@ -1,0 +1,32 @@
+---
+title : "Informe medición de cohesión social a partir de datos ELSOC"
+date : "2021-04-01"
+author : "Carrasco, Kevin"
+categories : ["Presentation"]
+publication : " Presentación al Directorio COES . Santiago"
+publication_short : " Presentación al Directorio COES . Santiago"
+abstract : "(Abstract not available)"
+abstract_short : ""
+about:
+  template: marquee
+  links:
+    - icon: github
+      href: https://github.com/ocscoes/presentaciones
+    - icon: file-slides-fill
+      href: https://ocscoes.github.io/presentaciones/Presentaci%C3%B3n-informe-medicion.html
+---
+---
+
+## Documento de presentación
+
+(F para pantalla completa)
+
+<iframe width="700"  height="450" src="https://ocscoes.github.io/presentaciones/Presentaci%C3%B3n-informe-medicion.html" title="Presentation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+
+::: {.callout-note title="How to cite this work"}
+
+Carrasco, Kevin (2021). *Informe medición de cohesión social a partir de datos ELSOC*.  Presentación al Directorio COES . Santiago
+
+:::
+

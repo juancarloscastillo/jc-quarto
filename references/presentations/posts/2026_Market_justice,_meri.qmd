@@ -1,0 +1,32 @@
+---
+title : "Market justice, meritocracy & deservingness: Agenda & work in progress"
+date : "2026-04-01"
+author : "Castillo, Juan-Carlos; Laffert, Andreas & Urzua, Tomas"
+categories : ["Presentation"]
+publication : " Seminar presentation, Freie Universität Berlin . Berlin"
+publication_short : " Seminar presentation, Freie Universität Berlin . Berlin"
+abstract : "(Abstract not available)"
+abstract_short : ""
+about:
+  template: marquee
+  links:
+    - icon: github
+      href: https://github.com/jus-mer/stratification-market-justice
+    - icon: file-slides-fill
+      href: https://jus-mer.github.io/stratification-market-justice/presentations/FU_april_2026/FU_april_2026.html
+---
+---
+
+## Documento de presentación
+
+(F para pantalla completa)
+
+<iframe width="700"  height="450" src="https://jus-mer.github.io/stratification-market-justice/presentations/FU_april_2026/FU_april_2026.html" title="Presentation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+
+::: {.callout-note title="How to cite this work"}
+
+Castillo, Juan-Carlos; Laffert, Andreas & Urzua, Tomas (2026). *Market justice, meritocracy & deservingness: Agenda & work in progress*.  Seminar presentation, Freie Universität Berlin . Berlin
+
+:::
+

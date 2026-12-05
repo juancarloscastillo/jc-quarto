@@ -15,7 +15,7 @@ about:
     - icon: file-slides-fill
       href: l
 ---
-# ---
+---
 ![](/images/congsoc2024-edumer.png)
 
 ## Documento de presentación

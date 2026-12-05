@@ -1,0 +1,32 @@
+---
+title : "Diseño conjoint survey experiment: Desigualdad y merecimiento en educación superior en Chile"
+date : "2026-01-01"
+author : "Castillo, Juan-Carlos; Laffert, Andreas & Canales, Rene"
+categories : ["Presentation"]
+publication : " Presentación en Workshop Enfoques experimentales sobre redistribución y merecimiento . Santiago"
+publication_short : " Presentación en Workshop Enfoques experimentales sobre redistribución y merecimiento . Santiago"
+abstract : "(Abstract not available)"
+abstract_short : ""
+about:
+  template: marquee
+  links:
+    - icon: github
+      href: https://github.com/ocscoes/presentaciones
+    - icon: file-slides-fill
+      href: https://ocscoes.github.io/presentaciones/workshop-conjoint/workshop_presentation.html
+---
+---
+
+## Documento de presentación
+
+(F para pantalla completa)
+
+<iframe width="700"  height="450" src="https://ocscoes.github.io/presentaciones/workshop-conjoint/workshop_presentation.html" title="Presentation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+
+::: {.callout-note title="How to cite this work"}
+
+Castillo, Juan-Carlos; Laffert, Andreas & Canales, Rene (2026). *Diseño conjoint survey experiment: Desigualdad y merecimiento en educación superior en Chile*.  Presentación en Workshop Enfoques experimentales sobre redistribución y merecimiento . Santiago
+
+:::
+

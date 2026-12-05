@@ -15,7 +15,7 @@ about:
     - icon: file-slides-fill
       href: https://ocscoes.github.io/presentaciones/global-solidarities-Jan2024/bremen_global_sol2024.html
 ---
-# ---
+---
 ![](https://www.hilfswerft.de/wp-content/uploads/2016/03/universitat-bremen_f.png)
 
 ## Documento de presentación

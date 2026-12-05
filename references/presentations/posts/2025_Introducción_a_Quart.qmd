@@ -1,0 +1,32 @@
+---
+title : "Introducción a Quarto y Github"
+date : "2025-01-01"
+author : "Castillo, Juan-Carlos; Laffert, Andreas & Carrasco, Kevin"
+categories : ["Presentation"]
+publication : " Taller interno EDUMER . Santiago"
+publication_short : " Taller interno EDUMER . Santiago"
+abstract : "(Abstract not available)"
+abstract_short : ""
+about:
+  template: marquee
+  links:
+    - icon: github
+      href: https://github.com/educacion-meritocracia/taller-quarto-github
+    - icon: file-slides-fill
+      href: https://educacion-meritocracia.github.io/taller-quarto-github/intro_quarto_github.html
+---
+---
+
+## Documento de presentación
+
+(F para pantalla completa)
+
+<iframe width="700"  height="450" src="https://educacion-meritocracia.github.io/taller-quarto-github/intro_quarto_github.html" title="Presentation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+
+::: {.callout-note title="How to cite this work"}
+
+Castillo, Juan-Carlos; Laffert, Andreas & Carrasco, Kevin (2025). *Introducción a Quarto y Github*.  Taller interno EDUMER . Santiago
+
+:::
+

@@ -1,0 +1,32 @@
+---
+title : "Medición de percepciones y preferencias sobre meritocracia en etapa escolar en Chile"
+date : "2025-03-01"
+author : "Castillo, Juan-Carlos; Laffert, Andreas & Carrasco, Kevin"
+categories : ["Presentation"]
+publication : " Ponencia en VIII Seminario Internacional DEMOSAL . Río de Janeiro"
+publication_short : " Ponencia en VIII Seminario Internacional DEMOSAL . Río de Janeiro"
+abstract : "La creencia en que las disparidades económicas se justifican por diferencias en elementos meritocráticos — como esfuerzo y talento individual — han sido identificadas como mecanismos clave para explicar la persistencia de las desigualdades. Desde sus comienzos, las instituciones educativas han sido fundamentales en la promoción de este tipo de valores, dado su vínculo con las promesas de movilidad social y mejores oportunidades de vida. Ante los desafíos derivados de las diferentes conceptualizaciones y mediciones de la meritocracia, Castillo et al. proponen un marco conceptual y de medición para evaluar las percepciones y preferencias meritocráticas y no meritocráticas. Con el propósito de contribuir a la investigación empírica sobre la formación de la meritocracia y sus factores relacionados en edades tempranas, este estudio se propone evaluar la aplicabilidad de esta escala en población escolar en Chile, un país caracterizado por una aguda y persistente desigualdad económica y que cuenta un sistema educacional altamente estratificado. Argumentamos en primer lugar que existe una distinción entre percepción y preferencias en la meritocracia. Mientras la percepción se asocia a como las personas observan el funcionamiento de principios meritocráticos en la sociedad (lo que es), las preferencias se refieren a juicios normativos (lo que debería ser). La segunda distinción tiene que ver con elementos meritocráticos y no meritocráticos. En este caso, se considera también que aspectos como el rol de los contactos personales y la riqueza familiar no son necesariamente opuestos a la percepción y valoración del esfuerzo y del talento en la obtención de logros y recompensas. Para poder establecer en qué medida es posible reconocer las distintas dimensiones de la meritocracia en la población escolar se implementará un procedimiento de análisis factorial confirmatorio en datos de estudiantes chilenos. Además, se realizarán estimaciones de invarianza longitudinal entre dos olas de una muestra de estudiantes en Chile. Finalmente, planteamos que los factores meritocráticos se asocian positivamente con las preferencias por justicia de mercado en salud, pensiones y educación, mientras lo opuesto ocurre para los factores no meritocráticos."
+abstract_short : ""
+about:
+  template: marquee
+  links:
+    - icon: github
+      href: https://github.com/educacion-meritocracia/merit-factorial
+    - icon: file-slides-fill
+      href: https://educacion-meritocracia.github.io/merit-factorial/presentations/demosal_2025.html
+---
+---
+
+## Documento de presentación
+
+(F para pantalla completa)
+
+<iframe width="700"  height="450" src="https://educacion-meritocracia.github.io/merit-factorial/presentations/demosal_2025.html" title="Presentation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+
+::: {.callout-note title="How to cite this work"}
+
+Castillo, Juan-Carlos; Laffert, Andreas & Carrasco, Kevin (2025). *Medición de percepciones y preferencias sobre meritocracia en etapa escolar en Chile*.  Ponencia en VIII Seminario Internacional DEMOSAL . Río de Janeiro
+
+:::
+

@@ -1,0 +1,32 @@
+---
+title : "Estudio de fondos ANID en ciencias sociales: Patrones de financiamiento FONDECYT y Milenio (2016-2025)"
+date : "2026-07-01"
+author : "Canales, Rene"
+categories : ["Presentation"]
+publication : " Presentación DataSOC, Facultad de Ciencias Sociales, Universidad de Chile . Santiago"
+publication_short : " Presentación DataSOC, Facultad de Ciencias Sociales, Universidad de Chile . Santiago"
+abstract : "(Abstract not available)"
+abstract_short : ""
+about:
+  template: marquee
+  links:
+    - icon: github
+      href: https://github.com/data-soc/estudio-fondos-anid
+    - icon: file-slides-fill
+      href: https://data-soc.github.io/estudio-fondos-anid/presentations/pres-fondos-anid.html
+---
+---
+
+## Documento de presentación
+
+(F para pantalla completa)
+
+<iframe width="700"  height="450" src="https://data-soc.github.io/estudio-fondos-anid/presentations/pres-fondos-anid.html" title="Presentation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+
+::: {.callout-note title="How to cite this work"}
+
+Canales, Rene (2026). *Estudio de fondos ANID en ciencias sociales: Patrones de financiamiento FONDECYT y Milenio (2016-2025)*.  Presentación DataSOC, Facultad de Ciencias Sociales, Universidad de Chile . Santiago
+
+:::
+

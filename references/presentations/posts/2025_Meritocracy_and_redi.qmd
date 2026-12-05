@@ -1,0 +1,32 @@
+---
+title : "Meritocracy and redistributive preferences at school level in Chile"
+date : "2025-07-01"
+author : "Castillo, Juan-Carlos; Carrasco, Kevin & Laffert, Andreas"
+categories : ["Presentation"]
+publication : " Presentation at 5th ISA Forum of Sociology . Rabat"
+publication_short : " Presentation at 5th ISA Forum of Sociology . Rabat"
+abstract : "(Abstract not available)"
+abstract_short : ""
+about:
+  template: marquee
+  links:
+    - icon: github
+      href: https://github.com/educacion-meritocracia/market-justice-panel-edumer
+    - icon: file-slides-fill
+      href: https://educacion-meritocracia.github.io/market-justice-panel-edumer/conferencias/isa-2025/isa-2025.html
+---
+---
+
+## Documento de presentación
+
+(F para pantalla completa)
+
+<iframe width="700"  height="450" src="https://educacion-meritocracia.github.io/market-justice-panel-edumer/conferencias/isa-2025/isa-2025.html" title="Presentation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+
+::: {.callout-note title="How to cite this work"}
+
+Castillo, Juan-Carlos; Carrasco, Kevin & Laffert, Andreas (2025). *Meritocracy and redistributive preferences at school level in Chile*.  Presentation at 5th ISA Forum of Sociology . Rabat
+
+:::
+

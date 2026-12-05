@@ -1,0 +1,32 @@
+---
+title : "Protocolos y buenas prácticas para códigos y datos abiertos"
+date : "2026-01-01"
+author : "Castillo, Juan-Carlos"
+categories : ["Presentation"]
+publication : " Charla en Seminario Abre tu Ciencia, Pontificia Universidad Católica de Chile . Santiago"
+publication_short : " Charla en Seminario Abre tu Ciencia, Pontificia Universidad Católica de Chile . Santiago"
+abstract : "(Abstract not available)"
+abstract_short : ""
+about:
+  template: marquee
+  links:
+    - icon: github
+      href: https://github.com/lisa-coes/presentaciones
+    - icon: file-slides-fill
+      href: https://lisa-coes.github.io/presentaciones/uc-open-science-ENE2026/uc-ENE-2026.html
+---
+---
+
+## Documento de presentación
+
+(F para pantalla completa)
+
+<iframe width="700"  height="450" src="https://lisa-coes.github.io/presentaciones/uc-open-science-ENE2026/uc-ENE-2026.html" title="Presentation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+
+::: {.callout-note title="How to cite this work"}
+
+Castillo, Juan-Carlos (2026). *Protocolos y buenas prácticas para códigos y datos abiertos*.  Charla en Seminario Abre tu Ciencia, Pontificia Universidad Católica de Chile . Santiago
+
+:::
+

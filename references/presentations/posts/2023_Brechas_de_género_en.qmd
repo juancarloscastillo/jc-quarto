@@ -15,7 +15,7 @@ about:
     - icon: file-slides-fill
       href: https://justicia-distributiva.github.io/brechas-genero/presentations/DEMOSAL2023/DEMOSAL2023.html#1
 ---
-# ---
+---
 ![](https://justicia-distributiva.github.io/brechas-genero/presentations/DEMOSAL2023/images/DEMOSAL.png)
 
 ## Documento de presentación

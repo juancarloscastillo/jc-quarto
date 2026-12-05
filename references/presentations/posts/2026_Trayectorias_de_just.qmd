@@ -1,0 +1,32 @@
+---
+title : "Trayectorias de justificación de la desigualdad previsional en Chile 2016–2023: Asociaciones con estratificación social y creencias en la meritocracia"
+date : "2026-03-01"
+author : "Castillo, Juan-Carlos; Canales, Rene; Laffert, Andreas & Urzua, Tomas"
+categories : ["Presentation"]
+publication : " Ponencia en Seminario Después de la Revuelta: Revueltas sociales, incertidumbre y polarización social (UCentral - DLR) . Santiago"
+publication_short : " Ponencia en Seminario Después de la Revuelta: Revueltas sociales, incertidumbre y polarización social (UCentral - DLR) . Santiago"
+abstract : "(Abstract not available)"
+abstract_short : ""
+about:
+  template: marquee
+  links:
+    - icon: github
+      href: https://github.com/jus-mer/stratification-market-justice
+    - icon: file-slides-fill
+      href: https://jus-mer.github.io/stratification-market-justice/presentations/ucen_dlr/UCEN2026.html
+---
+---
+
+## Documento de presentación
+
+(F para pantalla completa)
+
+<iframe width="700"  height="450" src="https://jus-mer.github.io/stratification-market-justice/presentations/ucen_dlr/UCEN2026.html" title="Presentation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+
+::: {.callout-note title="How to cite this work"}
+
+Castillo, Juan-Carlos; Canales, Rene; Laffert, Andreas & Urzua, Tomas (2026). *Trayectorias de justificación de la desigualdad previsional en Chile 2016–2023: Asociaciones con estratificación social y creencias en la meritocracia*.  Ponencia en Seminario Después de la Revuelta: Revueltas sociales, incertidumbre y polarización social (UCentral - DLR) . Santiago
+
+:::
+
