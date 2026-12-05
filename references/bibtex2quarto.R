@@ -417,6 +417,10 @@ bibtex_2academic <- function(bibfile,
       	perl = TRUE
       )
       
+      # 4b. El "# links:" del Extra deja un "#" huérfano: "# ---" o "#" solo
+      x[["annotation"]] <- gsub("(?m)^#+[ \\t]*(---)?[ \\t]*$", "\\1",
+                                x[["annotation"]], perl = TRUE)
+
       # 5. Eliminar cualquier campo de URL residual (como "url_pdf : \"\"")
       x[["annotation"]] <- gsub(
       	"url_[^:]+:\\s*\"[^\"]*\"\\s*",
