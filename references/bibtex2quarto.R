@@ -289,8 +289,12 @@ bibtex_2academic <- function(bibfile,
                         str_remove_all(fixed(":")) %>%
     										str_remove_all(fixed("?")) %>%
                         str_remove_all(fixed("%")) %>%
-                        str_sub(1, 20) %>%
-                        paste0(".qmd"), sep = "_")
+                        str_sub(1, 20), sep = "_")
+    # Same year + same title start (e.g. one talk at two events): add _2, _3...
+    base <- tolower(filename)
+    used_names[[base]] <<- (if (is.null(used_names[[base]])) 0 else used_names[[base]]) + 1
+    if (used_names[[base]] > 1) filename <- paste0(filename, "_", used_names[[base]])
+    filename <- paste0(filename, ".qmd")
     # start writing
     if (!file.exists(file.path(outfold, filename)) | overwrite) {
       fileConn <- file.path(outfold, filename)
@@ -530,6 +534,7 @@ bibtex_2academic <- function(bibfile,
   # apply the "create_md" function over the publications list to generate
   # the different "md" files.
 
+  used_names <- list()
   apply(mypubs, FUN = function(x) create_md(x), MARGIN = 1)
 }
 
