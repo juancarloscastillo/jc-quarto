@@ -1,10 +1,10 @@
 ---
 title : "Creencias en la meritocracia en la etapa escolar: Conceptos, medición e invarianza"
-date : "2025-09-01"
+date : "2025-10-01"
 author : "Laffert, Andreas; Canales, Rene; Urzua, Tomas; Carrasco, Kevin & Castillo, Juan-Carlos"
 categories : ["Presentation"]
-publication : " Ponencia en VI Jornada de Investigadoras/es Jóvenes sobre Desigualdad y Cohesión Social (UDP) . Santiago"
-publication_short : " Ponencia en VI Jornada de Investigadoras/es Jóvenes sobre Desigualdad y Cohesión Social (UDP) . Santiago"
+publication : " Ponencia en XII Conferencia Internacional COES . Santiago"
+publication_short : " Ponencia en XII Conferencia Internacional COES . Santiago"
 abstract : "(Abstract not available)"
 abstract_short : ""
 about:
@@ -13,7 +13,7 @@ about:
     - icon: github
       href: https://github.com/educacion-meritocracia/merit-factorial
     - icon: file-slides-fill
-      href: https://educacion-meritocracia.github.io/merit-factorial/presentations/JornadasUDP_2025/udp_2025.html
+      href: https://educacion-meritocracia.github.io/merit-factorial/presentations/JornadasUDP_2025/coes_2025.html
 ---
 ---
 
@@ -21,12 +21,12 @@ about:
 
 (F para pantalla completa)
 
-<iframe width="700"  height="450" src="https://educacion-meritocracia.github.io/merit-factorial/presentations/JornadasUDP_2025/udp_2025.html" title="Presentation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="700"  height="450" src="https://educacion-meritocracia.github.io/merit-factorial/presentations/JornadasUDP_2025/coes_2025.html" title="Presentation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 
 ::: {.callout-note title="How to cite this work"}
 
-Laffert, Andreas; Canales, Rene; Urzua, Tomas; Carrasco, Kevin & Castillo, Juan-Carlos (2025). *Creencias en la meritocracia en la etapa escolar: Conceptos, medición e invarianza*.  Ponencia en VI Jornada de Investigadoras/es Jóvenes sobre Desigualdad y Cohesión Social (UDP) . Santiago
+Laffert, Andreas; Canales, Rene; Urzua, Tomas; Carrasco, Kevin & Castillo, Juan-Carlos (2025). *Creencias en la meritocracia en la etapa escolar: Conceptos, medición e invarianza*.  Ponencia en XII Conferencia Internacional COES . Santiago
 
 :::
 

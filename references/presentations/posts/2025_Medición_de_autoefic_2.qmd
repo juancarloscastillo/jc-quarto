@@ -1,0 +1,32 @@
+---
+title : "Medición de autoeficacia digital y diferencias de género en evaluaciones internacionales de gran escala"
+date : "2025-10-01"
+author : "Miranda, Daniel; Aguayo, Ismael; Castillo, Juan-Carlos; Tobar, Nicolas & Urzua, Tomas"
+categories : ["Presentation"]
+publication : " Ponencia en XII Conferencia Internacional COES . Santiago"
+publication_short : " Ponencia en XII Conferencia Internacional COES . Santiago"
+abstract : "(Abstract not available)"
+abstract_short : ""
+about:
+  template: marquee
+  links:
+    - icon: github
+      href: https://github.com/milenio-nudos/picils_dse
+    - icon: file-slides-fill
+      href: https://milenio-nudos.github.io/picils_dse/output/conferences/coes2025/docs.html
+---
+---
+
+## Documento de presentación
+
+(F para pantalla completa)
+
+<iframe width="700"  height="450" src="https://milenio-nudos.github.io/picils_dse/output/conferences/coes2025/docs.html" title="Presentation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+
+::: {.callout-note title="How to cite this work"}
+
+Miranda, Daniel; Aguayo, Ismael; Castillo, Juan-Carlos; Tobar, Nicolas & Urzua, Tomas (2025). *Medición de autoeficacia digital y diferencias de género en evaluaciones internacionales de gran escala*.  Ponencia en XII Conferencia Internacional COES . Santiago
+
+:::
+

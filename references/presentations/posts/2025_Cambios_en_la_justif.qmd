@@ -1,10 +1,10 @@
 ---
 title : "Cambios en la justificación de la desigualdad de pensiones en Chile 2016–2023: Asociaciones con estratificación social y creencias en la meritocracia"
-date : "2025-10-01"
-author : "Castillo, Juan-Carlos; Laffert, Andreas; Urzua, Tomas; Canales, Rene & Carrasco, Kevin"
+date : "2025-11-01"
+author : "Castillo, Juan-Carlos; Laffert, Andreas; Urzua, Tomas & Canales, Rene"
 categories : ["Presentation"]
-publication : " Ponencia en XII Conferencia Internacional COES . Santiago"
-publication_short : " Ponencia en XII Conferencia Internacional COES . Santiago"
+publication : " Ponencia en 2do Simposio Preferencias Sociales y Desigualdades (USACH) . Santiago"
+publication_short : " Ponencia en 2do Simposio Preferencias Sociales y Desigualdades (USACH) . Santiago"
 abstract : "El sistema de pensiones chileno ha sido ampliamente analizado como un caso extremo de privatización de la protección social en América Latina. Desde su instauración en 1981, el diseño basado en la capitalización individual ha transferido los riesgos a los trabajadores, profundizando trayectorias laborales fragmentadas y precarizadas. Esto ha derivado en tasas de reemplazo insuficientes para vastos sectores de la población, manteniendo una promesa de bienestar que se sostiene sobre principios de mercado. Así, la idea de que mayores ingresos en la etapa laboral justifican mejores pensiones refleja cómo la desigualdad económica se legitima socialmente y se prolonga a través de la estratificación de ingresos y estatus durante todo el ciclo de vida. La justicia de mercado se ha conceptualizado como un principio normativo que legitima la distribución desigual de bienes y servicios al basarse en la idea de que los resultados económicos reflejan méritos y responsabilidades individuales. Desde esta perspectiva, las desigualdades no solo se consideran inevitables, sino justas, siempre que surjan de reglas transparentes de competencia y capacidad de pago. Esta visión contrasta con enfoques que entienden derechos sociales como garantías universales de bienestar. La evidencia comparada muestra que, en países con una mayor mercantilización de servicios como la salud, la justicia de mercado se convierte en un marco cultural que forma expectativas y naturaliza brechas de acceso y calidad. La forma en que se legitima la justicia de mercado tiende a estar estructurada por la posición que ocupan las personas en la jerarquía social. Distintos estudios muestran que quienes se ubican en los estratos de mayores ingresos tienden a justificar desigualdades distributivas, ya que interpretan sus ventajas como legítimas y consistentes con trayectorias de éxito. La literatura comparada indica que, en contextos de alta desigualdad de ingresos y baja movilidad social percibida, la estratificación de clase refuerza la aceptación de principios de mercado para explicar por qué mayores ingresos se asocian con mejores beneficios y protección social. Esta interacción entre posición social y justificación de la desigualdad muestra cómo la estructura de clase moldea creencias normativas sobre lo que se considera justo. Además de la posición de clase, las creencias meritocráticas refuerzan la aceptación de la justicia de mercado, pues la meritocracia se entiende como un principio normativo que justifica la asignación de recompensas y oportunidades en función del esfuerzo y el talento individuales. Mijs (2021) subraya que esta promesa resulta paradójica en contextos de alta desigualdad estructural, ya que tiende a invisibilizar barreras sistémicas. La literatura muestra que estas creencias se transmiten y reproducen a través de distintos espacios de socialización —la educación, el trabajo y los discursos políticos— reforzando la disposición a legitimar resultados desiguales como reflejo de mérito. La percepción de desigualdad modula la legitimidad de resultados desiguales: cuando las brechas reales se subestiman, la justicia de mercado y las creencias meritocráticas se sostienen con mayor facilidad. En cambio, percepciones más ajustadas pueden tensionar estos principios y debilitar la justificación de resultados desiguales, como la aceptación de pensiones diferenciadas. De este modo, la percepción de desigualdad actúa como un factor clave que puede reforzar o erosionar la coherencia entre estratificación social, meritocracia y justicia de mercado. Utilizando datos del Estudio Longitudinal Social de Chile (2016-2023), esta investigación pretende analizar cómo aceptación de mejores pensiones para personas de mayores ingresos se articula mediante la interacción de la posición de clase, las creencias meritocráticas y la percepción de desigualdad. Esta perspectiva contribuye a comprender cómo se legitima la reproducción de desigualdades estructurales en la vejez dentro de un régimen de justicia de mercado, en el que los intereses privados siguen limitando la adopción de políticas más redistributivas. Así, los resultados aportan evidencia para debatir la sostenibilidad de modelos previsionales altamente mercantilizados y sus tensiones con la cohesión social."
 abstract_short : ""
 about:
@@ -13,7 +13,7 @@ about:
     - icon: github
       href: https://github.com/jus-mer/stratification-market-justice
     - icon: file-slides-fill
-      href: https://jus-mer.github.io/stratification-market-justice/presentations/COES_2025/COES_2025.html
+      href: https://jus-mer.github.io/stratification-market-justice/presentations/simposioUSACH2025/USACH2025.html
 ---
 ---
 
@@ -21,12 +21,12 @@ about:
 
 (F para pantalla completa)
 
-<iframe width="700"  height="450" src="https://jus-mer.github.io/stratification-market-justice/presentations/COES_2025/COES_2025.html" title="Presentation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="700"  height="450" src="https://jus-mer.github.io/stratification-market-justice/presentations/simposioUSACH2025/USACH2025.html" title="Presentation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 
 ::: {.callout-note title="How to cite this work"}
 
-Castillo, Juan-Carlos; Laffert, Andreas; Urzua, Tomas; Canales, Rene & Carrasco, Kevin (2025). *Cambios en la justificación de la desigualdad de pensiones en Chile 2016–2023: Asociaciones con estratificación social y creencias en la meritocracia*.  Ponencia en XII Conferencia Internacional COES . Santiago
+Castillo, Juan-Carlos; Laffert, Andreas; Urzua, Tomas & Canales, Rene (2025). *Cambios en la justificación de la desigualdad de pensiones en Chile 2016–2023: Asociaciones con estratificación social y creencias en la meritocracia*.  Ponencia en 2do Simposio Preferencias Sociales y Desigualdades (USACH) . Santiago
 
 :::
 
