@@ -1,5 +1,5 @@
 ---
-title: "Data"
+title: "Datos"
 description: "Encuestas generadas en mis proyectos de investigación, con su documentación metodológica."
 page-layout: full
 body-classes: pagina-data

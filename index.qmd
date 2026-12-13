@@ -24,9 +24,11 @@ listing:
   contents: 
     - references/publications/posts/*.qmd
   sort: date desc
-  type: default
-  fields: [title, date, author]
-  max-items: 3
+  template: listing-referencias.ejs
+  template-params:
+    tipo: publicacion
+  fields: [title, date, author, publication, abstract]
+  max-items: 4
   categories: false
   sort-ui: false
   feed: false
@@ -36,9 +38,11 @@ listing:
   contents: 
     - references/presentations/posts/*.qmd
   sort: date desc
-  type: default
-  fields: [title, date, author]
-  max-items: 3
+  template: listing-referencias.ejs
+  template-params:
+    tipo: presentacion
+  fields: [title, date, author, publication, abstract]
+  max-items: 4
   categories: false
   sort-ui: false
   feed: false
@@ -48,10 +52,11 @@ listing:
   contents: 
     - docencia/posts/*/*.qmd
   sort: date desc
-  type: grid
-  grid-columns: 3
-  max-items: 3
-  image-height: 150px
+  template: listing-carrusel.ejs
+  template-params:
+    id: docencia
+  max-description-length: 120
+  max-items: 8
   fields: [image, title, description]
   categories: false
   sort-ui: false
@@ -65,15 +70,15 @@ listing:
     - "!proyectos/posts/datasoc/index.qmd"
     - proyectos/externos/proyectos-externos.yml
   sort: [order, "date desc"]
-  type: grid
-  grid-columns: 3
-  max-items: 3
+  template: listing-carrusel.ejs
+  template-params:
+    id: proyectos
   max-description-length: 120
-  image-height: 150px
+  max-items: 8
   fields: [image, title, description]
   categories: false
   sort-ui: false
-  filter-ui: [categories]
+  filter-ui: false
   feed: false
   
 - id: blog
@@ -94,9 +99,11 @@ listing:
   contents:
     - references/thesis/posts/*.qmd
   sort: date desc
-  type: default
-  fields: [title, date, author]
-  max-items: 3
+  template: listing-referencias.ejs
+  template-params:
+    tipo: tesis
+  fields: [title, date, author, publication, abstract]
+  max-items: 4
   categories: false
   sort-ui: false
   feed: false
@@ -106,11 +113,11 @@ listing:
   contents:
     - herramientas/externos/herramientas-externas.yml
   sort: [order, "date desc"]
-  type: grid
-  grid-columns: 3
-  max-items: 3
+  template: listing-carrusel.ejs
+  template-params:
+    id: herramientas
   max-description-length: 120
-  image-height: 150px
+  max-items: 8
   fields: [image, title, description]
   categories: false
   sort-ui: false
@@ -121,11 +128,11 @@ listing:
   contents:
     - data/externos/data-externa.yml
   sort: [order, "date desc"]
-  type: grid
-  grid-columns: 3
-  max-items: 3
+  template: listing-carrusel.ejs
+  template-params:
+    id: data
   max-description-length: 120
-  image-height: 150px
+  max-items: 8
   fields: [image, title, description]
   categories: false
   sort-ui: false
@@ -202,7 +209,7 @@ document.addEventListener("DOMContentLoaded", () => {
 :::
 
 ::: {.button}
-[Ver más](proyectos/proyectos.qmd){.btn-action-primary .btn-action .btn .btn-success .btn-lg role="button" style="margin-top: 0em;"}
+[Ver todos](proyectos/proyectos.qmd){.btn-action-primary .btn-action .btn .btn-success .btn-lg role="button" style="margin-top: 0em;"}
 :::
 
 
@@ -220,13 +227,13 @@ document.addEventListener("DOMContentLoaded", () => {
 ::: {#references/publicationsh1}
 :::
 
-<p align="left" style="font-size:36px; font-weight:bold;">Publications</p>
+<p align="left" style="font-size:36px; font-weight:bold;">Publicaciones</p>
 
 :::{#publications}
 :::
 
 ::: {.button}
-[Ver más](references/publications/index.qmd){.btn-action-primary .btn-action .btn .btn-success .btn-lg role="button" style="margin-top: 0em;"}
+[Ver todos](references/publications/index.qmd){.btn-action-primary .btn-action .btn .btn-success .btn-lg role="button" style="margin-top: 0em;"}
 :::
 
 :::
@@ -243,13 +250,13 @@ document.addEventListener("DOMContentLoaded", () => {
 ::: {#references/presentationsh1}
 :::
 
-<p align="left" style="font-size:36px; font-weight:bold;">Presentations</p>
+<p align="left" style="font-size:36px; font-weight:bold;">Presentaciones</p>
 
 :::{#presentations}
 :::
 
 ::: {.button}
-[Ver más](references/presentations/index.qmd){.btn-action-primary .btn-action .btn .btn-success .btn-lg role="button" style="margin-top: 0em;"}
+[Ver todos](references/presentations/index.qmd){.btn-action-primary .btn-action .btn .btn-success .btn-lg role="button" style="margin-top: 0em;"}
 :::
 
 :::
@@ -275,7 +282,7 @@ document.addEventListener("DOMContentLoaded", () => {
 :::
 
 ::: {.button}
-[Ver más](docencia/docencia.qmd){.btn-action-primary .btn-action .btn .btn-success .btn-lg role="button" style="margin-top: 0em;"}
+[Ver todos](docencia/docencia.qmd){.btn-action-primary .btn-action .btn .btn-success .btn-lg role="button" style="margin-top: 0em;"}
 :::
 
 :::
@@ -298,7 +305,7 @@ document.addEventListener("DOMContentLoaded", () => {
 :::
 
 ::: {.button}
-[Ver más](references/thesis/index.qmd){.btn-action-primary .btn-action .btn .btn-success .btn-lg role="button" style="margin-top: 0em;"}
+[Ver todos](references/thesis/index.qmd){.btn-action-primary .btn-action .btn .btn-success .btn-lg role="button" style="margin-top: 0em;"}
 :::
 
 :::
@@ -320,7 +327,7 @@ document.addEventListener("DOMContentLoaded", () => {
 :::
 
 ::: {.button}
-[Ver más](blog/blog.qmd){.btn-action-primary .btn-action .btn .btn-success .btn-lg role="button" style="margin-top: 0em;"}
+[Ver todos](blog/blog.qmd){.btn-action-primary .btn-action .btn .btn-success .btn-lg role="button" style="margin-top: 0em;"}
 :::
 
 :::
@@ -342,7 +349,7 @@ document.addEventListener("DOMContentLoaded", () => {
 :::
 
 ::: {.button}
-[Ver más](herramientas/herramientas.qmd){.btn-action-primary .btn-action .btn .btn-success .btn-lg role="button" style="margin-top: 0em;"}
+[Ver todos](herramientas/herramientas.qmd){.btn-action-primary .btn-action .btn .btn-success .btn-lg role="button" style="margin-top: 0em;"}
 :::
 
 :::
@@ -358,13 +365,13 @@ document.addEventListener("DOMContentLoaded", () => {
 ::: {#datah1}
 :::
 
-<p align="left" style="font-size:36px; font-weight:bold;">Data</p>
+<p align="left" style="font-size:36px; font-weight:bold;">Datos</p>
 
 :::{#data}
 :::
 
 ::: {.button}
-[Ver más](data/data.qmd){.btn-action-primary .btn-action .btn .btn-success .btn-lg role="button" style="margin-top: 0em;"}
+[Ver todos](data/data.qmd){.btn-action-primary .btn-action .btn .btn-success .btn-lg role="button" style="margin-top: 0em;"}
 :::
 
 :::

@@ -42,7 +42,7 @@ website:
       - file: references/presentations/index.qmd
         text: Presentaciones
       - file: data/data.qmd
-        text: Data
+        text: Datos
       - href: index.qmd#docenciah1      
         text: Docencia
       - href: index.qmd#tesish1

@@ -1,0 +1,68 @@
+<%
+// Listado de referencias para la portada (publicaciones, presentaciones, tesis),
+// con el diseño de jus-mer.com: autores (año) | título — medio, y abajo el abstract.
+// template-params:
+//   tipo: publicacion | presentacion | tesis
+//   palabras: largo máximo del abstract (0 = sin abstract)
+const p = (typeof templateParams !== "undefined" && templateParams) || {};
+const tipo = p.tipo || "publicacion";
+const palabras = p.palabras === undefined ? (tipo === "publicacion" ? 50 : 0) : Number(p.palabras);
+const meses = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio",
+  "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+
+const texto = (x) => (x === undefined || x === null) ? "" : String(x).trim();
+
+const autores = (a) => {
+  let s = Array.isArray(a) ? a.map((x) => (x && x.name) ? x.name : x).join("; ") : texto(a);
+  const lista = s.split(/\s*;\s*|\s+&\s+/).filter(Boolean);
+  if (lista.length > 6) return lista.slice(0, 3).join("; ") + " et al.";
+  if (lista.length < 2) return s;
+  return lista.slice(0, -1).join("; ") + " & " + lista[lista.length - 1];
+};
+
+// quita links markdown y URLs sueltas que trae el campo publication desde Zotero
+const medio = (pub) => texto(pub)
+  .replace(/\[https?:\/\/[^\]]*\]\([^)]*\)/g, "")
+  .replace(/https?:\/\/\S+/g, "")
+  .replace(/^[\s.]+|[\s.]+$/g, "")
+  .replace(/\s+/g, " ")
+  .replace(/\s+\./g, ".");
+
+const fecha = (item) => {
+  const d = new Date(item.date);
+  if (isNaN(d)) return { anio: texto(item.date), mesAnio: texto(item.date) };
+  const m = meses[d.getUTCMonth()];
+  return { anio: d.getUTCFullYear(), mesAnio: m.charAt(0).toUpperCase() + m.slice(1) + " " + d.getUTCFullYear() };
+};
+
+const resumen = (abs) => {
+  const s = texto(abs);
+  if (!s || /^\(?abstract not available\)?$/i.test(s)) return "";
+  const w = s.split(/\s+/);
+  return w.length > palabras ? w.slice(0, palabras).join(" ") + "…" : s;
+};
+%>
+
+```{=html}
+<div class="ref-lista ref-<%= tipo %>">
+<div class="ref-encabezado" aria-hidden="true"><span><%= tipo === "tesis" ? "Tesista" : "Autores" %></span><span>Título</span></div>
+<div class="list">
+<% for (const item of items) {
+  const f = fecha(item);
+  const m = medio(item.publication);
+  const abs = palabras > 0 ? resumen(item.abstract) : "";
+%>
+<div class="ref-item" <%= metadataAttrs(item) %>>
+  <div class="ref-autores"><%- autores(item.author) %> (<%= f.anio %>)</div>
+  <div class="ref-titulo">
+    <a href="<%- item.path %>"><%- texto(item.title) %></a>
+    <% if (tipo === "publicacion" && m) { %><span class="ref-medio"><%- m.split(",")[0] %></span><% } %>
+    <% if (tipo !== "publicacion" && m) { %><span class="ref-evento"><%- m %></span><% } %>
+    <% if (tipo === "presentacion") { %><span class="ref-fecha"><%= f.mesAnio %></span><% } %>
+  </div>
+  <% if (abs) { %><div class="ref-abstract"><strong>Abstract:</strong> <%- abs %> <a class="ref-mas" href="<%- item.path %>">seguir leyendo</a></div><% } %>
+</div>
+<% } %>
+</div>
+</div>
+```

@@ -41,8 +41,8 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-bc185b5c5bdbcb35c2eb49d8a876ef70.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-a5482d0b426c516ac86a1025fab1484f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-ea8e51d434b27294ca0255165dad9b05.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0253425ae9f6445eb2bb9904769dcf15.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-79296b24be0aef07a627bc9931e06507.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
 <script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -83,9 +83,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-date','listing-author',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-title','listing-date','listing-author','listing-publication','listing-abstract',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description"],
+      searchColumns: ["listing-project","listing-website","listing-format","listing-freeze","listing-language","listing-title","listing-date","listing-author","listing-categories","listing-publication","listing-publication_short","listing-abstract","listing-abstract_short","listing-about","listing-path","listing-outputHref","listing-date-modified","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -111,9 +111,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-date','listing-author',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-title','listing-date','listing-author','listing-publication','listing-abstract',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description"],
+      searchColumns: ["listing-project","listing-website","listing-format","listing-freeze","listing-language","listing-title","listing-date","listing-author","listing-categories","listing-publication","listing-publication_short","listing-abstract","listing-abstract_short","listing-about","listing-path","listing-outputHref","listing-date-modified","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -139,9 +139,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-image','listing-title','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-image','listing-title','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description"],
+      searchColumns: ["listing-project","listing-website","listing-format","listing-freeze","listing-language","listing-title","listing-subtitle","listing-description","listing-categories","listing-date","listing-draft","listing-about","listing-path","listing-outputHref","listing-date-modified","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -167,9 +167,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-image','listing-title','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-image','listing-title','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-categories"],
+      searchColumns: ["listing-project","listing-website","listing-format","listing-freeze","listing-language","listing-order","listing-title","listing-subtitle","listing-description","listing-categories","listing-date","listing-draft","listing-about","listing-path","listing-outputHref","listing-date-modified","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-summary","listing-image"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -223,9 +223,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-date','listing-author',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-title','listing-date','listing-author','listing-publication','listing-abstract',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description"],
+      searchColumns: ["listing-project","listing-website","listing-format","listing-freeze","listing-language","listing-title","listing-date","listing-author","listing-categories","listing-publication","listing-publication_short","listing-abstract","listing-abstract_short","listing-about","listing-path","listing-outputHref","listing-date-modified","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -251,7 +251,7 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-image','listing-title','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-image','listing-title','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
       
       searchColumns: ["listing-order","listing-title","listing-description","listing-categories","listing-date","listing-image"],
     };
@@ -279,7 +279,7 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-image','listing-title','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-image','listing-title','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
       
       searchColumns: ["listing-order","listing-title","listing-description","listing-categories","listing-date","listing-image"],
     };
@@ -713,7 +713,7 @@ window.Quarto = {
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./data/data.html"> 
-<span class="menu-text">Data</span></a>
+<span class="menu-text">Datos</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./index.html#docenciah1"> 
@@ -832,65 +832,139 @@ document.addEventListener("DOMContentLoaded", () => {
 <p align="left" style="font-size:36px; font-weight:bold;">
 Proyectos
 </p>
-<div id="listing-proyectos" class="quarto-listing quarto-listing-container-grid">
-<div class="listing-actions-group">
-    <div class="input-group input-group-sm quarto-listing-filter">
-      <span class="input-group-text"><i class="bi bi-search"></i></span>
-      <input type="text" class="search form-control" placeholder="Filter">
+<div id="listing-proyectos" class="quarto-listing quarto-listing-container-custom">
+<div class="list">
+<div id="carrusel-proyectos" class="carousel slide carrusel-tarjetas" data-bs-ride="false" data-bs-interval="false">
+  <div class="carousel-inner">
+
+    <div class="carousel-item active">
+      <div class="carrusel-pagina">
+
+        <a href="https://jus-mer.com/" class="quarto-grid-link">
+          <div class="quarto-grid-item card h-100 card-left">
+
+            <p class="card-img-top"><img loading="lazy" src="./proyectos/posts/fondecyt-jusmer/featured.png" alt="" class="thumbnail-image card-img"></p>
+
+            <div class="card-body post-contents">
+              <h5 class="no-anchor card-title listing-title">Justicia de Mercado y Merecimiento del Bienestar Social</h5>
+              <div class="card-text listing-description">El presente proyecto de investigación se enfoca en analizar las preferencias por justicia de mercado en Chile y su…</div>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://datasoc.cl/" class="quarto-grid-link">
+          <div class="quarto-grid-item card h-100 card-left">
+
+            <p class="card-img-top"><img loading="lazy" src="./proyectos/posts/datasoc/featured.png" alt="" class="thumbnail-image card-img"></p>
+
+            <div class="card-body post-contents">
+              <h5 class="no-anchor card-title listing-title">DataSoc</h5>
+              <div class="card-text listing-description">DataSOC es un proyecto que busca generar un Centro de Datos Sociales de la Facultad de Ciencias Sociales de la…</div>
+            </div>
+          </div>
+        </a>
+
+        <a href="./proyectos/posts/fondecyt-edumer/index.html" class="quarto-grid-link">
+          <div class="quarto-grid-item card h-100 card-left">
+
+            <p class="card-img-top"><img src="proyectos/posts/fondecyt-edumer/featured.png"  class="thumbnail-image card-img"/></p>
+
+            <div class="card-body post-contents">
+              <h5 class="no-anchor card-title listing-title">Meritocracia en la escuela (EDUMER): Fundamentos morales del mercado educativo y sus implicancias para la formación ciudadana en Chile</h5>
+              <div class="card-text listing-description">Una de las características de Chile como caso de estudio a nivel internacional son las desigualdades en logro…</div>
+            </div>
+          </div>
+        </a>
+
+        <a href="./proyectos/posts/nudos/index.html" class="quarto-grid-link">
+          <div class="quarto-grid-item card h-100 card-left">
+
+            <p class="card-img-top"><img src="proyectos/posts/nudos/featured.png"  class="thumbnail-image card-img"/></p>
+
+            <div class="card-body post-contents">
+              <h5 class="no-anchor card-title listing-title">Núcleo Milenio de Desigualdades y Oportunidades Digitales</h5>
+              <div class="card-text listing-description">Concepto: Las tecnologías digitales han reconfigurado estructuras de poder y la vida pública, pero la prometida…</div>
+            </div>
+          </div>
+        </a>
+
+      </div>
     </div>
-</div>
-<div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="Rm9uZGVjeXQ=" data-listing-date-sort="1743379200000">
-<a href="https://jus-mer.com/" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./proyectos/posts/fondecyt-jusmer/featured.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Justicia de Mercado y Merecimiento del Bienestar Social
-</h5>
-<div class="card-text listing-description delink">
-<p>El presente proyecto de investigación se enfoca en analizar las preferencias por justicia de mercado en Chile y su…</p>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="1" data-listing-date-sort="1774137600000">
-<a href="https://datasoc.cl/" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./proyectos/posts/datasoc/featured.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-DataSoc
-</h5>
-<div class="card-text listing-description delink">
-<p>DataSOC es un proyecto que busca generar un Centro de Datos Sociales de la Facultad de Ciencias Sociales de la…</p>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="2" data-categories="Rm9uZGVjeXQ=" data-listing-date-sort="1617148800000" data-listing-file-modified-sort="1796551350134" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="267">
-<a href="./proyectos/posts/fondecyt-edumer/index.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top"><img src="proyectos/posts/fondecyt-edumer/featured.png" style="height: 150px;"  class="thumbnail-image card-img"/></p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Meritocracia en la escuela (EDUMER): Fundamentos morales del mercado educativo y sus implicancias para la formación ciudadana en Chile
-</h5>
-<div class="card-text listing-description delink">
-Una de las características de Chile como caso de estudio a nivel internacional son las desigualdades en logro…
-</div>
-</div>
-</div></a>
+
+    <div class="carousel-item">
+      <div class="carrusel-pagina">
+
+        <a href="./proyectos/posts/coes/index.html" class="quarto-grid-link">
+          <div class="quarto-grid-item card h-100 card-left">
+
+            <p class="card-img-top"><img src="proyectos/posts/coes/featured.png"  class="thumbnail-image card-img"/></p>
+
+            <div class="card-body post-contents">
+              <h5 class="no-anchor card-title listing-title">COES</h5>
+              <div class="card-text listing-description">El Centro de Estudios de Conflicto y Cohesión Social (COES) es financiado por el programa FONDAP de ANID y desarrolla…</div>
+            </div>
+          </div>
+        </a>
+
+        <a href="./proyectos/posts/price/index.html" class="quarto-grid-link">
+          <div class="quarto-grid-item card h-100 card-left">
+
+            <p class="card-img-top"><img src="proyectos/posts/price/featured.png"  class="thumbnail-image card-img"/></p>
+
+            <div class="card-body post-contents">
+              <h5 class="no-anchor card-title listing-title">PRICE</h5>
+              <div class="card-text listing-description">El Programa de Investigación en Ciudadanía Escolar (PRICE) se constituye a partir de la vinculación de distintos…</div>
+            </div>
+          </div>
+        </a>
+
+        <a href="./proyectos/posts/minicoes-ciencia-abierta/index.html" class="quarto-grid-link">
+          <div class="quarto-grid-item card h-100 card-left">
+
+            <p class="card-img-top"><img src="proyectos/posts/minicoes-ciencia-abierta/featured.png"  class="thumbnail-image card-img"/></p>
+
+            <div class="card-body post-contents">
+              <h5 class="no-anchor card-title listing-title">Conocimiento y Prácticas de Ciencia Abierta</h5>
+              <div class="card-text listing-description">Durante los últimos años, el mundo académico ha experimentado una serie de desafíos relacionados con el concepto de…</div>
+            </div>
+          </div>
+        </a>
+
+        <a href="./proyectos/posts/lisa/index.html" class="quarto-grid-link">
+          <div class="quarto-grid-item card h-100 card-left">
+
+            <p class="card-img-top"><img src="proyectos/posts/lisa/featured.png"  class="thumbnail-image card-img"/></p>
+
+            <div class="card-body post-contents">
+              <h5 class="no-anchor card-title listing-title">Laboratorio de Investigación Social Abierta</h5>
+              <div class="card-text listing-description">El Laboratorio de Ciencia Social Abierta es una iniciativa del Centro de Estudios de Conflicto y Cohesión Social…</div>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+  </div>
+
+  <div class="carrusel-controles">
+    <button class="carrusel-flecha" type="button" data-bs-target="#carrusel-proyectos" data-bs-slide="prev" aria-label="Anterior"><i class="bi bi-chevron-left"></i></button>
+    <div class="carousel-indicators carrusel-puntos">
+
+      <button type="button" data-bs-target="#carrusel-proyectos" data-bs-slide-to="0" class="&quot;active&quot;" aria-current="&quot;true&quot;" aria-label="Página 1"></button>
+
+      <button type="button" data-bs-target="#carrusel-proyectos" data-bs-slide-to="1" aria-label="Página 2"></button>
+
+    </div>
+    <button class="carrusel-flecha" type="button" data-bs-target="#carrusel-proyectos" data-bs-slide="next" aria-label="Siguiente"><i class="bi bi-chevron-right"></i></button>
+  </div>
+
 </div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
 <div class="button">
-<p><a href="./proyectos/proyectos.html" class="btn-action-primary btn-action btn btn-success btn-lg" role="button" style="margin-top: 0em;">Ver más</a></p>
+<p><a href="./proyectos/proyectos.html" class="btn-action-primary btn-action btn btn-success btn-lg" role="button" style="margin-top: 0em;">Ver todos</a></p>
 </div>
 </div>
 </div>
@@ -905,66 +979,63 @@ Una de las características de Chile como caso de estudio a nivel internacional 
 
 </div>
 <p align="left" style="font-size:36px; font-weight:bold;">
-Publications
+Publicaciones
 </p>
-<div id="listing-publications" class="quarto-listing quarto-listing-container-default">
-<div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="Sm91cm5hbCUyMEFydGljbGU=" data-listing-date-sort="1796083200000" data-listing-file-modified-sort="1796551393550" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="45">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./references/publications/posts/2026_¿Las_mujeres_subesti.html" class="no-external">¿Las mujeres subestiman sus habilidades digitales? Diferencias de género en Autoeficacia Digital alrededor del contexto escolar chileno</a>
-</h3>
+<div id="listing-publications" class="quarto-listing quarto-listing-container-custom">
+<div class="ref-lista ref-publicacion">
+<div class="ref-encabezado" aria-hidden="true"><span>Autores</span><span>Título</span></div>
+<div class="list">
+
+<div class="ref-item" data-index="0" data-categories="Sm91cm5hbCUyMEFydGljbGU=" data-listing-date-sort="1796094000000" data-listing-file-modified-sort="1796417763181" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="45">
+  <div class="ref-autores">Castillo, Juan Carlos; Miranda, Daniel; Correa, Teresa; Jorquera, Nicolas Tobar; Bachmann, Ingrid &amp; Urzua, Tomas (2026)</div>
+  <div class="ref-titulo">
+    <a href="./references/publications/posts/2026_¿Las_mujeres_subesti.html">¿Las mujeres subestiman sus habilidades digitales? Diferencias de género en Autoeficacia Digital alrededor del contexto escolar chileno</a>
+    <span class="ref-medio">Perspectiva Educacional</span>
+    
+    
+  </div>
+  <div class="ref-abstract"><strong>Abstract:</strong> Research consistently shows that male students report higher technological self-efficacy than their female peers, even though girls obtain higher scores on standardized digital literacy tests. This paradox motivates the central question of the study: do girls underestimate their digital abilities? The issue is especially relevant in Chile, where male enrollment… <a class="ref-mas" href="./references/publications/posts/2026_¿Las_mujeres_subesti.html">seguir leyendo</a></div>
 </div>
-<div class="metadata">
-<a href="./references/publications/posts/2026_¿Las_mujeres_subesti.html" class="no-external">
-<div class="listing-date">
-Dec 1, 2026
+
+<div class="ref-item" data-index="1" data-categories="Sm91cm5hbCUyMEFydGljbGU=" data-listing-date-sort="1772334000000" data-listing-file-modified-sort="1796417763181" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="48">
+  <div class="ref-autores">Castillo, Juan Carlos; Canales-Selles, Rene; Laffert, Andreas &amp; Urzua, Tomas (2026)</div>
+  <div class="ref-titulo">
+    <a href="./references/publications/posts/2026_Justification_trajec.html">Justification trajectories for pension inequality in Chile (2016–2023): the role of social class and beliefs in meritocracy</a>
+    <span class="ref-medio">Frontiers in Sociology</span>
+    
+    
+  </div>
+  <div class="ref-abstract"><strong>Abstract:</strong> Introduction The Chilean pension system, characterized by full privatization and individual capitalization, plays a central role in shaping old-age inequality. Despite widespread social unrest and demands for reform, a segment of the population continues to justify income-based pension differences, a phenomenon conceptualized as preferences for pension market justice. This study… <a class="ref-mas" href="./references/publications/posts/2026_Justification_trajec.html">seguir leyendo</a></div>
 </div>
-<div class="listing-author">
-Castillo, Juan Carlos; Miranda, Daniel; Correa, Teresa; Jorquera, Nicolas Tobar; Bachmann, Ingrid &amp; Urzua, Tomas
+
+<div class="ref-item" data-index="2" data-categories="Sm91cm5hbCUyMEFydGljbGU=" data-listing-date-sort="1756699200000" data-listing-file-modified-sort="1786629331918" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="40">
+  <div class="ref-autores">Castillo, Juan-Carlos; Iturra, Julio &amp; Carrasco, Kevin (2025)</div>
+  <div class="ref-titulo">
+    <a href="./references/publications/posts/2025_Changes_in_the_Justi.html">Changes in the Justification of Educational Inequalities: The Role of Perceptions of Inequality and Meritocracy During the COVID Pandemic</a>
+    <span class="ref-medio">Social Justice Research</span>
+    
+    
+  </div>
+  <div class="ref-abstract"><strong>Abstract:</strong> Education is considered a key tool for social mobility and equality of opportunities. However, despite the widespread value of education, disparities in educational outcomes persist over time. This paper is guided by the following research questions: To what extent are such educational disparities justified in society? Is the justification of… <a class="ref-mas" href="./references/publications/posts/2025_Changes_in_the_Justi.html">seguir leyendo</a></div>
 </div>
-</a>
+
+<div class="ref-item" data-index="3" data-categories="Sm91cm5hbCUyMEFydGljbGU=" data-listing-date-sort="1756699200000" data-listing-file-modified-sort="1796417763180" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="45">
+  <div class="ref-autores">Davila, Camila Moyano; Alarcon-Arcos, Samanta; Angelcos, Nicolas; Castillo, J-C &amp; Salgado, Mauricio (2025)</div>
+  <div class="ref-titulo">
+    <a href="./references/publications/posts/2025_Merit_as_an_Attitude.html">Merit as an Attitude: Chilean School Communities’ Repertoires and the Perception of the “Good Student” in a Post-pandemic Scenario</a>
+    <span class="ref-medio">Social Justice Research</span>
+    
+    
+  </div>
+  
 </div>
-</div>
-<div class="quarto-post image-right" data-index="1" data-categories="Sm91cm5hbCUyMEFydGljbGU=" data-listing-date-sort="1772323200000" data-listing-file-modified-sort="1796551393552" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="48">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./references/publications/posts/2026_Justification_trajec.html" class="no-external">Justification trajectories for pension inequality in Chile (2016–2023): the role of social class and beliefs in meritocracy</a>
-</h3>
-</div>
-<div class="metadata">
-<a href="./references/publications/posts/2026_Justification_trajec.html" class="no-external">
-<div class="listing-date">
-Mar 1, 2026
-</div>
-<div class="listing-author">
-Castillo, Juan Carlos; Canales-Selles, Rene; Laffert, Andreas &amp; Urzua, Tomas
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="2" data-categories="Sm91cm5hbCUyMEFydGljbGU=" data-listing-date-sort="1756684800000" data-listing-file-modified-sort="1796551393555" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="40">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./references/publications/posts/2025_Changes_in_the_Justi.html" class="no-external">Changes in the Justification of Educational Inequalities: The Role of Perceptions of Inequality and Meritocracy During the COVID Pandemic</a>
-</h3>
-</div>
-<div class="metadata">
-<a href="./references/publications/posts/2025_Changes_in_the_Justi.html" class="no-external">
-<div class="listing-date">
-Sep 1, 2025
-</div>
-<div class="listing-author">
-Castillo, Juan-Carlos; Iturra, Julio &amp; Carrasco, Kevin
-</div>
-</a>
-</div>
+
 </div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
 <div class="button">
-<p><a href="./references/publications/index.html" class="btn-action-primary btn-action btn btn-success btn-lg" role="button" style="margin-top: 0em;">Ver más</a></p>
+<p><a href="./references/publications/index.html" class="btn-action-primary btn-action btn btn-success btn-lg" role="button" style="margin-top: 0em;">Ver todos</a></p>
 </div>
 </div>
 </div>
@@ -979,66 +1050,63 @@ Castillo, Juan-Carlos; Iturra, Julio &amp; Carrasco, Kevin
 
 </div>
 <p align="left" style="font-size:36px; font-weight:bold;">
-Presentations
+Presentaciones
 </p>
-<div id="listing-presentations" class="quarto-listing quarto-listing-container-default">
-<div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="UHJlc2VudGF0aW9u" data-listing-date-sort="1788220800000" data-listing-file-modified-sort="1796551394195" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="48">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./references/presentations/posts/2026_Conceptualizing_and_.html" class="no-external">Conceptualizing and measuring meritocracy: Background, developments and extensions</a>
-</h3>
+<div id="listing-presentations" class="quarto-listing quarto-listing-container-custom">
+<div class="ref-lista ref-presentacion">
+<div class="ref-encabezado" aria-hidden="true"><span>Autores</span><span>Título</span></div>
+<div class="list">
+
+<div class="ref-item" data-index="0" data-categories="UHJlc2VudGF0aW9u" data-listing-date-sort="1788235200000" data-listing-file-modified-sort="1796477019840" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="48">
+  <div class="ref-autores">Castillo, Juan-Carlos &amp; Urzua, Tomas (2026)</div>
+  <div class="ref-titulo">
+    <a href="./references/presentations/posts/2026_Conceptualizing_and_.html">Conceptualizing and measuring meritocracy: Background, developments and extensions</a>
+    
+    <span class="ref-evento">Online presentation for the EDUMERIT ERC Project, Tallinn University. Online</span>
+    <span class="ref-fecha">Septiembre 2026</span>
+  </div>
+  
 </div>
-<div class="metadata">
-<a href="./references/presentations/posts/2026_Conceptualizing_and_.html" class="no-external">
-<div class="listing-date">
-Sep 1, 2026
+
+<div class="ref-item" data-index="1" data-categories="UHJlc2VudGF0aW9u" data-listing-date-sort="1782878400000" data-listing-file-modified-sort="1796477019840" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="62">
+  <div class="ref-autores">Castillo, Juan-Carlos (2026)</div>
+  <div class="ref-titulo">
+    <a href="./references/presentations/posts/2026_Changes_in_preferenc.html">Changes in preferences for market justice and conditional solidarity for public goods: The role of perceptions of meritocracy and privilege</a>
+    
+    <span class="ref-evento">Presentation at Interdisciplinary International Dialogue Meeting on Representations of Economic Inequality and Their Consequences. Grenoble</span>
+    <span class="ref-fecha">Julio 2026</span>
+  </div>
+  
 </div>
-<div class="listing-author">
-Castillo, Juan-Carlos &amp; Urzua, Tomas
+
+<div class="ref-item" data-index="2" data-categories="UHJlc2VudGF0aW9u" data-listing-date-sort="1782878400000" data-listing-file-modified-sort="1796477019840" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="51">
+  <div class="ref-autores">Canales, Rene (2026)</div>
+  <div class="ref-titulo">
+    <a href="./references/presentations/posts/2026_Estudio_de_fondos_AN.html">Estudio de fondos ANID en ciencias sociales: Patrones de financiamiento FONDECYT y Milenio (2016-2025)</a>
+    
+    <span class="ref-evento">Presentación DataSOC, Facultad de Ciencias Sociales, Universidad de Chile. Santiago</span>
+    <span class="ref-fecha">Julio 2026</span>
+  </div>
+  
 </div>
-</a>
+
+<div class="ref-item" data-index="3" data-categories="UHJlc2VudGF0aW9u" data-listing-date-sort="1780286400000" data-listing-file-modified-sort="1796477019840" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="50">
+  <div class="ref-autores">Urzua, Tomas (2026)</div>
+  <div class="ref-titulo">
+    <a href="./references/presentations/posts/2026_Estudio_de_notas_de_.html">Estudio de notas de la Facultad de Ciencias Sociales: Presentación de resultados</a>
+    
+    <span class="ref-evento">Presentación final DataSOC, Facultad de Ciencias Sociales, Universidad de Chile. Santiago</span>
+    <span class="ref-fecha">Junio 2026</span>
+  </div>
+  
 </div>
-</div>
-<div class="quarto-post image-right" data-index="1" data-categories="UHJlc2VudGF0aW9u" data-listing-date-sort="1782864000000" data-listing-file-modified-sort="1796551394198" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="62">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./references/presentations/posts/2026_Changes_in_preferenc.html" class="no-external">Changes in preferences for market justice and conditional solidarity for public goods: The role of perceptions of meritocracy and privilege</a>
-</h3>
-</div>
-<div class="metadata">
-<a href="./references/presentations/posts/2026_Changes_in_preferenc.html" class="no-external">
-<div class="listing-date">
-Jul 1, 2026
-</div>
-<div class="listing-author">
-Castillo, Juan-Carlos
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="2" data-categories="UHJlc2VudGF0aW9u" data-listing-date-sort="1782864000000" data-listing-file-modified-sort="1796551394197" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="51">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./references/presentations/posts/2026_Estudio_de_fondos_AN.html" class="no-external">Estudio de fondos ANID en ciencias sociales: Patrones de financiamiento FONDECYT y Milenio (2016-2025)</a>
-</h3>
-</div>
-<div class="metadata">
-<a href="./references/presentations/posts/2026_Estudio_de_fondos_AN.html" class="no-external">
-<div class="listing-date">
-Jul 1, 2026
-</div>
-<div class="listing-author">
-Canales, Rene
-</div>
-</a>
-</div>
+
 </div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
 <div class="button">
-<p><a href="./references/presentations/index.html" class="btn-action-primary btn-action btn btn-success btn-lg" role="button" style="margin-top: 0em;">Ver más</a></p>
+<p><a href="./references/presentations/index.html" class="btn-action-primary btn-action btn btn-success btn-lg" role="button" style="margin-top: 0em;">Ver todos</a></p>
 </div>
 </div>
 </div>
@@ -1054,55 +1122,139 @@ Canales, Rene
 <p align="left" style="font-size:36px; font-weight:bold;">
 Docencia
 </p>
-<div id="listing-docencia" class="quarto-listing quarto-listing-container-grid">
-<div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="Y3Vyc29z" data-listing-file-modified-sort="1796551348482" data-listing-reading-time-sort="22" data-listing-word-count-sort="4303">
-<a href="./docencia/posts/coloquio/index.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top"><img src="docencia/posts/coloquio/featured.jpg" style="height: 150px;"  class="thumbnail-image card-img"/></p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Seminario de Investigación Avanzada en Justicia Distributiva y Ciudadanía - 2026
-</h5>
-<div class="card-text listing-description delink">
-Este curso tiene una estructura de coloquio de investigación cuyo propósito es debatir críticamente investigaciones en torno a desigualdad y ciudadanía. En el seminario…
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="1" data-listing-date-sort="1787616000000" data-listing-file-modified-sort="1796551348484" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="510">
-<a href="./docencia/posts/desarrollo-tesis/index.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top"><img src="docencia/posts/desarrollo-tesis/featured.png" style="height: 150px;"  class="thumbnail-image card-img"/></p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Guía de memorias y tesis
-</h5>
-<div class="card-text listing-description delink">
-La guía de seminarios de grado/memorias/tesis es una actividad de acompañamiento semestral de tesistas que incluye:
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="2" data-categories="Y3Vyc29z" data-listing-date-sort="1785542400000" data-listing-file-modified-sort="1796551348484" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="142">
-<a href="./docencia/posts/correlacional/index.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top"><img src="docencia/posts/correlacional/featured.png" style="height: 150px;"  class="thumbnail-image card-img"/></p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Estadística correlacional
-</h5>
-<div class="card-text listing-description delink">
-<p>Este curso se centra en inferencia, asociación y reporte, y se dicta el 2do semestre en el segundo año de la carrera.</p>
-</div>
-</div>
-</div></a>
+<div id="listing-docencia" class="quarto-listing quarto-listing-container-custom">
+<div class="list">
+<div id="carrusel-docencia" class="carousel slide carrusel-tarjetas" data-bs-ride="false" data-bs-interval="false">
+  <div class="carousel-inner">
+
+    <div class="carousel-item active">
+      <div class="carrusel-pagina">
+
+        <a href="./docencia/posts/coloquio/index.html" class="quarto-grid-link">
+          <div class="quarto-grid-item card h-100 card-left">
+
+            <p class="card-img-top"><img src="docencia/posts/coloquio/featured.jpg"  class="thumbnail-image card-img"/></p>
+
+            <div class="card-body post-contents">
+              <h5 class="no-anchor card-title listing-title">Seminario de Investigación Avanzada en Justicia Distributiva y Ciudadanía - 2026</h5>
+              <div class="card-text listing-description">Este curso tiene una estructura de coloquio de investigación cuyo propósito es debatir críticamente investigaciones en…</div>
+            </div>
+          </div>
+        </a>
+
+        <a href="./docencia/posts/desarrollo-tesis/index.html" class="quarto-grid-link">
+          <div class="quarto-grid-item card h-100 card-left">
+
+            <p class="card-img-top"><img src="docencia/posts/desarrollo-tesis/featured.png"  class="thumbnail-image card-img"/></p>
+
+            <div class="card-body post-contents">
+              <h5 class="no-anchor card-title listing-title">Guía de memorias y tesis</h5>
+              <div class="card-text listing-description">La guía de seminarios de grado/memorias/tesis es una actividad de acompañamiento semestral de tesistas que incluye:</div>
+            </div>
+          </div>
+        </a>
+
+        <a href="./docencia/posts/correlacional/index.html" class="quarto-grid-link">
+          <div class="quarto-grid-item card h-100 card-left">
+
+            <p class="card-img-top"><img src="docencia/posts/correlacional/featured.png"  class="thumbnail-image card-img"/></p>
+
+            <div class="card-body post-contents">
+              <h5 class="no-anchor card-title listing-title">Estadística correlacional</h5>
+              <div class="card-text listing-description">Este curso se centra en inferencia, asociación y reporte, y se dicta el 2do semestre en el segundo año de la carrera.</div>
+            </div>
+          </div>
+        </a>
+
+        <a href="./docencia/posts/multinivel/index.html" class="quarto-grid-link">
+          <div class="quarto-grid-item card h-100 card-left">
+
+            <p class="card-img-top"><img src="docencia/posts/multinivel/featured.png"  class="thumbnail-image card-img"/></p>
+
+            <div class="card-body post-contents">
+              <h5 class="no-anchor card-title listing-title">Modelos Multinivel</h5>
+              <div class="card-text listing-description">Este curso es un optativo de la línea metodológica de la carrera de sociología de la Universidad de Chile y se ofrece…</div>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <div class="carrusel-pagina">
+
+        <a href="./docencia/posts/encuestas-sociales/index.html" class="quarto-grid-link">
+          <div class="quarto-grid-item card h-100 card-left">
+
+            <p class="card-img-top"><img src="docencia/posts/encuestas-sociales/featured.png"  class="thumbnail-image card-img"/></p>
+
+            <div class="card-body post-contents">
+              <h5 class="no-anchor card-title listing-title">Encuestas sociales</h5>
+              <div class="card-text listing-description">Este seminario de profundización metodológica está dirigido a quienes tengan interés en adquirir herramientas que les…</div>
+            </div>
+          </div>
+        </a>
+
+        <a href="./docencia/posts/ciencia-social-abierta/index.html" class="quarto-grid-link">
+          <div class="quarto-grid-item card h-100 card-left">
+
+            <p class="card-img-top"><img src="docencia/posts/ciencia-social-abierta/featured.png"  class="thumbnail-image card-img"/></p>
+
+            <div class="card-body post-contents">
+              <h5 class="no-anchor card-title listing-title">Ciencia Social Abierta</h5>
+              <div class="card-text listing-description">Este curso es un optativo de la línea metodológica de la carrera de sociología de la Universidad de Chile y se ofrece…</div>
+            </div>
+          </div>
+        </a>
+
+        <a href="./docencia/posts/estrategias-ic/index.html" class="quarto-grid-link">
+          <div class="quarto-grid-item card h-100 card-left">
+
+            <p class="card-img-top"><img src="docencia/posts/estrategias-ic/featured.png"  class="thumbnail-image card-img"/></p>
+
+            <div class="card-body post-contents">
+              <h5 class="no-anchor card-title listing-title">Estrategias de investigación cuantitativa</h5>
+              <div class="card-text listing-description">Al finalizar el curso los/as estudiantes conocerán distintas estrategias de investigación cuantitativa partir de las…</div>
+            </div>
+          </div>
+        </a>
+
+        <a href="./docencia/posts/metodologia1/index.html" class="quarto-grid-link">
+          <div class="quarto-grid-item card h-100 card-left">
+
+            <p class="card-img-top"><img src="docencia/posts/metodologia1/featured.png"  class="thumbnail-image card-img"/></p>
+
+            <div class="card-body post-contents">
+              <h5 class="no-anchor card-title listing-title">Metodología 1</h5>
+              <div class="card-text listing-description">Desarrollado junto a Kevin Carrasco y Pablo Pérez.</div>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+  </div>
+
+  <div class="carrusel-controles">
+    <button class="carrusel-flecha" type="button" data-bs-target="#carrusel-docencia" data-bs-slide="prev" aria-label="Anterior"><i class="bi bi-chevron-left"></i></button>
+    <div class="carousel-indicators carrusel-puntos">
+
+      <button type="button" data-bs-target="#carrusel-docencia" data-bs-slide-to="0" class="&quot;active&quot;" aria-current="&quot;true&quot;" aria-label="Página 1"></button>
+
+      <button type="button" data-bs-target="#carrusel-docencia" data-bs-slide-to="1" aria-label="Página 2"></button>
+
+    </div>
+    <button class="carrusel-flecha" type="button" data-bs-target="#carrusel-docencia" data-bs-slide="next" aria-label="Siguiente"><i class="bi bi-chevron-right"></i></button>
+  </div>
+
 </div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
 <div class="button">
-<p><a href="./docencia/docencia.html" class="btn-action-primary btn-action btn btn-success btn-lg" role="button" style="margin-top: 0em;">Ver más</a></p>
+<p><a href="./docencia/docencia.html" class="btn-action-primary btn-action btn btn-success btn-lg" role="button" style="margin-top: 0em;">Ver todos</a></p>
 </div>
 </div>
 </div>
@@ -1118,64 +1270,61 @@ Estadística correlacional
 <p align="left" style="font-size:36px; font-weight:bold;">
 Guía y Comité de Tesis
 </p>
-<div id="listing-tesis" class="quarto-listing quarto-listing-container-default">
-<div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="TWFudXNjcmlwdA==" data-listing-date-sort="1796083200000" data-listing-file-modified-sort="1796551394600" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="41">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./references/thesis/posts/2026_[En_desarrollo]_Just.html" class="no-external">[En desarrollo] Justicia de Mercado en Salud: Un estudio de 30 años en Chile</a>
-</h3>
+<div id="listing-tesis" class="quarto-listing quarto-listing-container-custom">
+<div class="ref-lista ref-tesis">
+<div class="ref-encabezado" aria-hidden="true"><span>Tesista</span><span>Título</span></div>
+<div class="list">
+
+<div class="ref-item" data-index="0" data-categories="TWFudXNjcmlwdA==" data-listing-date-sort="1796094000000" data-listing-file-modified-sort="1796417763187" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="41">
+  <div class="ref-autores">Mejias, Cristobal (2026)</div>
+  <div class="ref-titulo">
+    <a href="./references/thesis/posts/2026_[En_desarrollo]_Just.html">[En desarrollo] Justicia de Mercado en Salud: Un estudio de 30 años en Chile</a>
+    
+    <span class="ref-evento">Licenciatura en Sociología - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile</span>
+    
+  </div>
+  
 </div>
-<div class="metadata">
-<a href="./references/thesis/posts/2026_[En_desarrollo]_Just.html" class="no-external">
-<div class="listing-date">
-Dec 1, 2026
+
+<div class="ref-item" data-index="1" data-categories="TWFudXNjcmlwdA==" data-listing-date-sort="1796094000000" data-listing-file-modified-sort="1796417763187" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="44">
+  <div class="ref-autores">Cares, Neyem (2026)</div>
+  <div class="ref-titulo">
+    <a href="./references/thesis/posts/2026_[En_desarrollo]_Meri.html">[En desarrollo] Meritocracia, cohortes y justificación de la desigualdad en salud y educación en Chile, 1999–2019</a>
+    
+    <span class="ref-evento">Magister en Ciencias Sociales - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile</span>
+    
+  </div>
+  
 </div>
-<div class="listing-author">
-Mejias, Cristobal
+
+<div class="ref-item" data-index="2" data-categories="TWFudXNjcmlwdA==" data-listing-date-sort="1796094000000" data-listing-file-modified-sort="1796417763187" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="41">
+  <div class="ref-autores">Arias, Victoria (2026)</div>
+  <div class="ref-titulo">
+    <a href="./references/thesis/posts/2026_[En_desarrollo]_Movi.html">[En desarrollo] Movilidad social intrageneracional en Chile: Un análisis de los últimos 20 años</a>
+    
+    <span class="ref-evento">Licenciatura en Sociología - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile</span>
+    
+  </div>
+  
 </div>
-</a>
+
+<div class="ref-item" data-index="3" data-categories="TWFudXNjcmlwdA==" data-listing-date-sort="1796094000000" data-listing-file-modified-sort="1796417763188" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="45">
+  <div class="ref-autores">Urzua, Tomas (2026)</div>
+  <div class="ref-titulo">
+    <a href="./references/thesis/posts/2026_[En_desarrollo]_Pref.html">[En desarrollo] Preferences for market justice in education: The role of meritocratic beliefs in the Chilean context</a>
+    
+    <span class="ref-evento">Magister en Ciencias Sociales - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile</span>
+    
+  </div>
+  
 </div>
-</div>
-<div class="quarto-post image-right" data-index="1" data-categories="TWFudXNjcmlwdA==" data-listing-date-sort="1796083200000" data-listing-file-modified-sort="1796551394599" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="44">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./references/thesis/posts/2026_[En_desarrollo]_Meri.html" class="no-external">[En desarrollo] Meritocracia, cohortes y justificación de la desigualdad en salud y educación en Chile, 1999–2019</a>
-</h3>
-</div>
-<div class="metadata">
-<a href="./references/thesis/posts/2026_[En_desarrollo]_Meri.html" class="no-external">
-<div class="listing-date">
-Dec 1, 2026
-</div>
-<div class="listing-author">
-Cares, Neyem
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="2" data-categories="TWFudXNjcmlwdA==" data-listing-date-sort="1796083200000" data-listing-file-modified-sort="1796551394602" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="41">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./references/thesis/posts/2026_[En_desarrollo]_Movi.html" class="no-external">[En desarrollo] Movilidad social intrageneracional en Chile: Un análisis de los últimos 20 años</a>
-</h3>
-</div>
-<div class="metadata">
-<a href="./references/thesis/posts/2026_[En_desarrollo]_Movi.html" class="no-external">
-<div class="listing-date">
-Dec 1, 2026
-</div>
-<div class="listing-author">
-Arias, Victoria
-</div>
-</a>
-</div>
+
 </div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
 <div class="button">
-<p><a href="./references/thesis/index.html" class="btn-action-primary btn-action btn btn-success btn-lg" role="button" style="margin-top: 0em;">Ver más</a></p>
+<p><a href="./references/thesis/index.html" class="btn-action-primary btn-action btn btn-success btn-lg" role="button" style="margin-top: 0em;">Ver todos</a></p>
 </div>
 </div>
 </div>
@@ -1193,7 +1342,7 @@ Post Recientes
 </p>
 <div id="listing-blog" class="quarto-listing quarto-listing-container-default">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="YWNhZGVtaWM=" data-listing-date-sort="1793750400000" data-listing-file-modified-sort="1796551348085" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="21">
+<div class="quarto-post image-right" data-index="0" data-categories="YWNhZGVtaWM=" data-listing-date-sort="1793761200000" data-listing-file-modified-sort="1793796640633" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="21">
 <div class="thumbnail"><a href="./blog/posts/clase-etica-cienciabierta-FACSO/index.html" class="no-external">
 
 <p class="card-img-top"><img src="blog/posts/clase-etica-cienciabierta-FACSO/featured.png" style="height: 150px;"  class="thumbnail-image card-img"/></p>
@@ -1216,7 +1365,7 @@ Nov 4, 2026
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="1" data-categories="" data-listing-date-sort="1790553600000" data-listing-file-modified-sort="1796551348470" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="4">
+<div class="quarto-post image-right" data-index="1" data-categories="" data-listing-date-sort="1790564400000" data-listing-file-modified-sort="1790627106733" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="4">
 <div class="thumbnail"><a href="./blog/posts/zotero-slack-alert/index.html" class="no-external">
 
 <p class="card-img-top"><img src="blog/posts/zotero-slack-alert/featured.png" style="height: 150px;"  class="thumbnail-image card-img"/></p>
@@ -1239,7 +1388,7 @@ Sep 28, 2026
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="2" data-categories="YWNhZGVtaWM=" data-listing-date-sort="1773619200000" data-listing-file-modified-sort="1796551348468" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="9" data-listing-word-count-sort="1734">
+<div class="quarto-post image-right" data-index="2" data-categories="YWNhZGVtaWM=" data-listing-date-sort="1773630000000" data-listing-file-modified-sort="1774275334851" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="9" data-listing-word-count-sort="1734">
 <div class="thumbnail"><a href="./blog/posts/zotero-quarto-website/index.html" class="no-external">
 
 <p class="card-img-top"><img src="blog/posts/zotero-quarto-website/featured.png" style="height: 150px;"  class="thumbnail-image card-img"/></p>
@@ -1266,7 +1415,7 @@ Mar 16, 2026
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
 <div class="button">
-<p><a href="./blog/blog.html" class="btn-action-primary btn-action btn btn-success btn-lg" role="button" style="margin-top: 0em;">Ver más</a></p>
+<p><a href="./blog/blog.html" class="btn-action-primary btn-action btn btn-success btn-lg" role="button" style="margin-top: 0em;">Ver todos</a></p>
 </div>
 </div>
 </div>
@@ -1282,61 +1431,73 @@ Mar 16, 2026
 <p align="left" style="font-size:36px; font-weight:bold;">
 Herramientas
 </p>
-<div id="listing-herramientas" class="quarto-listing quarto-listing-container-grid">
-<div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="RXh0ZW5zaSVDMyVCM24lMjBWUyUyMENvZGU=" data-listing-date-sort="1792022400000">
-<a href="https://marketplace.visualstudio.com/items?itemName=juancastillov.criticmarkup-vsc-plus" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./herramientas/images/criticmarkup.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-CriticMarkup VSC-plus
-</h5>
-<div class="card-text listing-description delink">
-<p>Extensión de VS Code para hacer control de cambios y comentarios en archivos Quarto y Markdown, con aceptar/rechazar e…</p>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="1" data-categories="QXV0b21hdGl6YWNpJUMzJUIzbiUyQ1pvdGVybw==" data-listing-date-sort="1790553600000">
-<a href="./blog/posts/zotero-slack-alert/index.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./blog/posts/zotero-slack-alert/featured.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Zotero-Slack Alert
-</h5>
-<div class="card-text listing-description delink">
-<p>Plantilla de GitHub Actions que avisa en un canal de Slack cuando se agregan nuevas referencias a una biblioteca de…</p>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="2" data-categories="QXV0b21hdGl6YWNpJUMzJUIzbiUyQ1pvdGVybw==" data-listing-date-sort="1773619200000">
-<a href="./blog/posts/zotero-quarto-website/index.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./blog/posts/zotero-quarto-website/featured.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-De Zotero a un sitio Quarto
-</h5>
-<div class="card-text listing-description delink">
-<p>Cómo generar automáticamente listados de publicaciones en un sitio web Quarto a partir de una biblioteca de Zotero.</p>
-</div>
-</div>
-</div></a>
+<div id="listing-herramientas" class="quarto-listing quarto-listing-container-custom">
+<div class="list">
+<div id="carrusel-herramientas" class="carousel slide carrusel-tarjetas" data-bs-ride="false" data-bs-interval="false">
+  <div class="carousel-inner">
+
+    <div class="carousel-item active">
+      <div class="carrusel-pagina">
+
+        <a href="https://marketplace.visualstudio.com/items?itemName=juancastillov.criticmarkup-vsc-plus" class="quarto-grid-link">
+          <div class="quarto-grid-item card h-100 card-left">
+
+            <p class="card-img-top"><img loading="lazy" src="./herramientas/images/criticmarkup.png" alt="" class="thumbnail-image card-img"></p>
+
+            <div class="card-body post-contents">
+              <h5 class="no-anchor card-title listing-title">CriticMarkup VSC-plus</h5>
+              <div class="card-text listing-description">Extensión de VS Code para hacer control de cambios y comentarios en archivos Quarto y Markdown, con aceptar/rechazar e…</div>
+            </div>
+          </div>
+        </a>
+
+        <a href="./blog/posts/zotero-slack-alert/index.html" class="quarto-grid-link">
+          <div class="quarto-grid-item card h-100 card-left">
+
+            <p class="card-img-top"><img loading="lazy" src="./blog/posts/zotero-slack-alert/featured.png" alt="" class="thumbnail-image card-img"></p>
+
+            <div class="card-body post-contents">
+              <h5 class="no-anchor card-title listing-title">Zotero-Slack Alert</h5>
+              <div class="card-text listing-description">Plantilla de GitHub Actions que avisa en un canal de Slack cuando se agregan nuevas referencias a una biblioteca de…</div>
+            </div>
+          </div>
+        </a>
+
+        <a href="./blog/posts/zotero-quarto-website/index.html" class="quarto-grid-link">
+          <div class="quarto-grid-item card h-100 card-left">
+
+            <p class="card-img-top"><img loading="lazy" src="./blog/posts/zotero-quarto-website/featured.png" alt="" class="thumbnail-image card-img"></p>
+
+            <div class="card-body post-contents">
+              <h5 class="no-anchor card-title listing-title">De Zotero a un sitio Quarto</h5>
+              <div class="card-text listing-description">Cómo generar automáticamente listados de publicaciones en un sitio web Quarto a partir de una biblioteca de Zotero.</div>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://marketplace.visualstudio.com/items?itemName=juancastillov.git-pull-status" class="quarto-grid-link">
+          <div class="quarto-grid-item card h-100 card-left">
+
+            <p class="card-img-top"><img loading="lazy" src="./herramientas/images/git-pull-status.png" alt="" class="thumbnail-image card-img"></p>
+
+            <div class="card-body post-contents">
+              <h5 class="no-anchor card-title listing-title">Git Pull Status</h5>
+              <div class="card-text listing-description">Extensión de VS Code que pone la barra de estado en rojo cuando hay commits pendientes de bajar, y permite hacer pull…</div>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+  </div>
+
 </div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
 <div class="button">
-<p><a href="./herramientas/herramientas.html" class="btn-action-primary btn-action btn btn-success btn-lg" role="button" style="margin-top: 0em;">Ver más</a></p>
+<p><a href="./herramientas/herramientas.html" class="btn-action-primary btn-action btn btn-success btn-lg" role="button" style="margin-top: 0em;">Ver todos</a></p>
 </div>
 </div>
 </div>
@@ -1350,63 +1511,105 @@ De Zotero a un sitio Quarto
 
 </div>
 <p align="left" style="font-size:36px; font-weight:bold;">
-Data
+Datos
 </p>
-<div id="listing-data" class="quarto-listing quarto-listing-container-grid">
-<div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="UGFuZWwlMkNFeHBlcmltZW50byUyQ0VuJTIwcHJlcGFyYWNpJUMzJUIzbg==">
-<a href="https://jus-mer.github.io/survey-jusmer/documentation/docs/index.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./proyectos/posts/fondecyt-jusmer/featured.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Encuesta Panel JUSMER
-</h5>
-<div class="card-text listing-description delink">
-<p>Encuesta panel en línea de tres olas a población adulta sobre justicia de mercado y merecimiento del bienestar social…</p>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="1" data-categories="RXhwZXJpbWVudG8lMkNEYXRvcyUyMGFiaWVydG9z" data-listing-date-sort="1738022400000">
-<a href="https://educacion-meritocracia.github.io/encuesta-edumerco/documentacion/docs/index.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./data/images/edumerco.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-EDUMERCO
-</h5>
-<div class="card-text listing-description delink">
-<p>Encuesta a población adulta en Chile sobre meritocracia, desigualdad y cohesión social, con un experimento factorial…</p>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="2" data-categories="UGFuZWwlMkNEYXRvcyUyMGFiaWVydG9z" data-listing-date-sort="1732233600000">
-<a href="https://educacion-meritocracia.github.io/encuesta-edumer/" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./proyectos/posts/fondecyt-edumer/featured.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-EDUMER
-</h5>
-<div class="card-text listing-description delink">
-<p>Encuesta panel sobre educación y meritocracia en estudiantes de las regiones Metropolitana y de Valparaíso. La primera…</p>
-</div>
-</div>
-</div></a>
+<div id="listing-data" class="quarto-listing quarto-listing-container-custom">
+<div class="list">
+<div id="carrusel-data" class="carousel slide carrusel-tarjetas" data-bs-ride="false" data-bs-interval="false">
+  <div class="carousel-inner">
+
+    <div class="carousel-item active">
+      <div class="carrusel-pagina">
+
+        <a href="https://jus-mer.github.io/survey-jusmer/documentation/docs/index.html" class="quarto-grid-link">
+          <div class="quarto-grid-item card h-100 card-left">
+
+            <p class="card-img-top"><img loading="lazy" src="./proyectos/posts/fondecyt-jusmer/featured.png" alt="" class="thumbnail-image card-img"></p>
+
+            <div class="card-body post-contents">
+              <h5 class="no-anchor card-title listing-title">Encuesta Panel JUSMER</h5>
+              <div class="card-text listing-description">Encuesta panel en línea de tres olas a población adulta sobre justicia de mercado y merecimiento del bienestar social…</div>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://educacion-meritocracia.github.io/encuesta-edumerco/documentacion/docs/index.html" class="quarto-grid-link">
+          <div class="quarto-grid-item card h-100 card-left">
+
+            <p class="card-img-top"><img loading="lazy" src="./data/images/edumerco.png" alt="" class="thumbnail-image card-img"></p>
+
+            <div class="card-body post-contents">
+              <h5 class="no-anchor card-title listing-title">EDUMERCO</h5>
+              <div class="card-text listing-description">Encuesta a población adulta en Chile sobre meritocracia, desigualdad y cohesión social, con un experimento factorial…</div>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://educacion-meritocracia.github.io/encuesta-edumer/" class="quarto-grid-link">
+          <div class="quarto-grid-item card h-100 card-left">
+
+            <p class="card-img-top"><img loading="lazy" src="./proyectos/posts/fondecyt-edumer/featured.png" alt="" class="thumbnail-image card-img"></p>
+
+            <div class="card-body post-contents">
+              <h5 class="no-anchor card-title listing-title">EDUMER</h5>
+              <div class="card-text listing-description">Encuesta panel sobre educación y meritocracia en estudiantes de las regiones Metropolitana y de Valparaíso. La primera…</div>
+            </div>
+          </div>
+        </a>
+
+        <a href="./proyectos/posts/fondecyt-economiamoral/index.html" class="quarto-grid-link">
+          <div class="quarto-grid-item card h-100 card-left">
+
+            <p class="card-img-top"><img loading="lazy" src="./proyectos/posts/fondecyt-economiamoral/featured.jpg" alt="" class="thumbnail-image card-img"></p>
+
+            <div class="card-body post-contents">
+              <h5 class="no-anchor card-title listing-title">Economía Moral</h5>
+              <div class="card-text listing-description">Encuesta panel de tres olas sobre creencias en la meritocracia y preferencias redistributivas en Chile, del proyecto…</div>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <div class="carrusel-pagina">
+
+        <a href="./proyectos/posts/fondecyt-iniciacion/index.html" class="quarto-grid-link">
+          <div class="quarto-grid-item card h-100 card-left">
+
+            <p class="card-img-top"><img loading="lazy" src="./proyectos/posts/fondecyt-iniciacion/featured.jpg" alt="" class="thumbnail-image card-img"></p>
+
+            <div class="card-body post-contents">
+              <h5 class="no-anchor card-title listing-title">Justicia Social y Participación Ciudadana</h5>
+              <div class="card-text listing-description">Encuesta cara a cara sobre desigualdad, justicia y participación, con muestra nacional en 2013 y una segunda ola en…</div>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+  </div>
+
+  <div class="carrusel-controles">
+    <button class="carrusel-flecha" type="button" data-bs-target="#carrusel-data" data-bs-slide="prev" aria-label="Anterior"><i class="bi bi-chevron-left"></i></button>
+    <div class="carousel-indicators carrusel-puntos">
+
+      <button type="button" data-bs-target="#carrusel-data" data-bs-slide-to="0" class="&quot;active&quot;" aria-current="&quot;true&quot;" aria-label="Página 1"></button>
+
+      <button type="button" data-bs-target="#carrusel-data" data-bs-slide-to="1" aria-label="Página 2"></button>
+
+    </div>
+    <button class="carrusel-flecha" type="button" data-bs-target="#carrusel-data" data-bs-slide="next" aria-label="Siguiente"><i class="bi bi-chevron-right"></i></button>
+  </div>
+
 </div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
 <div class="button">
-<p><a href="./data/data.html" class="btn-action-primary btn-action btn btn-success btn-lg" role="button" style="margin-top: 0em;">Ver más</a></p>
+<p><a href="./data/data.html" class="btn-action-primary btn-action btn btn-success btn-lg" role="button" style="margin-top: 0em;">Ver todos</a></p>
 </div>
 </div>
 </div>
@@ -2023,7 +2226,7 @@ img.grid-item:hover {
 </ul>
     </div>
     <div class="nav-footer-right">
-<p>Last Update: 2026-12-06</p>
+<p>Last Update: 2026-12-13</p>
 </div>
   </div>
 </footer>

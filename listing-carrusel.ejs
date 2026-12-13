@@ -1,0 +1,71 @@
+<%
+// Tarjetas de la portada en carrusel: páginas de 4 tarjetas (con max-items: 8 son dos tiempos).
+// Usa el mismo marcado que las tarjetas grid de Quarto, así que hereda sus estilos.
+// template-params:
+//   id: identificador único del carrusel (obligatorio si hay más de uno en la página)
+//   por-pagina: tarjetas por página (por defecto 4)
+//   largo: máximo de caracteres de la descripción (por defecto 120)
+const p = (typeof templateParams !== "undefined" && templateParams) || {};
+const id = "carrusel-" + (p.id || "tarjetas");
+const porPagina = Number(p["por-pagina"] || 4);
+const largo = Number(p.largo || 120);
+
+const texto = (x) => (x === undefined || x === null) ? "" : String(x).replace(/<[^>]*>/g, "").replace(/\s+/g, " ").trim();
+const corto = (x) => {
+  const s = texto(x);
+  if (s.length <= largo) return s;
+  return s.slice(0, largo).replace(/\s+\S*$/, "") + "…";
+};
+
+// Posts sin image/description en su encabezado: Quarto deja un comentario marcador y,
+// al terminar el render, lo reemplaza por la primera imagen y el primer párrafo del post.
+// Se reproducen aquí los mismos marcadores que usa su plantilla grid (item-grid.ejs.md).
+const esMarcador = (x) => typeof x === "string" && x.trim().startsWith("<!-- desc(");
+const descripcion = (x) => esMarcador(x) ? x : corto(x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const imagenAutomatica = (item) =>
+  `<!-- img(9CEB782EFEE6)[progressive=false, height=]:${p.id || ""}:${item.outputHref} -->`;
+
+const paginas = [];
+for (let i = 0; i < items.length; i += porPagina) paginas.push(items.slice(i, i + porPagina));
+%>
+
+```{=html}
+<div class="list">
+<div id="<%= id %>" class="carousel slide carrusel-tarjetas" data-bs-ride="false" data-bs-interval="false">
+  <div class="carousel-inner">
+<% paginas.forEach((pagina, n) => { %>
+    <div class="carousel-item<%= n === 0 ? " active" : "" %>">
+      <div class="carrusel-pagina">
+<% for (const item of pagina) { %>
+        <a href="<%- item.path %>" class="quarto-grid-link">
+          <div class="quarto-grid-item card h-100 card-left">
+<% if (item.image) { %>
+            <p class="card-img-top"><img loading="lazy" src="<%- item.image %>" alt="" class="thumbnail-image card-img"></p>
+<% } else if (item.outputHref) { %>
+            <%= imagenAutomatica(item) %>
+<% } %>
+            <div class="card-body post-contents">
+              <h5 class="no-anchor card-title listing-title"><%- texto(item.title) %></h5>
+              <div class="card-text listing-description"><%= descripcion(item.description) %></div>
+            </div>
+          </div>
+        </a>
+<% } %>
+      </div>
+    </div>
+<% }) %>
+  </div>
+<% if (paginas.length > 1) { %>
+  <div class="carrusel-controles">
+    <button class="carrusel-flecha" type="button" data-bs-target="#<%= id %>" data-bs-slide="prev" aria-label="Anterior"><i class="bi bi-chevron-left"></i></button>
+    <div class="carousel-indicators carrusel-puntos">
+<% paginas.forEach((pagina, n) => { %>
+      <button type="button" data-bs-target="#<%= id %>" data-bs-slide-to="<%= n %>"<%- n === 0 ? ' class="active" aria-current="true"' : "" %> aria-label="Página <%= n + 1 %>"></button>
+<% }) %>
+    </div>
+    <button class="carrusel-flecha" type="button" data-bs-target="#<%= id %>" data-bs-slide="next" aria-label="Siguiente"><i class="bi bi-chevron-right"></i></button>
+  </div>
+<% } %>
+</div>
+</div>
+```

@@ -571,3 +571,205 @@ body { top: 0 !important; }
 
 /* Evita que el iframe mueva el layout */
 html body .skiptranslate > iframe { visibility: hidden !important; }
+
+
+/*-- referencias en la portada (publicaciones, presentaciones, tesis): diseño de jus-mer.com --*/
+/* plantilla: listing-referencias.ejs */
+
+.ref-encabezado,
+.ref-item {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  column-gap: 2.2rem;
+}
+
+.ref-encabezado {
+  border-bottom: 2px solid currentColor;
+  font-weight: 700;
+  opacity: 0.75;
+  padding-bottom: 0.4rem;
+}
+
+.ref-item {
+  border-bottom: 1px solid color-mix(in srgb, currentColor 25%, transparent);
+  padding: 1.1rem 0;
+}
+
+.ref-autores {
+  font-weight: 400;
+}
+
+.ref-titulo a {
+  font-weight: 600;
+}
+
+.ref-evento,
+.ref-fecha {
+  display: block;
+  font-size: 0.85em;
+  margin-top: 0.2em;
+  opacity: 0.85;
+}
+
+.ref-evento {
+  font-style: italic;
+}
+
+.ref-abstract {
+  font-size: 0.95em;
+  grid-column: 1 / -1;
+  margin-top: 0.5rem;
+}
+
+.ref-mas {
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+/* sobre los bloques verdes: texto claro */
+.bloque-verde .ref-lista,
+.bloque-verde .ref-titulo a,
+.bloque-verde .ref-mas {
+  color: #ffffff;
+}
+
+/* revista destacada como etiqueta */
+.ref-medio {
+  background-color: #3e5541;
+  border-radius: 4px;
+  color: #ffffff;
+  display: table;
+  font-size: 0.85em;
+  font-weight: 600;
+  margin-top: 0.45em;
+  padding: 0.15em 0.6em;
+}
+
+.bloque-verde .ref-medio {
+  background-color: #f6cfd6;
+  color: #1c2420;
+}
+
+@media (max-width: 767.98px) {
+  .ref-encabezado {
+    display: none;
+  }
+
+  .ref-item {
+    grid-template-columns: 1fr;
+    row-gap: 0.3rem;
+  }
+}
+
+/* publicaciones: filas alternadas en tonos de verde, en vez de líneas divisorias */
+.ref-publicacion {
+  margin-bottom: 1.2rem;
+}
+
+.ref-publicacion .ref-encabezado {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.ref-publicacion .ref-item {
+  border-bottom: none;
+  border-radius: 6px;
+  margin-top: 0.5rem;
+  padding: 1.1rem 1rem;
+}
+
+.ref-publicacion .ref-item:nth-child(odd) {
+  background-color: #3e5541;
+}
+
+.ref-publicacion .ref-item:nth-child(even) {
+  background-color: #4a634d;
+}
+
+/* abstract indentado, con una línea suave a la izquierda */
+.ref-abstract {
+  border-left: 2px solid color-mix(in srgb, currentColor 35%, transparent);
+  margin-left: 2rem;
+  padding-left: 0.9rem;
+}
+
+
+/*-- carrusel de tarjetas en la portada (proyectos, docencia, herramientas, data) --*/
+/* plantilla: listing-carrusel.ejs */
+
+.carrusel-pagina {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  padding: 0.25rem 0;
+  text-align: left;
+}
+
+.carrusel-pagina .quarto-grid-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.carrusel-pagina .quarto-grid-item.card {
+  min-height: 330px;
+}
+
+.carrusel-controles {
+  align-items: center;
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.carrusel-flecha {
+  align-items: center;
+  background-color: #3e5541;
+  border: 1px solid #adb5bd;
+  border-radius: 50%;
+  color: #f4f7f2;
+  display: inline-flex;
+  height: 2.4rem;
+  justify-content: center;
+  width: 2.4rem;
+}
+
+.carrusel-flecha:hover {
+  background-color: #4a634d;
+}
+
+/* puntos de página: fuera del área de la tarjeta (Bootstrap los pone absolutos, abajo) */
+.carousel-indicators.carrusel-puntos {
+  margin: 0;
+  position: static;
+}
+
+.carousel-indicators.carrusel-puntos [data-bs-target] {
+  background-color: #8fb093;
+  border: 0;
+  border-radius: 50%;
+  height: 10px;
+  margin: 0 4px;
+  opacity: 0.45;
+  width: 10px;
+}
+
+.carousel-indicators.carrusel-puntos .active {
+  opacity: 1;
+}
+
+.bloque-verde .carousel-indicators.carrusel-puntos [data-bs-target] {
+  background-color: #f6cfd6;
+}
+
+@media (max-width: 991.98px) {
+  .carrusel-pagina {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 575.98px) {
+  .carrusel-pagina {
+    grid-template-columns: 1fr;
+  }
+}

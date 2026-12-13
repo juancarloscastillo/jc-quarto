@@ -12,8 +12,14 @@
     "blog/posts/zotero-quarto-website/references/thesis/index.qmd": [
       "posts/*.qmd"
     ],
+    "data/data.qmd": [
+      "externos/data-externa.yml"
+    ],
     "docencia/docencia.qmd": [
       "posts"
+    ],
+    "herramientas/herramientas.qmd": [
+      "externos/herramientas-externas.yml"
     ],
     "index.qmd": [
       "references/publications/posts/*.qmd",
@@ -26,9 +32,9 @@
       "blog/posts/*/*.qmd",
       "!blog/posts/drafts/*.qmd",
       "references/thesis/posts/*.qmd",
-      "images/albums/gallery/*",
       "herramientas/externos/herramientas-externas.yml",
-      "data/externos/data-externa.yml"
+      "data/externos/data-externa.yml",
+      "images/albums/gallery/*"
     ],
     "proyectos/proyectos.qmd": [
       "posts/*/*.qmd",
@@ -44,12 +50,6 @@
     ],
     "references/thesis/index.qmd": [
       "posts/*.qmd"
-    ],
-    "herramientas/herramientas.qmd": [
-      "externos/herramientas-externas.yml"
-    ],
-    "data/data.qmd": [
-      "externos/data-externa.yml"
     ]
   }
 }

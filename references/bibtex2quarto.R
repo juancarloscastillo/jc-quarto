@@ -307,8 +307,7 @@ bibtex_2academic <- function(bibfile,
 
       # Authors formatted as "A; B & C" for display in listing and post pages.
       author_inverted <- invert_author_names(x[["author"]])
-      auth_clean <- stringi::stri_trans_general(author_inverted, "latin-ascii")
-      auth_vec <- trimws(unlist(strsplit(auth_clean, " and ", fixed = TRUE)))
+      auth_vec <- trimws(unlist(strsplit(author_inverted, " and ", fixed = TRUE)))
       if (length(auth_vec) <= 1) {
         auth_display <- paste(auth_vec, collapse = "")
       } else if (length(auth_vec) == 2) {
@@ -491,7 +490,6 @@ bibtex_2academic <- function(bibfile,
       	
       	# Preparar autores
         authors <- author_inverted
-        authors <- stringi::stri_trans_general(authors, "latin-ascii")  # Eliminar tildes
         authors <- gsub("\\{", "", authors)  # Limpiar llaves
         authors <- gsub("\\}", "", authors)
 

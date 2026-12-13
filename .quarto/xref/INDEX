@@ -2338,5 +2338,517 @@
   },
   "documents/ijd_udelar_2026/index.qmd": {
     "index.html": "c1f36744"
+  },
+  "documents/ijd_udelar_2026/comentario.qmd": {
+    "comentario.html": "762e1abe",
+    "comentario.docx": "11359943"
+  },
+  "references/presentations/posts/2023_The_socialization_of.qmd": {
+    "2023_The_socialization_of.html": "7cc34319"
+  },
+  "references/presentations/posts/2023_The_socialization_of_2.qmd": {
+    "2023_The_socialization_of_2.html": "f7b33d83"
+  },
+  "references/presentations/posts/2025_Cambios_en_la_justif.qmd": {
+    "2025_Cambios_en_la_justif.html": "90df6dbc"
+  },
+  "references/presentations/posts/2025_Cambios_en_la_justif_2.qmd": {
+    "2025_Cambios_en_la_justif_2.html": "10cfb59d"
+  },
+  "references/presentations/posts/2025_Creencias_en_la_meri.qmd": {
+    "2025_Creencias_en_la_meri.html": "0ed2c211"
+  },
+  "references/presentations/posts/2025_Creencias_en_la_meri_2.qmd": {
+    "2025_Creencias_en_la_meri_2.html": "9187a656"
+  },
+  "references/presentations/posts/2025_Medición_de_autoefic.qmd": {
+    "2025_Medición_de_autoefic.html": "ef6e9544"
+  },
+  "references/presentations/posts/2025_Medición_de_autoefic_2.qmd": {
+    "2025_Medición_de_autoefic_2.html": "01c44bb5"
+  },
+  "references/publications/posts/2007_Internal_and_externa.qmd": {
+    "2007_Internal_and_externa.html": "19e48e61"
+  },
+  "references/publications/posts/2007_Internal_and_externa_2.qmd": {
+    "2007_Internal_and_externa_2.html": "181f2d0b"
+  },
+  "references/publications/posts/2026_¿Las_mujeres_subesti.qmd": {
+    "2026_¿Las_mujeres_subesti.html": "dd84a087"
+  },
+  "docs/documents/ijd_udelar_2026/comentario.qmd": {
+    "comentario.html": "630526df",
+    "comentario.docx": "4119b6ee"
+  },
+  "docs/documents/ijd_udelar_2026/index.qmd": {
+    "index.html": "99dd4cbe"
+  },
+  "docs/documents/ijd_udelar_2026/presentacion.qmd": {
+    "presentacion.html": "0e7abe41"
+  },
+  "docs/documents/talleres-cursos/clase-etica/clase-etica2026.qmd": {
+    "clase-etica2026.html": "51e32fb4"
+  },
+  "references/presentations/posts/2008_On_the_justice_of_oc.qmd": {
+    "2008_On_the_justice_of_oc.html": "ba49e00e"
+  },
+  "references/presentations/posts/2008_The_empirical_approa.qmd": {
+    "2008_The_empirical_approa.html": "8c13f15d"
+  },
+  "references/presentations/posts/2008_The_legitimacy_of_th.qmd": {
+    "2008_The_legitimacy_of_th.html": "70cc202b"
+  },
+  "references/presentations/posts/2009_The_influence_of_att.qmd": {
+    "2009_The_influence_of_att.html": "99779248"
+  },
+  "references/presentations/posts/2009_What_are_Just_Salari.qmd": {
+    "2009_What_are_Just_Salari.html": "6cf38f6c"
+  },
+  "references/presentations/posts/2009_¿Consenso_o_conflict.qmd": {
+    "2009_¿Consenso_o_conflict.html": "4456b778"
+  },
+  "references/presentations/posts/2010_Is_inequality_becomi.qmd": {
+    "2010_Is_inequality_becomi.html": "cc727f90"
+  },
+  "references/presentations/posts/2011_Authoritarianism,_so.qmd": {
+    "2011_Authoritarianism,_so.html": "ed666b4c"
+  },
+  "references/presentations/posts/2012_Social_origin_and_ci.qmd": {
+    "2012_Social_origin_and_ci.html": "8a1458c6"
+  },
+  "references/presentations/posts/2020_Dinámicas_de_legitim.qmd": {
+    "2020_Dinámicas_de_legitim.html": "37854bcc"
+  },
+  "references/presentations/posts/2021_Concepts_and_measure.qmd": {
+    "2021_Concepts_and_measure.html": "5e30f498"
+  },
+  "references/presentations/posts/2021_Informe_medición_de_.qmd": {
+    "2021_Informe_medición_de_.html": "016aac8c"
+  },
+  "references/presentations/posts/2021_Socialización_de_la_.qmd": {
+    "2021_Socialización_de_la_.html": "5af1f5cc"
+  },
+  "references/presentations/posts/2022_Herramientas_para_la.qmd": {
+    "2022_Herramientas_para_la.html": "cdfd5e18"
+  },
+  "references/presentations/posts/2022_Meritocracia,_prefer.qmd": {
+    "2022_Meritocracia,_prefer.html": "fa8fb81a"
+  },
+  "references/presentations/posts/2022_Percepciones_de_desi.qmd": {
+    "2022_Percepciones_de_desi.html": "b99366a3"
+  },
+  "references/presentations/posts/2022_Protocolos_reproduci.qmd": {
+    "2022_Protocolos_reproduci.html": "ad7132df"
+  },
+  "references/presentations/posts/2022_Youth_dispositions_t.qmd": {
+    "2022_Youth_dispositions_t.html": "90b2a91e"
+  },
+  "references/presentations/posts/2023_Brechas_de_género_en.qmd": {
+    "2023_Brechas_de_género_en.html": "f36e7347"
+  },
+  "references/presentations/posts/2023_Diseño_y_gestión_de_.qmd": {
+    "2023_Diseño_y_gestión_de_.html": "04bfbc12"
+  },
+  "references/presentations/posts/2023_Herramientas_de_Cien.qmd": {
+    "2023_Herramientas_de_Cien.html": "c4bdff9f"
+  },
+  "references/presentations/posts/2023_Más_allá_del_desempe.qmd": {
+    "2023_Más_allá_del_desempe.html": "e1656714"
+  },
+  "references/presentations/posts/2023_Observatorio_de_Cohe.qmd": {
+    "2023_Observatorio_de_Cohe.html": "c513d5a5"
+  },
+  "references/presentations/posts/2023_Perceived_salary_and.qmd": {
+    "2023_Perceived_salary_and.html": "73954a9a"
+  },
+  "references/presentations/posts/2023_Perceptions_and_pref.qmd": {
+    "2023_Perceptions_and_pref.html": "23cfd462"
+  },
+  "references/presentations/posts/2023_Socialización_de_la_.qmd": {
+    "2023_Socialización_de_la_.html": "9fccba85"
+  },
+  "references/presentations/posts/2024_Barreras_para_la_Cie.qmd": {
+    "2024_Barreras_para_la_Cie.html": "2fcced54"
+  },
+  "references/presentations/posts/2024_Do_female_students_u.qmd": {
+    "2024_Do_female_students_u.html": "602e03c2"
+  },
+  "references/presentations/posts/2024_Does_information_abo.qmd": {
+    "2024_Does_information_abo.html": "593a245a"
+  },
+  "references/presentations/posts/2024_Justicia_en_la_evalu.qmd": {
+    "2024_Justicia_en_la_evalu.html": "c2c78486"
+  },
+  "references/presentations/posts/2024_Measuring_social_coh.qmd": {
+    "2024_Measuring_social_coh.html": "eee7dcec"
+  },
+  "references/presentations/posts/2024_Medición_de_percepci.qmd": {
+    "2024_Medición_de_percepci.html": "180386a6"
+  },
+  "references/presentations/posts/2024_Meritocracia_y_justi.qmd": {
+    "2024_Meritocracia_y_justi.html": "5d68273b"
+  },
+  "references/presentations/posts/2024_Social_cohesion_and_.qmd": {
+    "2024_Social_cohesion_and_.html": "de64b3a3"
+  },
+  "references/presentations/posts/2024_¿Las_estudiantes_sub.qmd": {
+    "2024_¿Las_estudiantes_sub.html": "3431af39"
+  },
+  "references/presentations/posts/2025_Cohesión_social_en_t.qmd": {
+    "2025_Cohesión_social_en_t.html": "238beeb4"
+  },
+  "references/presentations/posts/2025_Desafíos_de_la_cohes.qmd": {
+    "2025_Desafíos_de_la_cohes.html": "9a8e6723"
+  },
+  "references/presentations/posts/2025_Diferencias_de_géner.qmd": {
+    "2025_Diferencias_de_géner.html": "eac4b63d"
+  },
+  "references/presentations/posts/2025_Digital_self-efficac.qmd": {
+    "2025_Digital_self-efficac.html": "2734f4a3"
+  },
+  "references/presentations/posts/2025_Dos_décadas_de_cambi.qmd": {
+    "2025_Dos_décadas_de_cambi.html": "a659b495"
+  },
+  "references/presentations/posts/2025_Herramientas_computa.qmd": {
+    "2025_Herramientas_computa.html": "56e4f919"
+  },
+  "references/presentations/posts/2025_Introducción_a_Quart.qmd": {
+    "2025_Introducción_a_Quart.html": "cff8d851"
+  },
+  "references/presentations/posts/2025_Justicia_en_la_evalu.qmd": {
+    "2025_Justicia_en_la_evalu.html": "9a6c294d"
+  },
+  "references/presentations/posts/2025_Market_justice_and_m.qmd": {
+    "2025_Market_justice_and_m.html": "44b3a309"
+  },
+  "references/presentations/posts/2025_Measuring_digital_se.qmd": {
+    "2025_Measuring_digital_se.html": "56fcb034"
+  },
+  "references/presentations/posts/2025_Medición_de_percepci.qmd": {
+    "2025_Medición_de_percepci.html": "0cea73e1"
+  },
+  "references/presentations/posts/2025_Meritocracy_and_redi.qmd": {
+    "2025_Meritocracy_and_redi.html": "30062551"
+  },
+  "references/presentations/posts/2026_Changes_in_preferenc.qmd": {
+    "2026_Changes_in_preferenc.html": "d2bfdd36"
+  },
+  "references/presentations/posts/2026_Conceptualizing_and_.qmd": {
+    "2026_Conceptualizing_and_.html": "eb21f63c"
+  },
+  "references/presentations/posts/2026_Creencias_en_la_meri.qmd": {
+    "2026_Creencias_en_la_meri.html": "3c8c0917"
+  },
+  "references/presentations/posts/2026_Diseño_conjoint_surv.qmd": {
+    "2026_Diseño_conjoint_surv.html": "683e8058"
+  },
+  "references/presentations/posts/2026_Estudio_de_fondos_AN.qmd": {
+    "2026_Estudio_de_fondos_AN.html": "e57dfd5f"
+  },
+  "references/presentations/posts/2026_Estudio_de_notas_de_.qmd": {
+    "2026_Estudio_de_notas_de_.html": "a05bee89"
+  },
+  "references/presentations/posts/2026_Herramientas_computa.qmd": {
+    "2026_Herramientas_computa.html": "b15f6209"
+  },
+  "references/presentations/posts/2026_Justification_trajec.qmd": {
+    "2026_Justification_trajec.html": "633cfeee"
+  },
+  "references/presentations/posts/2026_Market_justice,_meri.qmd": {
+    "2026_Market_justice,_meri.html": "2a795a74"
+  },
+  "references/presentations/posts/2026_Midiendo_la_autoefic.qmd": {
+    "2026_Midiendo_la_autoefic.html": "f7e9244d"
+  },
+  "references/presentations/posts/2026_Preferences_for_mark.qmd": {
+    "2026_Preferences_for_mark.html": "48610a34"
+  },
+  "references/presentations/posts/2026_Protocolos_y_buenas_.qmd": {
+    "2026_Protocolos_y_buenas_.html": "80d1b5b2"
+  },
+  "references/presentations/posts/2026_Trayectorias_de_just.qmd": {
+    "2026_Trayectorias_de_just.html": "3c57a771"
+  },
+  "references/presentations/posts/2026_Two_decades_of_chang.qmd": {
+    "2026_Two_decades_of_chang.html": "35dae50d"
+  },
+  "references/publications/posts/2002_Creencias_en_la_just.qmd": {
+    "2002_Creencias_en_la_just.html": "e6da2d59"
+  },
+  "references/publications/posts/2009_¿Cuál_es_la_Brecha_S.qmd": {
+    "2009_¿Cuál_es_la_Brecha_S.html": "c0e9596e"
+  },
+  "references/publications/posts/2010_Sobre_la_estabilidad.qmd": {
+    "2010_Sobre_la_estabilidad.html": "ee1d1bde"
+  },
+  "references/publications/posts/2011_The_legitimacy_of_ec.qmd": {
+    "2011_The_legitimacy_of_ec.html": "2185d8f7"
+  },
+  "references/publications/posts/2012_Is_inequality_becomi.qmd": {
+    "2012_Is_inequality_becomi.html": "7a84d546"
+  },
+  "references/publications/posts/2012_La_legitimidad_de_la.qmd": {
+    "2012_La_legitimidad_de_la.html": "17259887"
+  },
+  "references/publications/posts/2012_Sobre_el_estudio_emp.qmd": {
+    "2012_Sobre_el_estudio_emp.html": "308e6ae3"
+  },
+  "references/publications/posts/2013_Argumentative_writin.qmd": {
+    "2013_Argumentative_writin.html": "8928cabf"
+  },
+  "references/publications/posts/2013_Assessment_of_argume.qmd": {
+    "2013_Assessment_of_argume.html": "33c52f4b"
+  },
+  "references/publications/posts/2013_Todos_somos_de_clase.qmd": {
+    "2013_Todos_somos_de_clase.html": "0e7615ca"
+  },
+  "references/publications/posts/2014_Procedural_justice,_.qmd": {
+    "2014_Procedural_justice,_.html": "8a8f216d"
+  },
+  "references/publications/posts/2014_Redistribución_e_imp.qmd": {
+    "2014_Redistribución_e_imp.html": "f6d09f55"
+  },
+  "references/publications/posts/2014_Social_inequality_an.qmd": {
+    "2014_Social_inequality_an.html": "51ae748c"
+  },
+  "references/publications/posts/2015_Aprendizaje_de_la_ci.qmd": {
+    "2015_Aprendizaje_de_la_ci.html": "67c1b1ad"
+  },
+  "references/publications/posts/2015_Curricular_guideline.qmd": {
+    "2015_Curricular_guideline.html": "20f328f9"
+  },
+  "references/publications/posts/2015_Desigualdad_económic.qmd": {
+    "2015_Desigualdad_económic.html": "a36713cf"
+  },
+  "references/publications/posts/2015_Income_inequality,_d.qmd": {
+    "2015_Income_inequality,_d.html": "1610f4fa"
+  },
+  "references/publications/posts/2015_Mitigating_the_polit.qmd": {
+    "2015_Mitigating_the_polit.html": "700ef96b"
+  },
+  "references/publications/posts/2015_Percepción_de_confli.qmd": {
+    "2015_Percepción_de_confli.html": "a94f87a6"
+  },
+  "references/publications/posts/2016_Just_salaries_in_une.qmd": {
+    "2016_Just_salaries_in_une.html": "d6eabc9b"
+  },
+  "references/publications/posts/2018_Income,_egalitariani.qmd": {
+    "2018_Income,_egalitariani.html": "8e77383c"
+  },
+  "references/publications/posts/2019_Cambios_en_la_percep.qmd": {
+    "2019_Cambios_en_la_percep.html": "8b45e3fe"
+  },
+  "references/publications/posts/2019_Meritocracia_y_desig.qmd": {
+    "2019_Meritocracia_y_desig.html": "c2e846c4"
+  },
+  "references/publications/posts/2019_Meritocracia_y_redis.qmd": {
+    "2019_Meritocracia_y_redis.html": "4813edf3"
+  },
+  "references/publications/posts/2019_Studying_meritocracy.qmd": {
+    "2019_Studying_meritocracy.html": "5515994a"
+  },
+  "references/publications/posts/2020_Economic_elites’_att.qmd": {
+    "2020_Economic_elites’_att.html": "16cb98e9"
+  },
+  "references/publications/posts/2020_¿Fruto_del_esfuerzo_.qmd": {
+    "2020_¿Fruto_del_esfuerzo_.html": "ee82d339"
+  },
+  "references/publications/posts/2021_Cambios_en_la_partic.qmd": {
+    "2021_Cambios_en_la_partic.html": "d5da4cac"
+  },
+  "references/publications/posts/2021_Conceptos_y_medición.qmd": {
+    "2021_Conceptos_y_medición.html": "0adb98a9"
+  },
+  "references/publications/posts/2021_Impuestos,_redistrib.qmd": {
+    "2021_Impuestos,_redistrib.html": "fc522ca5"
+  },
+  "references/publications/posts/2022_Cohesión_social_en_C.qmd": {
+    "2022_Cohesión_social_en_C.html": "d9384b1c"
+  },
+  "references/publications/posts/2022_Does_information_abo.qmd": {
+    "2022_Does_information_abo.html": "20d30c28"
+  },
+  "references/publications/posts/2022_Enfermedades_crónica.qmd": {
+    "2022_Enfermedades_crónica.html": "b4351782"
+  },
+  "references/publications/posts/2022_Hacia_una_propuesta_.qmd": {
+    "2022_Hacia_una_propuesta_.html": "7a12d2cd"
+  },
+  "references/publications/posts/2022_Observing_many_resea.qmd": {
+    "2022_Observing_many_resea.html": "3e2ff859"
+  },
+  "references/publications/posts/2022_Perceived_economic_i.qmd": {
+    "2022_Perceived_economic_i.html": "8be433f8"
+  },
+  "references/publications/posts/2022_Perception_of_econom.qmd": {
+    "2022_Perception_of_econom.html": "f5e35b80"
+  },
+  "references/publications/posts/2022_Preferences_for_redi.qmd": {
+    "2022_Preferences_for_redi.html": "e027b518"
+  },
+  "references/publications/posts/2022_Redes_de_contacto_y_.qmd": {
+    "2022_Redes_de_contacto_y_.html": "9ac86bc7"
+  },
+  "references/publications/posts/2022_The_ideological_unde.qmd": {
+    "2022_The_ideological_unde.html": "d0ecc43e"
+  },
+  "references/publications/posts/2022_The_two_faces_of_sup.qmd": {
+    "2022_The_two_faces_of_sup.html": "1e5b1a3e"
+  },
+  "references/publications/posts/2023_A_multidimensional_a.qmd": {
+    "2023_A_multidimensional_a.html": "ebbcaaa9"
+  },
+  "references/publications/posts/2023_Percepción_de_desigu.qmd": {
+    "2023_Percepción_de_desigu.html": "91662180"
+  },
+  "references/publications/posts/2023_Social_cohesion_and_.qmd": {
+    "2023_Social_cohesion_and_.html": "1bf9a65a"
+  },
+  "references/publications/posts/2025_Perceptions_of_inequ.qmd": {
+    "2025_Perceptions_of_inequ.html": "73ed8e97"
+  },
+  "references/publications/posts/2025_The_reliability_of_r.qmd": {
+    "2025_The_reliability_of_r.html": "0355be58"
+  },
+  "references/publications/posts/2026_Justification_trajec.qmd": {
+    "2026_Justification_trajec.html": "c111f0b1"
+  },
+  "references/thesis/posts/2014_Evaluación_de_la_imp.qmd": {
+    "2014_Evaluación_de_la_imp.html": "ccd63a51"
+  },
+  "references/thesis/posts/2014_Stability_and_change.qmd": {
+    "2014_Stability_and_change.html": "59e5d297"
+  },
+  "references/thesis/posts/2015_Aspectos_subjetivos_.qmd": {
+    "2015_Aspectos_subjetivos_.html": "1a9f9b2d"
+  },
+  "references/thesis/posts/2015_Discusión_teórica_y_.qmd": {
+    "2015_Discusión_teórica_y_.html": "3c287027"
+  },
+  "references/thesis/posts/2015_Prevención_en_salud_.qmd": {
+    "2015_Prevención_en_salud_.html": "b02d8d17"
+  },
+  "references/thesis/posts/2015_Todos_somos_amigos,_.qmd": {
+    "2015_Todos_somos_amigos,_.html": "411ae930"
+  },
+  "references/thesis/posts/2015_¿Qué_puede_hacer_la_.qmd": {
+    "2015_¿Qué_puede_hacer_la_.html": "3c475a53"
+  },
+  "references/thesis/posts/2016_Legitimidad_del_sist.qmd": {
+    "2016_Legitimidad_del_sist.html": "8eeed5f9"
+  },
+  "references/thesis/posts/2016_Medición_en_ciudadan.qmd": {
+    "2016_Medición_en_ciudadan.html": "e4f54b7e"
+  },
+  "references/thesis/posts/2017_Justicia_de_las_pens.qmd": {
+    "2017_Justicia_de_las_pens.html": "71f29a5b"
+  },
+  "references/thesis/posts/2017_Mecanismos_de_partic.qmd": {
+    "2017_Mecanismos_de_partic.html": "b6b3df71"
+  },
+  "references/thesis/posts/2017_Merezco_estar_aquı́_.qmd": {
+    "2017_Merezco_estar_aquı́_.html": "d0002dff"
+  },
+  "references/thesis/posts/2017_Relevancia_de_la_Con.qmd": {
+    "2017_Relevancia_de_la_Con.html": "a7616165"
+  },
+  "references/thesis/posts/2018_Balance_legistlativo.qmd": {
+    "2018_Balance_legistlativo.html": "83755ca3"
+  },
+  "references/thesis/posts/2018_Desigualdad,_desarro.qmd": {
+    "2018_Desigualdad,_desarro.html": "15d5e8bd"
+  },
+  "references/thesis/posts/2018_Desigualdad_y_ciudad.qmd": {
+    "2018_Desigualdad_y_ciudad.html": "df5cb61c"
+  },
+  "references/thesis/posts/2018_Estatus_social_subje.qmd": {
+    "2018_Estatus_social_subje.html": "2226af9e"
+  },
+  "references/thesis/posts/2018_Facilitadores_y_limi.qmd": {
+    "2018_Facilitadores_y_limi.html": "fa64366a"
+  },
+  "references/thesis/posts/2018_La_dimensión_subjeti.qmd": {
+    "2018_La_dimensión_subjeti.html": "5b33590e"
+  },
+  "references/thesis/posts/2018_Prácticas_de_inclusi.qmd": {
+    "2018_Prácticas_de_inclusi.html": "e0e71fdd"
+  },
+  "references/thesis/posts/2018_¿Menos_confianza,_me.qmd": {
+    "2018_¿Menos_confianza,_me.html": "28df1ce8"
+  },
+  "references/thesis/posts/2019_Explorando_la_asocia.qmd": {
+    "2019_Explorando_la_asocia.html": "9c1b13d0"
+  },
+  "references/thesis/posts/2019_Intereses_fluidos_Mo.qmd": {
+    "2019_Intereses_fluidos_Mo.html": "f2b9fee6"
+  },
+  "references/thesis/posts/2019_Inégalité_subjective.qmd": {
+    "2019_Inégalité_subjective.html": "4bfc7e28"
+  },
+  "references/thesis/posts/2021_Enfermedades_crónica.qmd": {
+    "2021_Enfermedades_crónica.html": "89697cec"
+  },
+  "references/thesis/posts/2021_La_composición_socia.qmd": {
+    "2021_La_composición_socia.html": "ab8a290b"
+  },
+  "references/thesis/posts/2022_Bienestar,_trabajo_d.qmd": {
+    "2022_Bienestar,_trabajo_d.html": "b0661e9e"
+  },
+  "references/thesis/posts/2022_Determinantes_de_la_.qmd": {
+    "2022_Determinantes_de_la_.html": "b7c1c11b"
+  },
+  "references/thesis/posts/2022_El_efecto_de_las_cre.qmd": {
+    "2022_El_efecto_de_las_cre.html": "4d367d4b"
+  },
+  "references/thesis/posts/2022_Factores_determinant.qmd": {
+    "2022_Factores_determinant.html": "edd67efe"
+  },
+  "references/thesis/posts/2022_¿Quién_justifica_qué.qmd": {
+    "2022_¿Quién_justifica_qué.html": "a264c69a"
+  },
+  "references/thesis/posts/2023_Aceptar_la_diversida.qmd": {
+    "2023_Aceptar_la_diversida.html": "49ca0a21"
+  },
+  "references/thesis/posts/2023_El_lenguaje_como_bre.qmd": {
+    "2023_El_lenguaje_como_bre.html": "2647f1aa"
+  },
+  "references/thesis/posts/2023_Ellos_contra_nosotro.qmd": {
+    "2023_Ellos_contra_nosotro.html": "511b6643"
+  },
+  "references/thesis/posts/2023_¿Qué_pueden_hacer_la.qmd": {
+    "2023_¿Qué_pueden_hacer_la.html": "f255f1c9"
+  },
+  "references/thesis/posts/2024_El_conflicto_intercu.qmd": {
+    "2024_El_conflicto_intercu.html": "5d7538f3"
+  },
+  "references/thesis/posts/2024_El_rol_de_la_sociali.qmd": {
+    "2024_El_rol_de_la_sociali.html": "687f07a3"
+  },
+  "references/thesis/posts/2025_Del_apoyo_a_la_acció.qmd": {
+    "2025_Del_apoyo_a_la_acció.html": "7f9d7924"
+  },
+  "references/thesis/posts/2025_Desigualdades_educat.qmd": {
+    "2025_Desigualdades_educat.html": "a5348c6a"
+  },
+  "references/thesis/posts/2025_Percepciones_sobre_l.qmd": {
+    "2025_Percepciones_sobre_l.html": "0710331a"
+  },
+  "references/thesis/posts/2026_De_la_Institucionali.qmd": {
+    "2026_De_la_Institucionali.html": "932cf574"
+  },
+  "references/thesis/posts/2026_[En_desarrollo]_Just.qmd": {
+    "2026_[En_desarrollo]_Just.html": "48fb3bb6"
+  },
+  "references/thesis/posts/2026_[En_desarrollo]_Meri.qmd": {
+    "2026_[En_desarrollo]_Meri.html": "b8b082cc"
+  },
+  "references/thesis/posts/2026_[En_desarrollo]_Movi.qmd": {
+    "2026_[En_desarrollo]_Movi.html": "d5451ecc"
+  },
+  "references/thesis/posts/2026_[En_desarrollo]_Pref.qmd": {
+    "2026_[En_desarrollo]_Pref.html": "c187d51d"
+  },
+  "references/thesis/posts/2026_[En_desarrollo]_Resi.qmd": {
+    "2026_[En_desarrollo]_Resi.html": "edfac35d"
   }
 }
