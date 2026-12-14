@@ -212,7 +212,7 @@ body.quarto-dark #listing-blog .quarto-post {
 body .quarto-grid-item.card {
   background-color: #3e5541;
   border: 1px solid #adb5bd;
-  border-radius: 12px;
+  border-radius: 0;
   color: #f4f7f2;
   display: grid;
   grid-template-rows: 1fr 2fr; /* imagen = 1/3 de la altura, texto = 2/3 */
@@ -673,7 +673,7 @@ html body .skiptranslate > iframe { visibility: hidden !important; }
 
 .ref-publicacion .ref-item {
   border-bottom: none;
-  border-radius: 6px;
+  border-radius: 0;
   margin-top: 0.5rem;
   padding: 1.1rem 1rem;
 }
@@ -710,9 +710,7 @@ html body .skiptranslate > iframe { visibility: hidden !important; }
   text-decoration: none;
 }
 
-.carrusel-pagina .quarto-grid-item.card {
-  min-height: 330px;
-}
+/* (sin alto mínimo: el alto lo da el contenido) */
 
 .carrusel-controles {
   align-items: center;
@@ -772,4 +770,20 @@ html body .skiptranslate > iframe { visibility: hidden !important; }
   .carrusel-pagina {
     grid-template-columns: 1fr;
   }
+}
+
+/* publicaciones: abstract en rosado (el mismo de los títulos de tarjetas y botones) */
+.ref-publicacion .ref-abstract,
+.bloque-verde .ref-publicacion .ref-abstract .ref-mas {
+  color: #f6cfd6;
+}
+
+/*-- tarjetas más compactas: menos espacio entre el texto y el borde --*/
+body .quarto-grid-item .card-body {
+  margin: 0;
+  padding: 0.6rem 0.8rem 0.8rem;
+}
+
+body .quarto-grid-item .listing-title {
+  margin-bottom: 0.3rem;
 }

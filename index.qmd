@@ -227,7 +227,7 @@ document.addEventListener("DOMContentLoaded", () => {
 ::: {#references/publicationsh1}
 :::
 
-<p align="left" style="font-size:36px; font-weight:bold;">Publicaciones</p>
+<p align="left" style="font-size:36px; font-weight:bold;">Últimas publicaciones</p>
 
 :::{#publications}
 :::

@@ -5,10 +5,12 @@
 //   id: identificador único del carrusel (obligatorio si hay más de uno en la página)
 //   por-pagina: tarjetas por página (por defecto 4)
 //   largo: máximo de caracteres de la descripción (por defecto 120)
+//   intervalo: milisegundos entre páginas al avanzar solo (por defecto 7000)
 const p = (typeof templateParams !== "undefined" && templateParams) || {};
 const id = "carrusel-" + (p.id || "tarjetas");
 const porPagina = Number(p["por-pagina"] || 4);
 const largo = Number(p.largo || 120);
+const intervalo = Number(p.intervalo || 7000); // ms entre páginas
 
 const texto = (x) => (x === undefined || x === null) ? "" : String(x).replace(/<[^>]*>/g, "").replace(/\s+/g, " ").trim();
 const corto = (x) => {
@@ -31,7 +33,7 @@ for (let i = 0; i < items.length; i += porPagina) paginas.push(items.slice(i, i 
 
 ```{=html}
 <div class="list">
-<div id="<%= id %>" class="carousel slide carrusel-tarjetas" data-bs-ride="false" data-bs-interval="false">
+<div id="<%= id %>" class="carousel slide carrusel-tarjetas" data-bs-ride="<%= paginas.length > 1 ? "carousel" : "false" %>" data-bs-interval="<%= intervalo %>" data-bs-pause="hover">
   <div class="carousel-inner">
 <% paginas.forEach((pagina, n) => { %>
     <div class="carousel-item<%= n === 0 ? " active" : "" %>">
@@ -60,7 +62,7 @@ for (let i = 0; i < items.length; i += porPagina) paginas.push(items.slice(i, i 
     <button class="carrusel-flecha" type="button" data-bs-target="#<%= id %>" data-bs-slide="prev" aria-label="Anterior"><i class="bi bi-chevron-left"></i></button>
     <div class="carousel-indicators carrusel-puntos">
 <% paginas.forEach((pagina, n) => { %>
-      <button type="button" data-bs-target="#<%= id %>" data-bs-slide-to="<%= n %>"<%- n === 0 ? ' class="active" aria-current="true"' : "" %> aria-label="Página <%= n + 1 %>"></button>
+      <button type="button" data-bs-target="#<%= id %>" data-bs-slide-to="<%= n %>"<%= n === 0 ? ' class="active" aria-current="true"' : "" %> aria-label="Página <%= n + 1 %>"></button>
 <% }) %>
     </div>
     <button class="carrusel-flecha" type="button" data-bs-target="#<%= id %>" data-bs-slide="next" aria-label="Siguiente"><i class="bi bi-chevron-right"></i></button>

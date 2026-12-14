@@ -1,0 +1,28 @@
+[
+  {
+    "id": "castillo_comentario_2026",
+    "type": "speech",
+    "title": "Comentario a los documentos sobre cohesión social",
+    "author": [
+      {
+        "family": "Castillo",
+        "given": "Juan-Carlos"
+      }
+    ],
+    "genre": "Comentario invitado",
+    "event-title": "Instituto de Justicia Social y Desigualdad, Universidad de la República (UDELAR)",
+    "event-place": "Montevideo",
+    "publisher-place": "Montevideo",
+    "language": "es",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12
+        ]
+      ]
+    },
+    "URL": "https://jc-castillo.com/documents/ijd_udelar_2026/index.html",
+    "note": "url_pdf : \"\"\nurl_project: \"\"\nurl_slides: \"https://jc-castillo.com/documents/ijd_udelar_2026/index.html\"\nurl_video: \"\"\nurl_poster: \"\"\n# links:\n- icon: file-slides-fill\n  web: https://jc-castillo.com/documents/ijd_udelar_2026/index.html\n- icon: file-text\n  web: https://jc-castillo.com/documents/ijd_udelar_2026/comentario.html\n\n---\n\n## Documento de presentación\n\n(F para pantalla completa)\n\n<iframe width=\"700\"  height=\"450\" src=\"https://jc-castillo.com/documents/ijd_udelar_2026/index.html\" title=\"Presentation\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe>\n\n[Texto del comentario](https://jc-castillo.com/documents/ijd_udelar_2026/comentario.html)"
+  }
+]
