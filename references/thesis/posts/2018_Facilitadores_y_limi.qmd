@@ -1,7 +1,7 @@
 ---
 title : "Facilitadores y limitantes en la contratación de migrantes desde el empleador del sector terciario de producción"
 date : "2018-01-01"
-author : "Concha, Juan Francisco & Saavedra, Maria Belen"
+author : "Concha, Juan Francisco & Saavedra, María Belén"
 categories : ["Manuscript"]
 publication : " Taller titulación - pregrado sociología - Pontificia Universidad Católica de Chile. Santiago de Chile"
 publication_short : " Taller titulación - pregrado sociología - Pontificia Universidad Católica de Chile. Santiago de Chile"
@@ -14,7 +14,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Concha, Juan Francisco & Saavedra, Maria Belen (2018). *Facilitadores y limitantes en la contratación de migrantes desde el empleador del sector terciario de producción*.  Taller titulación - pregrado sociología - Pontificia Universidad Católica de Chile. Santiago de Chile
+Concha, Juan Francisco & Saavedra, María Belén (2018). *Facilitadores y limitantes en la contratación de migrantes desde el empleador del sector terciario de producción*.  Taller titulación - pregrado sociología - Pontificia Universidad Católica de Chile. Santiago de Chile
 
 :::
 

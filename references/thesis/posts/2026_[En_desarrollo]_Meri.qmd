@@ -1,6 +1,6 @@
 ---
 title : "[En desarrollo] Meritocracia, cohortes y justificación de la desigualdad en salud y educación en Chile, 1999–2019"
-date : "2026-12-01"
+date : "2026-07-01"
 author : "Cares, Neyem"
 categories : ["Manuscript"]
 publication : " Magister en Ciencias Sociales - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile"

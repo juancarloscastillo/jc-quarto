@@ -1,7 +1,7 @@
 ---
 title : "Balance legistlativo, adhesión al sistema político y preferencias redistributivas en américa latina"
 date : "2018-01-01"
-author : "Montedonico, Sofia"
+author : "Montedónico, Sofía"
 categories : ["Manuscript"]
 publication : " Magister en Sociología - Pontificia Universidad Católica de Chile. Santiago de Chile"
 publication_short : " Magister en Sociología - Pontificia Universidad Católica de Chile. Santiago de Chile"
@@ -46,7 +46,7 @@ dado que algún elemento de ello genera un desincentivo hacia la redistribución
 
 ::: {.callout-note title="How to cite this work"}
 
-Montedonico, Sofia (2018). *Balance legistlativo, adhesión al sistema político y preferencias redistributivas en américa latina*.  Magister en Sociología - Pontificia Universidad Católica de Chile. Santiago de Chile
+Montedónico, Sofía (2018). *Balance legistlativo, adhesión al sistema político y preferencias redistributivas en américa latina*.  Magister en Sociología - Pontificia Universidad Católica de Chile. Santiago de Chile
 
 :::
 

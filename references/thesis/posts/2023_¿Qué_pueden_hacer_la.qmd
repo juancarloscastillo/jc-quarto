@@ -1,7 +1,7 @@
 ---
 title : "¿Qué pueden hacer las escuelas para promover actitudes positivas hacia la igualdad de derechos?"
 date : "2023-03-01"
-author : "Herrera, Anais"
+author : "Herrera, Anaís"
 categories : ["Manuscript"]
 publication : " Magister en Ciencias Sociales - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile"
 publication_short : " Magister en Ciencias Sociales - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile"
@@ -48,7 +48,7 @@ de derechas analizadas en el estudio.
 
 ::: {.callout-note title="How to cite this work"}
 
-Herrera, Anais (2023). *¿Qué pueden hacer las escuelas para promover actitudes positivas hacia la igualdad de derechos?*.  Magister en Ciencias Sociales - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile
+Herrera, Anaís (2023). *¿Qué pueden hacer las escuelas para promover actitudes positivas hacia la igualdad de derechos?*.  Magister en Ciencias Sociales - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile
 
 :::
 

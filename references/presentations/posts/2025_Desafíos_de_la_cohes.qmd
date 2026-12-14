@@ -1,7 +1,7 @@
 ---
 title : "Desafíos de la cohesión social en Chile y América Latina"
 date : "2025-07-01"
-author : "Castillo, Juan-Carlos; Laffert, Andreas; Carrasco, Kevin; Cortes, Gabriel & Urzua, Tomas"
+author : "Castillo, Juan-Carlos; Laffert, Andreas; Carrasco, Kevin; Cortés, Gabriel & Urzúa, Tomás"
 categories : ["Presentation"]
 publication : " Presentación en 1er Foro de Cohesión Social 2025 (CEPAL-COES) . Santiago"
 publication_short : " Presentación en 1er Foro de Cohesión Social 2025 (CEPAL-COES) . Santiago"
@@ -26,7 +26,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Castillo, Juan-Carlos; Laffert, Andreas; Carrasco, Kevin; Cortes, Gabriel & Urzua, Tomas (2025). *Desafíos de la cohesión social en Chile y América Latina*.  Presentación en 1er Foro de Cohesión Social 2025 (CEPAL-COES) . Santiago
+Castillo, Juan-Carlos; Laffert, Andreas; Carrasco, Kevin; Cortés, Gabriel & Urzúa, Tomás (2025). *Desafíos de la cohesión social en Chile y América Latina*.  Presentación en 1er Foro de Cohesión Social 2025 (CEPAL-COES) . Santiago
 
 :::
 

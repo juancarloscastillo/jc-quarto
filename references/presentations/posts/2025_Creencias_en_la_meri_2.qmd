@@ -1,7 +1,7 @@
 ---
 title : "Creencias en la meritocracia en la etapa escolar: Conceptos, medición e invarianza"
 date : "2025-09-01"
-author : "Laffert, Andreas; Canales, Rene; Urzua, Tomas; Carrasco, Kevin & Castillo, Juan-Carlos"
+author : "Laffert, Andreas; Canales, René; Urzúa, Tomás; Carrasco, Kevin & Castillo, Juan-Carlos"
 categories : ["Presentation"]
 publication : " Ponencia en VI Jornada de Investigadoras/es Jóvenes sobre Desigualdad y Cohesión Social (UDP) . Santiago"
 publication_short : " Ponencia en VI Jornada de Investigadoras/es Jóvenes sobre Desigualdad y Cohesión Social (UDP) . Santiago"
@@ -26,7 +26,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Laffert, Andreas; Canales, Rene; Urzua, Tomas; Carrasco, Kevin & Castillo, Juan-Carlos (2025). *Creencias en la meritocracia en la etapa escolar: Conceptos, medición e invarianza*.  Ponencia en VI Jornada de Investigadoras/es Jóvenes sobre Desigualdad y Cohesión Social (UDP) . Santiago
+Laffert, Andreas; Canales, René; Urzúa, Tomás; Carrasco, Kevin & Castillo, Juan-Carlos (2025). *Creencias en la meritocracia en la etapa escolar: Conceptos, medición e invarianza*.  Ponencia en VI Jornada de Investigadoras/es Jóvenes sobre Desigualdad y Cohesión Social (UDP) . Santiago
 
 :::
 

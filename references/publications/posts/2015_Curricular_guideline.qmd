@@ -1,7 +1,7 @@
 ---
 title : "Curricular guidelines and citizenship attitudes in Latin American students: a comparative analysis"
 date : "2015-07-01"
-author : "Bascope, Martin; Bonhomme, Macarena; Cox, Cristian; Castillo, Juan-Carlos & Miranda, Daniel"
+author : "Bascopé, Martín; Bonhomme, Macarena; Cox, Cristián; Castillo, Juan-Carlos & Miranda, Daniel"
 categories : ["Journal Article"]
 publication : "Revista Latinoamericana de Ciencias Sociales, Niñez y Juventud, 13(2) 1169--1190  [https://doi.org/10.11600/1692715x.13243280814](https://doi.org/10.11600/1692715x.13243280814)"
 publication_short : "Revista Latinoamericana de Ciencias Sociales, Niñez y Juventud, 13(2) 1169--1190  [https://doi.org/10.11600/1692715x.13243280814](https://doi.org/10.11600/1692715x.13243280814)"
@@ -15,7 +15,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Bascope, Martin; Bonhomme, Macarena; Cox, Cristian; Castillo, Juan-Carlos & Miranda, Daniel (2015). *Curricular guidelines and citizenship attitudes in Latin American students: a comparative analysis*. Revista Latinoamericana de Ciencias Sociales, Niñez y Juventud, 13(2) 1169--1190  [https://doi.org/10.11600/1692715x.13243280814](https://doi.org/10.11600/1692715x.13243280814)
+Bascopé, Martín; Bonhomme, Macarena; Cox, Cristián; Castillo, Juan-Carlos & Miranda, Daniel (2015). *Curricular guidelines and citizenship attitudes in Latin American students: a comparative analysis*. Revista Latinoamericana de Ciencias Sociales, Niñez y Juventud, 13(2) 1169--1190  [https://doi.org/10.11600/1692715x.13243280814](https://doi.org/10.11600/1692715x.13243280814)
 
 :::
 

@@ -1,7 +1,7 @@
 ---
 title : "¿Las estudiantes subestiman sus habilidades tecnológicas? Diferencias de género en autoeficacia digital en contextos escolares chilenos"
 date : "2024-05-01"
-author : "Castillo, Juan-Carlos; Tobar, Nicolas & Miranda, Daniel"
+author : "Castillo, Juan-Carlos; Tobar, Nicolás & Miranda, Daniel"
 categories : ["Presentation"]
 publication : " Congreso Chileno de Sociología - PreAlas . Santiago"
 publication_short : " Congreso Chileno de Sociología - PreAlas . Santiago"
@@ -29,7 +29,7 @@ Juan-Carlos Castillo, Nicolas Tobar (2024). *¿Las Estudiantes Subestiman Sus Ha
 
 ::: {.callout-note title="How to cite this work"}
 
-Castillo, Juan-Carlos; Tobar, Nicolas & Miranda, Daniel (2024). *¿Las estudiantes subestiman sus habilidades tecnológicas? Diferencias de género en autoeficacia digital en contextos escolares chilenos*.  Congreso Chileno de Sociología - PreAlas . Santiago
+Castillo, Juan-Carlos; Tobar, Nicolás & Miranda, Daniel (2024). *¿Las estudiantes subestiman sus habilidades tecnológicas? Diferencias de género en autoeficacia digital en contextos escolares chilenos*.  Congreso Chileno de Sociología - PreAlas . Santiago
 
 :::
 

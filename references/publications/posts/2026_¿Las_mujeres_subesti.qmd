@@ -1,7 +1,7 @@
 ---
 title : "¿Las mujeres subestiman sus habilidades digitales? Diferencias de género en Autoeficacia Digital alrededor del contexto escolar chileno"
 date : "2026-12-01"
-author : "Castillo, Juan Carlos; Miranda, Daniel; Correa, Teresa; Jorquera, Nicolas Tobar; Bachmann, Ingrid & Urzua, Tomas"
+author : "Castillo, Juan Carlos; Miranda, Daniel; Correa, Teresa; Jorquera, Nicolás Tobar; Bachmann, Ingrid & Urzúa, Tomás"
 categories : ["Journal Article"]
 publication : "Perspectiva Educacional, 65(3) 28--58  [https://doi.org/10.4151/07189729-Vol.65-Iss.3-Art.1727](https://doi.org/10.4151/07189729-Vol.65-Iss.3-Art.1727)"
 publication_short : "Perspectiva Educacional, 65(3) 28--58  [https://doi.org/10.4151/07189729-Vol.65-Iss.3-Art.1727](https://doi.org/10.4151/07189729-Vol.65-Iss.3-Art.1727)"
@@ -17,7 +17,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Castillo, Juan Carlos; Miranda, Daniel; Correa, Teresa; Jorquera, Nicolas Tobar; Bachmann, Ingrid & Urzua, Tomas (2026). *¿Las mujeres subestiman sus habilidades digitales? Diferencias de género en Autoeficacia Digital alrededor del contexto escolar chileno*. Perspectiva Educacional, 65(3) 28--58  [https://doi.org/10.4151/07189729-Vol.65-Iss.3-Art.1727](https://doi.org/10.4151/07189729-Vol.65-Iss.3-Art.1727)
+Castillo, Juan Carlos; Miranda, Daniel; Correa, Teresa; Jorquera, Nicolás Tobar; Bachmann, Ingrid & Urzúa, Tomás (2026). *¿Las mujeres subestiman sus habilidades digitales? Diferencias de género en Autoeficacia Digital alrededor del contexto escolar chileno*. Perspectiva Educacional, 65(3) 28--58  [https://doi.org/10.4151/07189729-Vol.65-Iss.3-Art.1727](https://doi.org/10.4151/07189729-Vol.65-Iss.3-Art.1727)
 
 :::
 

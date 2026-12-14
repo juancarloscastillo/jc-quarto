@@ -1,7 +1,7 @@
 ---
 title : "Justicia de las pensiones en Chile: una evaluación desde las características individuales y las preferencias distributivas de la población en la Región Metropolitana"
 date : "2017-12-01"
-author : "Munoz, Esteban"
+author : "Muñoz, Esteban"
 categories : ["Manuscript"]
 publication : " Magister en Sociología - Pontificia Universidad Católica de Chile. Santiago de Chile"
 publication_short : " Magister en Sociología - Pontificia Universidad Católica de Chile. Santiago de Chile"
@@ -49,7 +49,7 @@ razonable o, en este caso, una pensión justa.
 
 ::: {.callout-note title="How to cite this work"}
 
-Munoz, Esteban (2017). *Justicia de las pensiones en Chile: una evaluación desde las características individuales y las preferencias distributivas de la población en la Región Metropolitana*.  Magister en Sociología - Pontificia Universidad Católica de Chile. Santiago de Chile
+Muñoz, Esteban (2017). *Justicia de las pensiones en Chile: una evaluación desde las características individuales y las preferencias distributivas de la población en la Región Metropolitana*.  Magister en Sociología - Pontificia Universidad Católica de Chile. Santiago de Chile
 
 :::
 

@@ -1,7 +1,7 @@
 ---
 title : "Concepts and measurement of social cohesion in international perspective"
 date : "2021-09-01"
-author : "Castillo, Juan-Carlos; Carrasco, Kevin & Caceres, Ignacio"
+author : "Castillo, Juan-Carlos; Carrasco, Kevin & Cáceres, Ignacio"
 categories : ["Presentation"]
 publication : " 3rd Akademie für Soziologie (AS) Conference: Cohesive Societies? Analytical-empirical Perspectives . Leipzig (Online)"
 publication_short : " 3rd Akademie für Soziologie (AS) Conference: Cohesive Societies? Analytical-empirical Perspectives . Leipzig (Online)"
@@ -25,7 +25,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Castillo, Juan-Carlos; Carrasco, Kevin & Caceres, Ignacio (2021). *Concepts and measurement of social cohesion in international perspective*.  3rd Akademie für Soziologie (AS) Conference: Cohesive Societies? Analytical-empirical Perspectives . Leipzig (Online)
+Castillo, Juan-Carlos; Carrasco, Kevin & Cáceres, Ignacio (2021). *Concepts and measurement of social cohesion in international perspective*.  3rd Akademie für Soziologie (AS) Conference: Cohesive Societies? Analytical-empirical Perspectives . Leipzig (Online)
 
 :::
 

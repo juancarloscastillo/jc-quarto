@@ -1,7 +1,7 @@
 ---
 title : "Cohesión social en tiempos de desafección política"
 date : "2025-10-01"
-author : "Castillo, Juan-Carlos; Laffert, Andreas; Urzua, Tomas & Canales, Rene"
+author : "Castillo, Juan-Carlos; Laffert, Andreas; Urzúa, Tomás & Canales, René"
 categories : ["Presentation"]
 publication : " Presentación en Tercer Foro de Cohesión Social 2025 (OCS-COES), XII Conferencia Internacional COES . Santiago"
 publication_short : " Presentación en Tercer Foro de Cohesión Social 2025 (OCS-COES), XII Conferencia Internacional COES . Santiago"
@@ -26,7 +26,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Castillo, Juan-Carlos; Laffert, Andreas; Urzua, Tomas & Canales, Rene (2025). *Cohesión social en tiempos de desafección política*.  Presentación en Tercer Foro de Cohesión Social 2025 (OCS-COES), XII Conferencia Internacional COES . Santiago
+Castillo, Juan-Carlos; Laffert, Andreas; Urzúa, Tomás & Canales, René (2025). *Cohesión social en tiempos de desafección política*.  Presentación en Tercer Foro de Cohesión Social 2025 (OCS-COES), XII Conferencia Internacional COES . Santiago
 
 :::
 

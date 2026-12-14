@@ -1,7 +1,7 @@
 ---
 title : "Aprendizaje de la ciudadanía: Contextos, experiencias y resultados"
 date : "2015-01-01"
-author : "Cox, Cristian & Castillo, Juan-Carlos"
+author : "Cox, Cristián & Castillo, Juan-Carlos"
 categories : ["Book"]
 publication : " . Santiago: Ediciones Universidad Católica de Chile. ISBN: 978-956-14-1513-3"
 publication_short : " . Santiago: Ediciones Universidad Católica de Chile. ISBN: 978-956-14-1513-3"
@@ -18,7 +18,7 @@ Proyecto Fondecyt Formación Ciudadana I
 
 ::: {.callout-note title="How to cite this work"}
 
-Cox, Cristian & Castillo, Juan-Carlos (2015). *Aprendizaje de la ciudadanía: Contextos, experiencias y resultados*.  . Santiago: Ediciones Universidad Católica de Chile. ISBN: 978-956-14-1513-3
+Cox, Cristián & Castillo, Juan-Carlos (2015). *Aprendizaje de la ciudadanía: Contextos, experiencias y resultados*.  . Santiago: Ediciones Universidad Católica de Chile. ISBN: 978-956-14-1513-3
 
 :::
 

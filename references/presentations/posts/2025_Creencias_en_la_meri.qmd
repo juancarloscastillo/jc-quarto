@@ -1,7 +1,7 @@
 ---
 title : "Creencias en la meritocracia en la etapa escolar: Conceptos, medición e invarianza"
 date : "2025-10-01"
-author : "Laffert, Andreas; Canales, Rene; Urzua, Tomas; Carrasco, Kevin & Castillo, Juan-Carlos"
+author : "Laffert, Andreas; Canales, René; Urzúa, Tomás; Carrasco, Kevin & Castillo, Juan-Carlos"
 categories : ["Presentation"]
 publication : " Ponencia en XII Conferencia Internacional COES . Santiago"
 publication_short : " Ponencia en XII Conferencia Internacional COES . Santiago"
@@ -26,7 +26,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Laffert, Andreas; Canales, Rene; Urzua, Tomas; Carrasco, Kevin & Castillo, Juan-Carlos (2025). *Creencias en la meritocracia en la etapa escolar: Conceptos, medición e invarianza*.  Ponencia en XII Conferencia Internacional COES . Santiago
+Laffert, Andreas; Canales, René; Urzúa, Tomás; Carrasco, Kevin & Castillo, Juan-Carlos (2025). *Creencias en la meritocracia en la etapa escolar: Conceptos, medición e invarianza*.  Ponencia en XII Conferencia Internacional COES . Santiago
 
 :::
 

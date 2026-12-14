@@ -1,7 +1,7 @@
 ---
 title : "Estudio de notas de la Facultad de Ciencias Sociales: Presentación de resultados"
 date : "2026-06-01"
-author : "Urzua, Tomas"
+author : "Urzúa, Tomás; Castillo, Juan-Carlos & Miranda, Daniel"
 categories : ["Presentation"]
 publication : " Presentación final DataSOC, Facultad de Ciencias Sociales, Universidad de Chile . Santiago"
 publication_short : " Presentación final DataSOC, Facultad de Ciencias Sociales, Universidad de Chile . Santiago"
@@ -26,7 +26,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Urzua, Tomas (2026). *Estudio de notas de la Facultad de Ciencias Sociales: Presentación de resultados*.  Presentación final DataSOC, Facultad de Ciencias Sociales, Universidad de Chile . Santiago
+Urzúa, Tomás; Castillo, Juan-Carlos & Miranda, Daniel (2026). *Estudio de notas de la Facultad de Ciencias Sociales: Presentación de resultados*.  Presentación final DataSOC, Facultad de Ciencias Sociales, Universidad de Chile . Santiago
 
 :::
 

@@ -1,7 +1,7 @@
 ---
 title : "Dos décadas de cambios en la cohesión social en América Latina (2004-2023)"
 date : "2025-10-01"
-author : "Castillo, Juan-Carlos; Cortes, Gabriel & Urzua, Tomas"
+author : "Castillo, Juan-Carlos; Cortés, Gabriel & Urzúa, Tomás"
 categories : ["Presentation"]
 publication : " Ponencia en XII Conferencia Internacional COES . Santiago"
 publication_short : " Ponencia en XII Conferencia Internacional COES . Santiago"
@@ -26,7 +26,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Castillo, Juan-Carlos; Cortes, Gabriel & Urzua, Tomas (2025). *Dos décadas de cambios en la cohesión social en América Latina (2004-2023)*.  Ponencia en XII Conferencia Internacional COES . Santiago
+Castillo, Juan-Carlos; Cortés, Gabriel & Urzúa, Tomás (2025). *Dos décadas de cambios en la cohesión social en América Latina (2004-2023)*.  Ponencia en XII Conferencia Internacional COES . Santiago
 
 :::
 

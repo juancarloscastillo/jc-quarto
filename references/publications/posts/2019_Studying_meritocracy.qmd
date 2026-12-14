@@ -1,7 +1,7 @@
 ---
 title : "Studying meritocracy in an unequal context: Perspectives from chilean scholars"
 date : "2019-12-01"
-author : "Atria, Jorge; Castillo, Juan-Carlos; Maldonado, Luis; Ramirez, Simon; Atria, Jorge; Castillo, Juan Carlos; Maldonado, Luis & Ramirez, Simon"
+author : "Atria, Jorge; Castillo, Juan-Carlos; Maldonado, Luis; Ramírez, Simón; Atria, Jorge; Castillo, Juan Carlos; Maldonado, Luis & Ramírez, Simón"
 categories : ["Journal Article"]
 publication : "Universum, 34(2) 127--145  [https://doi.org/10.4067/S0718-23762019000200127](https://doi.org/10.4067/S0718-23762019000200127)"
 publication_short : "Universum, 34(2) 127--145  [https://doi.org/10.4067/S0718-23762019000200127](https://doi.org/10.4067/S0718-23762019000200127)"
@@ -15,7 +15,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Atria, Jorge; Castillo, Juan-Carlos; Maldonado, Luis; Ramirez, Simon; Atria, Jorge; Castillo, Juan Carlos; Maldonado, Luis & Ramirez, Simon (2019). *Studying meritocracy in an unequal context: Perspectives from chilean scholars*. Universum, 34(2) 127--145  [https://doi.org/10.4067/S0718-23762019000200127](https://doi.org/10.4067/S0718-23762019000200127)
+Atria, Jorge; Castillo, Juan-Carlos; Maldonado, Luis; Ramírez, Simón; Atria, Jorge; Castillo, Juan Carlos; Maldonado, Luis & Ramírez, Simón (2019). *Studying meritocracy in an unequal context: Perspectives from chilean scholars*. Universum, 34(2) 127--145  [https://doi.org/10.4067/S0718-23762019000200127](https://doi.org/10.4067/S0718-23762019000200127)
 
 :::
 

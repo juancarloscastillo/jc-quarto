@@ -1,7 +1,7 @@
 ---
 title : "Herramientas computacionales para la investigación social reproducible"
 date : "2025-10-01"
-author : "Castillo, Juan-Carlos; Carrasco, Kevin; Canales, Rene; Aravena, Katherine & Urzua, Tomas"
+author : "Castillo, Juan-Carlos; Carrasco, Kevin; Canales, René; Aravena, Katherine & Urzúa, Tomás"
 categories : ["Presentation"]
 publication : " Taller de Formación Interna CIAE, Universidad de Chile . Santiago"
 publication_short : " Taller de Formación Interna CIAE, Universidad de Chile . Santiago"
@@ -26,7 +26,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Castillo, Juan-Carlos; Carrasco, Kevin; Canales, Rene; Aravena, Katherine & Urzua, Tomas (2025). *Herramientas computacionales para la investigación social reproducible*.  Taller de Formación Interna CIAE, Universidad de Chile . Santiago
+Castillo, Juan-Carlos; Carrasco, Kevin; Canales, René; Aravena, Katherine & Urzúa, Tomás (2025). *Herramientas computacionales para la investigación social reproducible*.  Taller de Formación Interna CIAE, Universidad de Chile . Santiago
 
 :::
 

@@ -1,7 +1,7 @@
 ---
 title : "La socialización de las actitudes hacia la desigualdad y meritocracia en la etapa escolar en chile"
 date : "2024-01-01"
-author : "Carrasco, Kevin; Garcia-Castro, Juan Diego & Castillo, Juan-Carlos"
+author : "Carrasco, Kevin; García-Castro, Juan Diego & Castillo, Juan-Carlos"
 categories : ["Book Section"]
 publication : "  In Gonzalo Assusa & Gabriela Benza: America Latina desigual: Preguntas, enfoques y tendencias actuales. Mexico: Siglo XXI Editores. ISBN: 978-607-03-1388-2"
 publication_short : "  In Gonzalo Assusa & Gabriela Benza: America Latina desigual: Preguntas, enfoques y tendencias actuales. Mexico: Siglo XXI Editores. ISBN: 978-607-03-1388-2"
@@ -17,7 +17,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Carrasco, Kevin; Garcia-Castro, Juan Diego & Castillo, Juan-Carlos (2024). *La socialización de las actitudes hacia la desigualdad y meritocracia en la etapa escolar en chile*.   In Gonzalo Assusa & Gabriela Benza: America Latina desigual: Preguntas, enfoques y tendencias actuales. Mexico: Siglo XXI Editores. ISBN: 978-607-03-1388-2
+Carrasco, Kevin; García-Castro, Juan Diego & Castillo, Juan-Carlos (2024). *La socialización de las actitudes hacia la desigualdad y meritocracia en la etapa escolar en chile*.   In Gonzalo Assusa & Gabriela Benza: America Latina desigual: Preguntas, enfoques y tendencias actuales. Mexico: Siglo XXI Editores. ISBN: 978-607-03-1388-2
 
 :::
 

@@ -1,7 +1,7 @@
 ---
 title : "¿Quién justifica qué? El rol del sentido de injusticia en las justificaciones de violencia en contexto de protesta"
 date : "2022-01-01"
-author : "Venegas, Martin"
+author : "Venegas, Martín"
 categories : ["Manuscript"]
 publication : " Licenciatura en Sociología - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile"
 publication_short : " Licenciatura en Sociología - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile"
@@ -35,7 +35,7 @@ Los resultados mostraron evidencia para el primer par de hipótesis y evidencia 
 
 ::: {.callout-note title="How to cite this work"}
 
-Venegas, Martin (2022). *¿Quién justifica qué? El rol del sentido de injusticia en las justificaciones de violencia en contexto de protesta*.  Licenciatura en Sociología - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile
+Venegas, Martín (2022). *¿Quién justifica qué? El rol del sentido de injusticia en las justificaciones de violencia en contexto de protesta*.  Licenciatura en Sociología - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile
 
 :::
 

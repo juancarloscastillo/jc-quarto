@@ -1,7 +1,7 @@
 ---
 title : "Barreras para la Ciencia Abierta en la investigación en Ciencias Sociales en Chile."
 date : "2024-05-01"
-author : "Castillo, Juan-Carlos; Carrasco, Kevin & Ortiz, Cristobal"
+author : "Castillo, Juan-Carlos; Carrasco, Kevin & Ortiz, Cristóbal"
 categories : ["Presentation"]
 publication : " Congreso Chileno de Sociología - PreAlas . Santiago"
 publication_short : " Congreso Chileno de Sociología - PreAlas . Santiago"
@@ -20,7 +20,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Castillo, Juan-Carlos; Carrasco, Kevin & Ortiz, Cristobal (2024). *Barreras para la Ciencia Abierta en la investigación en Ciencias Sociales en Chile.*.  Congreso Chileno de Sociología - PreAlas . Santiago
+Castillo, Juan-Carlos; Carrasco, Kevin & Ortiz, Cristóbal (2024). *Barreras para la Ciencia Abierta en la investigación en Ciencias Sociales en Chile.*.  Congreso Chileno de Sociología - PreAlas . Santiago
 
 :::
 

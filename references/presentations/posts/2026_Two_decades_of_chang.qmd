@@ -1,7 +1,7 @@
 ---
 title : "Two decades of changes in social cohesion in Latin America (2004-2023)"
 date : "2026-04-01"
-author : "Castillo, Juan-Carlos; Iturra, Julio; Cortes, Gabriel & Urzua, Tomas"
+author : "Castillo, Juan-Carlos; Iturra, Julio; Cortés, Gabriel & Urzúa, Tomás"
 categories : ["Presentation"]
 publication : " Presentation at Universität Bremen . Bremen"
 publication_short : " Presentation at Universität Bremen . Bremen"
@@ -26,7 +26,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Castillo, Juan-Carlos; Iturra, Julio; Cortes, Gabriel & Urzua, Tomas (2026). *Two decades of changes in social cohesion in Latin America (2004-2023)*.  Presentation at Universität Bremen . Bremen
+Castillo, Juan-Carlos; Iturra, Julio; Cortés, Gabriel & Urzúa, Tomás (2026). *Two decades of changes in social cohesion in Latin America (2004-2023)*.  Presentation at Universität Bremen . Bremen
 
 :::
 

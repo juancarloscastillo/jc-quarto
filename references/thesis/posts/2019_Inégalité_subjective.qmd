@@ -1,7 +1,7 @@
 ---
 title : "Inégalité subjective au Chili. Représentation des différences sociales (in)justes à travers le temps"
 date : "2019-01-01"
-author : "Yanez, Rodrigo"
+author : "Yañez, Rodrigo"
 categories : ["Manuscript"]
 publication : " Doctorado en Sociología - EHESS. Paris"
 publication_short : " Doctorado en Sociología - EHESS. Paris"
@@ -73,7 +73,7 @@ Keywords. Subjective inequality, social representations, social justice, Chile
 
 ::: {.callout-note title="How to cite this work"}
 
-Yanez, Rodrigo (2019). *Inégalité subjective au Chili. Représentation des différences sociales (in)justes à travers le temps*.  Doctorado en Sociología - EHESS. Paris
+Yañez, Rodrigo (2019). *Inégalité subjective au Chili. Représentation des différences sociales (in)justes à travers le temps*.  Doctorado en Sociología - EHESS. Paris
 
 :::
 

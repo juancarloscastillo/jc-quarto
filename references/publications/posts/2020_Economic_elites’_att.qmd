@@ -1,7 +1,7 @@
 ---
 title : "Economic elites’ attitudes toward meritocracy in chile: a moral economy perspective"
 date : "2020-08-01"
-author : "Atria, Jorge; Castillo, Juan-Carlos; Maldonado, Luis & Ramirez, Simon"
+author : "Atria, Jorge; Castillo, Juan-Carlos; Maldonado, Luis & Ramirez, Simón"
 categories : ["Journal Article"]
 publication : "American Behavioral Scientist, 64(9) 1219--1241 : SAGE Publications Inc [https://doi.org/10.1177/0002764220941214](https://doi.org/10.1177/0002764220941214)"
 publication_short : "American Behavioral Scientist, 64(9) 1219--1241 : SAGE Publications Inc [https://doi.org/10.1177/0002764220941214](https://doi.org/10.1177/0002764220941214)"
@@ -15,7 +15,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Atria, Jorge; Castillo, Juan-Carlos; Maldonado, Luis & Ramirez, Simon (2020). *Economic elites’ attitudes toward meritocracy in chile: a moral economy perspective*. American Behavioral Scientist, 64(9) 1219--1241 : SAGE Publications Inc [https://doi.org/10.1177/0002764220941214](https://doi.org/10.1177/0002764220941214)
+Atria, Jorge; Castillo, Juan-Carlos; Maldonado, Luis & Ramirez, Simón (2020). *Economic elites’ attitudes toward meritocracy in chile: a moral economy perspective*. American Behavioral Scientist, 64(9) 1219--1241 : SAGE Publications Inc [https://doi.org/10.1177/0002764220941214](https://doi.org/10.1177/0002764220941214)
 
 :::
 

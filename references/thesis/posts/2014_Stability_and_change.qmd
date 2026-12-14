@@ -1,7 +1,7 @@
 ---
 title : "Stability and change in political right-wing groups in Chile: understanding the shift among right wingers to the center"
 date : "2014-01-01"
-author : "Villarroel, Nicolas"
+author : "Villarroel, Nicolás"
 categories : ["Manuscript"]
 publication : " Magister en Psicología Social - Pontificia Universidad Católica de Chile. Santiago de Chile"
 publication_short : " Magister en Psicología Social - Pontificia Universidad Católica de Chile. Santiago de Chile"
@@ -24,7 +24,7 @@ Based on the five trajectories of political identification developed by Carvacho
 
 ::: {.callout-note title="How to cite this work"}
 
-Villarroel, Nicolas (2014). *Stability and change in political right-wing groups in Chile: understanding the shift among right wingers to the center*.  Magister en Psicología Social - Pontificia Universidad Católica de Chile. Santiago de Chile
+Villarroel, Nicolás (2014). *Stability and change in political right-wing groups in Chile: understanding the shift among right wingers to the center*.  Magister en Psicología Social - Pontificia Universidad Católica de Chile. Santiago de Chile
 
 :::
 

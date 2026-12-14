@@ -1,7 +1,7 @@
 ---
 title : "Redes de contacto y justificación de la desigualdad social: Una exploración desde el caso chileno."
 date : "2022-01-01"
-author : "Beck, Guillermo; Bargsted, Matias & Castillo, Juan-Carlos"
+author : "Beck, Guillermo; Bargsted, Matías & Castillo, Juan-Carlos"
 categories : ["Journal Article"]
 publication : "Enviado a revista"
 publication_short : "Enviado a revista"
@@ -15,7 +15,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Beck, Guillermo; Bargsted, Matias & Castillo, Juan-Carlos (2022). *Redes de contacto y justificación de la desigualdad social: Una exploración desde el caso chileno.*. Enviado a revista
+Beck, Guillermo; Bargsted, Matías & Castillo, Juan-Carlos (2022). *Redes de contacto y justificación de la desigualdad social: Una exploración desde el caso chileno.*. Enviado a revista
 
 :::
 

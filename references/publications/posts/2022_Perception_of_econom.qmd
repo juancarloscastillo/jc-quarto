@@ -1,7 +1,7 @@
 ---
 title : "Perception of economic inequality: Concepts, associated factors and prospects of a burgeoning research agenda"
 date : "2022-01-01"
-author : "Castillo, Juan-Carlos; Garcia-Castro, Juan Diego & Venegas, Martin"
+author : "Castillo, Juan-Carlos; García-Castro, Juan Diego & Venegas, Martín"
 categories : ["Journal Article"]
 publication : "International Journal of Social Psychology, 37(1) 180--207  [https://doi.org/10.1080/02134748.2021.2009275](https://doi.org/10.1080/02134748.2021.2009275)"
 publication_short : "International Journal of Social Psychology, 37(1) 180--207  [https://doi.org/10.1080/02134748.2021.2009275](https://doi.org/10.1080/02134748.2021.2009275)"
@@ -15,7 +15,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Castillo, Juan-Carlos; Garcia-Castro, Juan Diego & Venegas, Martin (2022). *Perception of economic inequality: Concepts, associated factors and prospects of a burgeoning research agenda*. International Journal of Social Psychology, 37(1) 180--207  [https://doi.org/10.1080/02134748.2021.2009275](https://doi.org/10.1080/02134748.2021.2009275)
+Castillo, Juan-Carlos; García-Castro, Juan Diego & Venegas, Martín (2022). *Perception of economic inequality: Concepts, associated factors and prospects of a burgeoning research agenda*. International Journal of Social Psychology, 37(1) 180--207  [https://doi.org/10.1080/02134748.2021.2009275](https://doi.org/10.1080/02134748.2021.2009275)
 
 :::
 

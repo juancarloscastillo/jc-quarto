@@ -1,7 +1,7 @@
 ---
 title : "Cambios en la justificación de la desigualdad de pensiones en Chile 2016–2023: Asociaciones con estratificación social y creencias en la meritocracia"
 date : "2025-10-01"
-author : "Castillo, Juan-Carlos; Laffert, Andreas; Urzua, Tomas; Canales, Rene & Carrasco, Kevin"
+author : "Castillo, Juan-Carlos; Laffert, Andreas; Urzúa, Tomás; Canales, René & Carrasco, Kevin"
 categories : ["Presentation"]
 publication : " Ponencia en XII Conferencia Internacional COES . Santiago"
 publication_short : " Ponencia en XII Conferencia Internacional COES . Santiago"
@@ -26,7 +26,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Castillo, Juan-Carlos; Laffert, Andreas; Urzua, Tomas; Canales, Rene & Carrasco, Kevin (2025). *Cambios en la justificación de la desigualdad de pensiones en Chile 2016–2023: Asociaciones con estratificación social y creencias en la meritocracia*.  Ponencia en XII Conferencia Internacional COES . Santiago
+Castillo, Juan-Carlos; Laffert, Andreas; Urzúa, Tomás; Canales, René & Carrasco, Kevin (2025). *Cambios en la justificación de la desigualdad de pensiones en Chile 2016–2023: Asociaciones con estratificación social y creencias en la meritocracia*.  Ponencia en XII Conferencia Internacional COES . Santiago
 
 :::
 

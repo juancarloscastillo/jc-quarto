@@ -1,7 +1,7 @@
 ---
 title : "Desigualdades educativas en la alfabetización computacional e informacional de estudiantes de 8vo año básico en Chile."
 date : "2025-01-01"
-author : "Beltran, Bladimir"
+author : "Beltrán, Bladimir"
 categories : ["Manuscript"]
 publication : " Licenciatura en Sociología - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile"
 publication_short : " Licenciatura en Sociología - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile"
@@ -18,7 +18,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Beltran, Bladimir (2025). *Desigualdades educativas en la alfabetización computacional e informacional de estudiantes de 8vo año básico en Chile.*.  Licenciatura en Sociología - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile
+Beltrán, Bladimir (2025). *Desigualdades educativas en la alfabetización computacional e informacional de estudiantes de 8vo año básico en Chile.*.  Licenciatura en Sociología - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile
 
 :::
 

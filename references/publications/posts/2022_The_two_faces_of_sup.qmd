@@ -1,7 +1,7 @@
 ---
 title : "The two faces of support for redistribution in Colombia: Taxing the wealthy or assisting people in poverty"
 date : "2022-01-01"
-author : "Garcia-Sanchez, Efrain; Castillo, Juan-Carlos; Rodriguez-Bailon, Rosa & Willis, Guillermo B."
+author : "García-Sánchez, Efraín; Castillo, Juan-Carlos; Rodríguez-Bailón, Rosa & Willis, Guillermo B."
 categories : ["Journal Article"]
 publication : "Accepted -  Frontiers in Sociology [https://doi.org/10.3389/fsoc.2022.773378](https://doi.org/10.3389/fsoc.2022.773378)"
 publication_short : "Accepted -  Frontiers in Sociology [https://doi.org/10.3389/fsoc.2022.773378](https://doi.org/10.3389/fsoc.2022.773378)"
@@ -15,7 +15,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Garcia-Sanchez, Efrain; Castillo, Juan-Carlos; Rodriguez-Bailon, Rosa & Willis, Guillermo B. (2022). *The two faces of support for redistribution in Colombia: Taxing the wealthy or assisting people in poverty*. Accepted -  Frontiers in Sociology [https://doi.org/10.3389/fsoc.2022.773378](https://doi.org/10.3389/fsoc.2022.773378)
+García-Sánchez, Efraín; Castillo, Juan-Carlos; Rodríguez-Bailón, Rosa & Willis, Guillermo B. (2022). *The two faces of support for redistribution in Colombia: Taxing the wealthy or assisting people in poverty*. Accepted -  Frontiers in Sociology [https://doi.org/10.3389/fsoc.2022.773378](https://doi.org/10.3389/fsoc.2022.773378)
 
 :::
 

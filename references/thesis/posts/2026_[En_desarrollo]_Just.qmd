@@ -1,7 +1,7 @@
 ---
 title : "[En desarrollo] Justicia de Mercado en Salud: Un estudio de 30 años en Chile"
 date : "2026-12-01"
-author : "Mejias, Cristobal"
+author : "Mejías, Cristóbal"
 categories : ["Manuscript"]
 publication : " Licenciatura en Sociología - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile"
 publication_short : " Licenciatura en Sociología - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile"
@@ -18,7 +18,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Mejias, Cristobal (2026). *[En desarrollo] Justicia de Mercado en Salud: Un estudio de 30 años en Chile*.  Licenciatura en Sociología - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile
+Mejías, Cristóbal (2026). *[En desarrollo] Justicia de Mercado en Salud: Un estudio de 30 años en Chile*.  Licenciatura en Sociología - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile
 
 :::
 

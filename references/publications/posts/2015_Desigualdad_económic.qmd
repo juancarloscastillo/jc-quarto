@@ -1,7 +1,7 @@
 ---
 title : "Desigualdad económica y conocimiento cívico. Chile en comparación internacional"
 date : "2015-01-01"
-author : "Miranda, Daniel; Castillo, Juan-Carlos & Sandoval-Hernandez, Andres"
+author : "Miranda, Daniel; Castillo, Juan-Carlos & Sandoval-Hernández, Andrés"
 categories : ["Book Section"]
 publication : "  In Cristián Cox & Juan-Carlos Castillo: Aprendizaje de la ciudadanía: Contextos, experiencias y resultados 487-- 524 . Santiago: Ediciones Universidad Católica de Chile. ISBN: 978-956-14-1513-3"
 publication_short : "  In Cristián Cox & Juan-Carlos Castillo: Aprendizaje de la ciudadanía: Contextos, experiencias y resultados 487-- 524 . Santiago: Ediciones Universidad Católica de Chile. ISBN: 978-956-14-1513-3"
@@ -18,7 +18,7 @@ Proyecto Fondecyt Formación Ciudadana I
 
 ::: {.callout-note title="How to cite this work"}
 
-Miranda, Daniel; Castillo, Juan-Carlos & Sandoval-Hernandez, Andres (2015). *Desigualdad económica y conocimiento cívico. Chile en comparación internacional*.   In Cristián Cox & Juan-Carlos Castillo: Aprendizaje de la ciudadanía: Contextos, experiencias y resultados 487-- 524 . Santiago: Ediciones Universidad Católica de Chile. ISBN: 978-956-14-1513-3
+Miranda, Daniel; Castillo, Juan-Carlos & Sandoval-Hernández, Andrés (2015). *Desigualdad económica y conocimiento cívico. Chile en comparación internacional*.   In Cristián Cox & Juan-Carlos Castillo: Aprendizaje de la ciudadanía: Contextos, experiencias y resultados 487-- 524 . Santiago: Ediciones Universidad Católica de Chile. ISBN: 978-956-14-1513-3
 
 :::
 

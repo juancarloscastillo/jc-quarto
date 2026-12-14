@@ -1,7 +1,7 @@
 ---
 title : "El rol de la socialización familiar y escolar en la percepción de meritocracia en las notas: Un estudio multinivel de estudiantes en Chile"
 date : "2024-03-01"
-author : "Retamales, Matias"
+author : "Retamales, Matías"
 categories : ["Manuscript"]
 publication : " Magister en Ciencias Sociales - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile"
 publication_short : " Magister en Ciencias Sociales - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile"
@@ -50,7 +50,7 @@ importancia del esfuerzo y la importancia del talento para obtener buenas notas.
 
 ::: {.callout-note title="How to cite this work"}
 
-Retamales, Matias (2024). *El rol de la socialización familiar y escolar en la percepción de meritocracia en las notas: Un estudio multinivel de estudiantes en Chile*.  Magister en Ciencias Sociales - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile
+Retamales, Matías (2024). *El rol de la socialización familiar y escolar en la percepción de meritocracia en las notas: Un estudio multinivel de estudiantes en Chile*.  Magister en Ciencias Sociales - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile
 
 :::
 

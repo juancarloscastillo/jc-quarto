@@ -1,7 +1,7 @@
 ---
 title : "Digital self-efficacy measurement and gender differences between 52 countries in PISA"
 date : "2025-07-01"
-author : "Miranda, Daniel; Castillo, Juan-Carlos; Tobar, Nicolas; Urzua, Tomas & Aguayo, Ismael"
+author : "Miranda, Daniel; Castillo, Juan-Carlos; Tobar, Nicolás; Urzúa, Tomás & Aguayo, Ismael"
 categories : ["Presentation"]
 publication : " Presentation at 5th ISA Forum of Sociology . Rabat"
 publication_short : " Presentation at 5th ISA Forum of Sociology . Rabat"
@@ -26,7 +26,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Miranda, Daniel; Castillo, Juan-Carlos; Tobar, Nicolas; Urzua, Tomas & Aguayo, Ismael (2025). *Digital self-efficacy measurement and gender differences between 52 countries in PISA*.  Presentation at 5th ISA Forum of Sociology . Rabat
+Miranda, Daniel; Castillo, Juan-Carlos; Tobar, Nicolás; Urzúa, Tomás & Aguayo, Ismael (2025). *Digital self-efficacy measurement and gender differences between 52 countries in PISA*.  Presentation at 5th ISA Forum of Sociology . Rabat
 
 :::
 

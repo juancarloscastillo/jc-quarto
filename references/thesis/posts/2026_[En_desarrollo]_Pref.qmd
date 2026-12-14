@@ -1,7 +1,7 @@
 ---
 title : "[En desarrollo] Preferences for market justice in education: The role of meritocratic beliefs in the Chilean context"
 date : "2026-12-01"
-author : "Urzua, Tomas"
+author : "Urzúa, Tomás"
 categories : ["Manuscript"]
 publication : " Magister en Ciencias Sociales - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile"
 publication_short : " Magister en Ciencias Sociales - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile"
@@ -18,7 +18,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Urzua, Tomas (2026). *[En desarrollo] Preferences for market justice in education: The role of meritocratic beliefs in the Chilean context*.  Magister en Ciencias Sociales - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile
+Urzúa, Tomás (2026). *[En desarrollo] Preferences for market justice in education: The role of meritocratic beliefs in the Chilean context*.  Magister en Ciencias Sociales - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile
 
 :::
 

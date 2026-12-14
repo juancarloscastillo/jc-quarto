@@ -1,7 +1,7 @@
 ---
 title : "Midiendo la autoeficacia digital en evaluaciones internacionales a gran escala: Una escala comparativa bidimensional entre ICILS y PISA"
 date : "2026-01-01"
-author : "Miranda, Daniel; Aguayo, Ismael; Tobar, Nicolas; Urzua, Tomas & Castillo, Juan-Carlos"
+author : "Miranda, Daniel; Aguayo, Ismael; Tobar, Nicolás; Urzúa, Tomás & Castillo, Juan-Carlos"
 categories : ["Presentation"]
 publication : " Ponencia en Segundo Congreso Internacional de la Asociación Chilena de Metodología, Medición y Evaluación (ACMME) . La Serena"
 publication_short : " Ponencia en Segundo Congreso Internacional de la Asociación Chilena de Metodología, Medición y Evaluación (ACMME) . La Serena"
@@ -26,7 +26,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Miranda, Daniel; Aguayo, Ismael; Tobar, Nicolas; Urzua, Tomas & Castillo, Juan-Carlos (2026). *Midiendo la autoeficacia digital en evaluaciones internacionales a gran escala: Una escala comparativa bidimensional entre ICILS y PISA*.  Ponencia en Segundo Congreso Internacional de la Asociación Chilena de Metodología, Medición y Evaluación (ACMME) . La Serena
+Miranda, Daniel; Aguayo, Ismael; Tobar, Nicolás; Urzúa, Tomás & Castillo, Juan-Carlos (2026). *Midiendo la autoeficacia digital en evaluaciones internacionales a gran escala: Una escala comparativa bidimensional entre ICILS y PISA*.  Ponencia en Segundo Congreso Internacional de la Asociación Chilena de Metodología, Medición y Evaluación (ACMME) . La Serena
 
 :::
 

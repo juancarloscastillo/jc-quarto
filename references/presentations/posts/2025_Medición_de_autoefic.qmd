@@ -1,7 +1,7 @@
 ---
 title : "Medición de autoeficacia digital y diferencias de género en evaluaciones internacionales de gran escala"
 date : "2025-11-01"
-author : "Miranda, Daniel; Aguayo, Ismael; Castillo, Juan-Carlos; Tobar, Nicolas & Urzua, Tomas"
+author : "Miranda, Daniel; Aguayo, Ismael; Castillo, Juan-Carlos; Tobar, Nicolás & Urzúa, Tomás"
 categories : ["Presentation"]
 publication : " Ponencia en XI Congreso de la Sociedad Científica de Psicología . Valdivia"
 publication_short : " Ponencia en XI Congreso de la Sociedad Científica de Psicología . Valdivia"
@@ -26,7 +26,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Miranda, Daniel; Aguayo, Ismael; Castillo, Juan-Carlos; Tobar, Nicolas & Urzua, Tomas (2025). *Medición de autoeficacia digital y diferencias de género en evaluaciones internacionales de gran escala*.  Ponencia en XI Congreso de la Sociedad Científica de Psicología . Valdivia
+Miranda, Daniel; Aguayo, Ismael; Castillo, Juan-Carlos; Tobar, Nicolás & Urzúa, Tomás (2025). *Medición de autoeficacia digital y diferencias de género en evaluaciones internacionales de gran escala*.  Ponencia en XI Congreso de la Sociedad Científica de Psicología . Valdivia
 
 :::
 

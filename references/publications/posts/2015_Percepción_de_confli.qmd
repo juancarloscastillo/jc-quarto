@@ -1,7 +1,7 @@
 ---
 title : "Percepción de conflicto en Chile: Un análisis desde la opinión pública 2006-2013"
 date : "2015-01-01"
-author : "Olivos, Francisco; Mackenna, Bernardo; Castillo, Juan-Carlos & Bargsted, Matias"
+author : "Olivos, Francisco; Mackenna, Bernardo; Castillo, Juan-Carlos & Bargsted, Matías"
 categories : ["Book Section"]
 publication : "  In Mayarí Castillo & Claudia Maldonado: Desigualdades: tolerancia, legitimación y conflicto en las sociedades latinoamericanas. Santiago de Chile: RIL Editores. ISBN: 978-956-01-0176-1"
 publication_short : "  In Mayarí Castillo & Claudia Maldonado: Desigualdades: tolerancia, legitimación y conflicto en las sociedades latinoamericanas. Santiago de Chile: RIL Editores. ISBN: 978-956-01-0176-1"
@@ -16,7 +16,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Olivos, Francisco; Mackenna, Bernardo; Castillo, Juan-Carlos & Bargsted, Matias (2015). *Percepción de conflicto en Chile: Un análisis desde la opinión pública 2006-2013*.   In Mayarí Castillo & Claudia Maldonado: Desigualdades: tolerancia, legitimación y conflicto en las sociedades latinoamericanas. Santiago de Chile: RIL Editores. ISBN: 978-956-01-0176-1
+Olivos, Francisco; Mackenna, Bernardo; Castillo, Juan-Carlos & Bargsted, Matías (2015). *Percepción de conflicto en Chile: Un análisis desde la opinión pública 2006-2013*.   In Mayarí Castillo & Claudia Maldonado: Desigualdades: tolerancia, legitimación y conflicto en las sociedades latinoamericanas. Santiago de Chile: RIL Editores. ISBN: 978-956-01-0176-1
 
 :::
 

@@ -1,7 +1,7 @@
 ---
 title : "Enfermedades crónicas no transmisibles y el efecto protector de la cohesión social en Chile"
 date : "2021-01-01"
-author : "Varas, Simon"
+author : "Varas, Simón"
 categories : ["Manuscript"]
 publication : " Licenciatura en Sociología - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile"
 publication_short : " Licenciatura en Sociología - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile"
@@ -41,7 +41,7 @@ potencialmente protector en la carga de ECNT
 
 ::: {.callout-note title="How to cite this work"}
 
-Varas, Simon (2021). *Enfermedades crónicas no transmisibles y el efecto protector de la cohesión social en Chile*.  Licenciatura en Sociología - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile
+Varas, Simón (2021). *Enfermedades crónicas no transmisibles y el efecto protector de la cohesión social en Chile*.  Licenciatura en Sociología - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile
 
 :::
 

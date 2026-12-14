@@ -1,7 +1,7 @@
 ---
 title : "Justicia en la evaluación escolar: Un experimento de encuesta"
 date : "2024-11-01"
-author : "Castillo, Juan-Carlos; Nunez, Maria Fernanda; Carrasco, Kevin; Diaz, Jesus; Gonzalez, Javiera & Laffert, Andreas"
+author : "Castillo, Juan-Carlos; Núñez, María Fernanda; Carrasco, Kevin; Díaz, Jesús; González, Javiera & Laffert, Andreas"
 categories : ["Presentation"]
 publication : " Ponencia en XI Conferencia Internacional COES . Santiago"
 publication_short : " Ponencia en XI Conferencia Internacional COES . Santiago"
@@ -26,7 +26,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Castillo, Juan-Carlos; Nunez, Maria Fernanda; Carrasco, Kevin; Diaz, Jesus; Gonzalez, Javiera & Laffert, Andreas (2024). *Justicia en la evaluación escolar: Un experimento de encuesta*.  Ponencia en XI Conferencia Internacional COES . Santiago
+Castillo, Juan-Carlos; Núñez, María Fernanda; Carrasco, Kevin; Díaz, Jesús; González, Javiera & Laffert, Andreas (2024). *Justicia en la evaluación escolar: Un experimento de encuesta*.  Ponencia en XI Conferencia Internacional COES . Santiago
 
 :::
 

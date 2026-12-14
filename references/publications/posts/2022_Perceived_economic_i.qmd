@@ -1,7 +1,7 @@
 ---
 title : "Perceived economic inequality measures: Their reflection on objective inequalities and their effects on support for redistribution"
 date : "2022-12-01"
-author : "Garcia-Castro, Juan Diego; Garcia-Sanchez, Efrain; Willis, Guillermo B.; Castillo, Juan-Carlos & Rodriguez-Bailon, Rosa"
+author : "García-Castro, Juan Diego; García-Sánchez, Efraín; Willis, Guillermo B.; Castillo, Juan-Carlos & Rodríguez-Bailón, Rosa"
 categories : ["Journal Article"]
 publication : "Social Psychology, 53 [https://doi.org/https://econtent.hogrefe.com/doi/10.1027/1864-9335/a000498](https://doi.org/https://econtent.hogrefe.com/doi/10.1027/1864-9335/a000498)"
 publication_short : "Social Psychology, 53 [https://doi.org/https://econtent.hogrefe.com/doi/10.1027/1864-9335/a000498](https://doi.org/https://econtent.hogrefe.com/doi/10.1027/1864-9335/a000498)"
@@ -18,7 +18,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Garcia-Castro, Juan Diego; Garcia-Sanchez, Efrain; Willis, Guillermo B.; Castillo, Juan-Carlos & Rodriguez-Bailon, Rosa (2022). *Perceived economic inequality measures: Their reflection on objective inequalities and their effects on support for redistribution*. Social Psychology, 53 [https://doi.org/https://econtent.hogrefe.com/doi/10.1027/1864-9335/a000498](https://doi.org/https://econtent.hogrefe.com/doi/10.1027/1864-9335/a000498)
+García-Castro, Juan Diego; García-Sánchez, Efraín; Willis, Guillermo B.; Castillo, Juan-Carlos & Rodríguez-Bailón, Rosa (2022). *Perceived economic inequality measures: Their reflection on objective inequalities and their effects on support for redistribution*. Social Psychology, 53 [https://doi.org/https://econtent.hogrefe.com/doi/10.1027/1864-9335/a000498](https://doi.org/https://econtent.hogrefe.com/doi/10.1027/1864-9335/a000498)
 
 :::
 

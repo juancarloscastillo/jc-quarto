@@ -1,7 +1,7 @@
 ---
 title : "Preferences for market-based welfare: Disentangling the role of merit and privilege beliefs in Chile"
 date : "2026-06-01"
-author : "Laffert, Andreas; Castillo, Juan-Carlos; Canales, Rene & Urzua, Tomas"
+author : "Laffert, Andreas; Castillo, Juan-Carlos; Canales, René & Urzúa, Tomás"
 categories : ["Presentation"]
 publication : " Presentation at WARN Online Workshop: Methods in Welfare Attitudes Research . Online"
 publication_short : " Presentation at WARN Online Workshop: Methods in Welfare Attitudes Research . Online"
@@ -26,7 +26,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Laffert, Andreas; Castillo, Juan-Carlos; Canales, Rene & Urzua, Tomas (2026). *Preferences for market-based welfare: Disentangling the role of merit and privilege beliefs in Chile*.  Presentation at WARN Online Workshop: Methods in Welfare Attitudes Research . Online
+Laffert, Andreas; Castillo, Juan-Carlos; Canales, René & Urzúa, Tomás (2026). *Preferences for market-based welfare: Disentangling the role of merit and privilege beliefs in Chile*.  Presentation at WARN Online Workshop: Methods in Welfare Attitudes Research . Online
 
 :::
 

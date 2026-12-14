@@ -1,7 +1,7 @@
 ---
 title : "Justification trajectories for pension inequality in Chile (2016–2023): the role of social class and beliefs in meritocracy"
 date : "2026-03-01"
-author : "Castillo, Juan Carlos; Canales-Selles, Rene; Laffert, Andreas & Urzua, Tomas"
+author : "Castillo, Juan Carlos; Canales-Sellés, René; Laffert, Andreas & Urzúa, Tomás"
 categories : ["Journal Article"]
 publication : "Frontiers in Sociology, 11 1771856  [https://doi.org/10.3389/fsoc.2026.1771856](https://doi.org/10.3389/fsoc.2026.1771856)"
 publication_short : "Frontiers in Sociology, 11 1771856  [https://doi.org/10.3389/fsoc.2026.1771856](https://doi.org/10.3389/fsoc.2026.1771856)"
@@ -15,7 +15,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Castillo, Juan Carlos; Canales-Selles, Rene; Laffert, Andreas & Urzua, Tomas (2026). *Justification trajectories for pension inequality in Chile (2016–2023): the role of social class and beliefs in meritocracy*. Frontiers in Sociology, 11 1771856  [https://doi.org/10.3389/fsoc.2026.1771856](https://doi.org/10.3389/fsoc.2026.1771856)
+Castillo, Juan Carlos; Canales-Sellés, René; Laffert, Andreas & Urzúa, Tomás (2026). *Justification trajectories for pension inequality in Chile (2016–2023): the role of social class and beliefs in meritocracy*. Frontiers in Sociology, 11 1771856  [https://doi.org/10.3389/fsoc.2026.1771856](https://doi.org/10.3389/fsoc.2026.1771856)
 
 :::
 

@@ -1,7 +1,7 @@
 ---
 title : "Assessment of argumentative writing and critical thinking in higher education: Educational correlates and gender differences"
 date : "2013-12-01"
-author : "Preiss, David D.; Castillo, Juan-Carlos; Flotts, Paulina & San Martin, Ernesto"
+author : "Preiss, David D.; Castillo, Juan-Carlos; Flotts, Paulina & San Martín, Ernesto"
 categories : ["Journal Article"]
 publication : "Learning and Individual Differences, 28 193--203  [https://doi.org/10.1016/j.lindif.2013.06.004](https://doi.org/10.1016/j.lindif.2013.06.004)"
 publication_short : "Learning and Individual Differences, 28 193--203  [https://doi.org/10.1016/j.lindif.2013.06.004](https://doi.org/10.1016/j.lindif.2013.06.004)"
@@ -15,7 +15,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Preiss, David D.; Castillo, Juan-Carlos; Flotts, Paulina & San Martin, Ernesto (2013). *Assessment of argumentative writing and critical thinking in higher education: Educational correlates and gender differences*. Learning and Individual Differences, 28 193--203  [https://doi.org/10.1016/j.lindif.2013.06.004](https://doi.org/10.1016/j.lindif.2013.06.004)
+Preiss, David D.; Castillo, Juan-Carlos; Flotts, Paulina & San Martín, Ernesto (2013). *Assessment of argumentative writing and critical thinking in higher education: Educational correlates and gender differences*. Learning and Individual Differences, 28 193--203  [https://doi.org/10.1016/j.lindif.2013.06.004](https://doi.org/10.1016/j.lindif.2013.06.004)
 
 :::
 

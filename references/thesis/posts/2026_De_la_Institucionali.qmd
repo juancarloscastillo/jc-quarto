@@ -1,7 +1,7 @@
 ---
 title : "De la Institucionalidad al Papel. Efectos de la Ambigüedad Institucional en la Creación de los Planes de Formación Ciudadana."
-date : "2026-01-01"
-author : "Santibanez, Javier"
+date : "2026-07-01"
+author : "Santibañez, Javier"
 categories : ["Manuscript"]
 publication : " Magister en Ciencias Sociales - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile"
 publication_short : " Magister en Ciencias Sociales - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile"
@@ -18,7 +18,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Santibanez, Javier (2026). *De la Institucionalidad al Papel. Efectos de la Ambigüedad Institucional en la Creación de los Planes de Formación Ciudadana.*.  Magister en Ciencias Sociales - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile
+Santibañez, Javier (2026). *De la Institucionalidad al Papel. Efectos de la Ambigüedad Institucional en la Creación de los Planes de Formación Ciudadana.*.  Magister en Ciencias Sociales - Departamento de Sociología, Facultad de Ciencias Sociales, Universidad de Chile. Santiago de Chile
 
 :::
 

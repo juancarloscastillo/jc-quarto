@@ -1,7 +1,7 @@
 ---
 title : "Socialización de la meritocracia: El rol de la familia y la escuela"
 date : "2021-11-01"
-author : "Castillo, Juan-Carlos; Iturra, Julio; Meneses, Francisco & Venegas, Martin"
+author : "Castillo, Juan-Carlos; Iturra, Julio; Meneses, Francisco & Venegas, Martín"
 categories : ["Conference paper"]
 publication : " . Santiago: COES"
 publication_short : " . Santiago: COES"
@@ -15,7 +15,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Castillo, Juan-Carlos; Iturra, Julio; Meneses, Francisco & Venegas, Martin (2021). *Socialización de la meritocracia: El rol de la familia y la escuela*.  . Santiago: COES
+Castillo, Juan-Carlos; Iturra, Julio; Meneses, Francisco & Venegas, Martín (2021). *Socialización de la meritocracia: El rol de la familia y la escuela*.  . Santiago: COES
 
 :::
 

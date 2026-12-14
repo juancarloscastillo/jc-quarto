@@ -1,7 +1,7 @@
 ---
 title : "La dimensión subjetiva de la desigualdad de género en ingresos: Factores individuales asociados a evaluación de lo percibido y lo justo"
 date : "2018-01-01"
-author : "Rojas, Sebastian"
+author : "Rojas, Sebastián"
 categories : ["Manuscript"]
 publication : " Magister en Sociología - Pontificia Universidad Católica de Chile. Santiago de Chile"
 publication_short : " Magister en Sociología - Pontificia Universidad Católica de Chile. Santiago de Chile"
@@ -46,7 +46,7 @@ el periodo de tesis.
 
 ::: {.callout-note title="How to cite this work"}
 
-Rojas, Sebastian (2018). *La dimensión subjetiva de la desigualdad de género en ingresos: Factores individuales asociados a evaluación de lo percibido y lo justo*.  Magister en Sociología - Pontificia Universidad Católica de Chile. Santiago de Chile
+Rojas, Sebastián (2018). *La dimensión subjetiva de la desigualdad de género en ingresos: Factores individuales asociados a evaluación de lo percibido y lo justo*.  Magister en Sociología - Pontificia Universidad Católica de Chile. Santiago de Chile
 
 :::
 

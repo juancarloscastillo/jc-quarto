@@ -1,7 +1,7 @@
 ---
 title : "Mitigating the political participation gap from the school: the roles of civic knowledge and classroom climate"
 date : "2015-01-01"
-author : "Castillo, Juan-Carlos; Miranda, Daniel; Bonhomme, Macarena; Cox, Cristian & Bascope, Martin"
+author : "Castillo, Juan-Carlos; Miranda, Daniel; Bonhomme, Macarena; Cox, Cristián & Bascopé, Martín"
 categories : ["Journal Article"]
 publication : "Journal of Youth Studies, 18(1) 16--35  [https://doi.org/10.1080/13676261.2014.933199](https://doi.org/10.1080/13676261.2014.933199)"
 publication_short : "Journal of Youth Studies, 18(1) 16--35  [https://doi.org/10.1080/13676261.2014.933199](https://doi.org/10.1080/13676261.2014.933199)"
@@ -15,7 +15,7 @@ about:
 
 ::: {.callout-note title="How to cite this work"}
 
-Castillo, Juan-Carlos; Miranda, Daniel; Bonhomme, Macarena; Cox, Cristian & Bascope, Martin (2015). *Mitigating the political participation gap from the school: the roles of civic knowledge and classroom climate*. Journal of Youth Studies, 18(1) 16--35  [https://doi.org/10.1080/13676261.2014.933199](https://doi.org/10.1080/13676261.2014.933199)
+Castillo, Juan-Carlos; Miranda, Daniel; Bonhomme, Macarena; Cox, Cristián & Bascopé, Martín (2015). *Mitigating the political participation gap from the school: the roles of civic knowledge and classroom climate*. Journal of Youth Studies, 18(1) 16--35  [https://doi.org/10.1080/13676261.2014.933199](https://doi.org/10.1080/13676261.2014.933199)
 
 :::
 
